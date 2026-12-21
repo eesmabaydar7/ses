@@ -1,0 +1,251 @@
+OK  [Veri] train tr kayıt: hesaplanan=1000  rapor=1000
+OK  [Veri] train en kayıt: hesaplanan=1000  rapor=1000
+OK  [Veri] train saat: hesaplanan=6.1355  rapor=6.135
+OK  [Veri] validation tr kayıt: hesaplanan=40  rapor=40
+OK  [Veri] validation en kayıt: hesaplanan=40  rapor=40
+OK  [Veri] validation saat: hesaplanan=0.2368  rapor=0.237
+OK  [Veri] test tr kayıt: hesaplanan=100  rapor=100
+OK  [Veri] test en kayıt: hesaplanan=100  rapor=100
+OK  [Veri] test saat: hesaplanan=0.6266  rapor=0.627
+OK  [Veri] fresh_test tr kayıt: hesaplanan=100  rapor=100
+OK  [Veri] fresh_test en kayıt: hesaplanan=100  rapor=100
+OK  [Veri] fresh_test saat: hesaplanan=0.6395  rapor=0.639
+OK  [Veri] eğitim TR saat: hesaplanan=3.2886  rapor=3.289
+OK  [Veri] eğitim EN saat: hesaplanan=2.8469  rapor=2.847
+OK  [Veri] toplam saat: hesaplanan=7.6383  rapor=7.64
+OK  [Veri] ikili küme karşılaştırması sayısı: hesaplanan=12  rapor=12
+OK  [Veri] kümeler arası metin kesişimi: hesaplanan=0  rapor=0
+OK  [LoRA] r8 eğitilebilir: hesaplanan=884736  rapor=884736
+OK  [LoRA] r8 oran %: hesaplanan=0.3647  rapor=0.365
+OK  [LoRA] r16 eğitilebilir: hesaplanan=1769472  rapor=1769472
+OK  [LoRA] r16 oran %: hesaplanan=0.7267  rapor=0.727
+OK  [LoRA] r32 eğitilebilir: hesaplanan=3538944  rapor=3538944
+OK  [LoRA] r32 oran %: hesaplanan=1.4429  rapor=1.443
+OK  [İlk deney] Baseline tr WER: hesaplanan=16.2804  rapor=16.28
+OK  [İlk deney] Baseline tr CER: hesaplanan=4.0278  rapor=4.03
+OK  [İlk deney] Baseline en WER: hesaplanan=6.4995  rapor=6.5
+OK  [İlk deney] Baseline en CER: hesaplanan=2.7538  rapor=2.75
+OK  [İlk deney] Baseline all WER: hesaplanan=10.9682  rapor=10.97
+OK  [İlk deney] Baseline all CER: hesaplanan=3.4098  rapor=3.41
+OK  [İlk deney] LoRA tr WER: hesaplanan=18.3775  rapor=18.38
+OK  [İlk deney] LoRA tr CER: hesaplanan=4.4564  rapor=4.46
+OK  [İlk deney] LoRA en WER: hesaplanan=8.6815  rapor=8.68
+OK  [İlk deney] LoRA en CER: hesaplanan=3.5384  rapor=3.54
+OK  [İlk deney] LoRA all WER: hesaplanan=13.1114  rapor=13.11
+OK  [İlk deney] LoRA all CER: hesaplanan=4.0111  rapor=4.01
+OK  [İlk deney] eğitim kaybı E1: hesaplanan=0.6571  rapor=0.657
+OK  [İlk deney] eğitim kaybı E2: hesaplanan=0.3488  rapor=0.349
+OK  [İlk deney] doğrulama kaybı E1: hesaplanan=0.3437  rapor=0.344
+OK  [İlk deney] doğrulama kaybı E2: hesaplanan=0.3096  rapor=0.31
+OK  [Ara] baseline doğrulama WER: hesaplanan=11.7458  rapor=11.75
+OK  [Ara] lora_v2 E1: hesaplanan=12.4519  rapor=12.45
+OK  [Ara] lora_v2 E2: hesaplanan=13.6072  rapor=13.61
+OK  [Ara] lora_v3 E1: hesaplanan=11.7458  rapor=11.75
+OK  [Ara] lora_v3 E2: hesaplanan=11.9384  rapor=11.94
+OK  [Ara] lora_v5 E1: hesaplanan=12.0026  rapor=12.0
+OK  [Ara] lora_v5 E2: hesaplanan=13.8639  rapor=13.86
+OK  [Ara] lora_v6 E1: hesaplanan=12.9653  rapor=12.97
+OK  [Ara] lora_v6 E2: hesaplanan=13.0937  rapor=13.09
+OK  [Gelişmiş] baseline tr WER: hesaplanan=18.1149  rapor=18.11
+OK  [Gelişmiş] baseline en WER: hesaplanan=6.1433  rapor=6.14
+OK  [Gelişmiş] baseline all WER: hesaplanan=11.3607  rapor=11.36
+OK  [Gelişmiş] baseline CER: hesaplanan=3.4665  rapor=3.47
+OK  [Gelişmiş] advanced_normalized_r16_lr1e5 en iyi epoch: hesaplanan=1  rapor=1
+OK  [Gelişmiş] advanced_normalized_r16_lr1e5 WER TR: hesaplanan=18.1149  rapor=18.11
+OK  [Gelişmiş] advanced_normalized_r16_lr1e5 WER EN: hesaplanan=6.3709  rapor=6.37
+OK  [Gelişmiş] advanced_normalized_r16_lr1e5 WER: hesaplanan=11.4891  rapor=11.49
+OK  [Gelişmiş] advanced_normalized_r16_lr1e5 CER: hesaplanan=3.5163  rapor=3.52
+OK  [Gelişmiş] advanced_normalized_r16_lr1e5 epoch sayısı: hesaplanan=5  rapor=5
+OK  [Gelişmiş] advanced_raw_r16_lr1e5 en iyi epoch: hesaplanan=1  rapor=1
+OK  [Gelişmiş] advanced_raw_r16_lr1e5 WER TR: hesaplanan=17.673  rapor=17.67
+OK  [Gelişmiş] advanced_raw_r16_lr1e5 WER EN: hesaplanan=5.6883  rapor=5.69
+OK  [Gelişmiş] advanced_raw_r16_lr1e5 WER: hesaplanan=10.9114  rapor=10.91
+OK  [Gelişmiş] advanced_raw_r16_lr1e5 CER: hesaplanan=3.327  rapor=3.33
+OK  [Gelişmiş] advanced_raw_r16_lr1e5 epoch sayısı: hesaplanan=5  rapor=5
+OK  [Gelişmiş] advanced_raw_r16_lr5e6 en iyi epoch: hesaplanan=3  rapor=3
+OK  [Gelişmiş] advanced_raw_r16_lr5e6 WER TR: hesaplanan=17.8203  rapor=17.82
+OK  [Gelişmiş] advanced_raw_r16_lr5e6 WER EN: hesaplanan=5.802  rapor=5.8
+OK  [Gelişmiş] advanced_raw_r16_lr5e6 WER: hesaplanan=11.0398  rapor=11.04
+OK  [Gelişmiş] advanced_raw_r16_lr5e6 CER: hesaplanan=3.5063  rapor=3.51
+OK  [Gelişmiş] advanced_raw_r16_lr5e6 epoch sayısı: hesaplanan=7  rapor=7
+OK  [Gelişmiş] advanced_raw_r8_lr1e5_v2 en iyi epoch: hesaplanan=2  rapor=2
+OK  [Gelişmiş] advanced_raw_r8_lr1e5_v2 WER TR: hesaplanan=17.8203  rapor=17.82
+OK  [Gelişmiş] advanced_raw_r8_lr1e5_v2 WER EN: hesaplanan=5.9158  rapor=5.92
+OK  [Gelişmiş] advanced_raw_r8_lr1e5_v2 WER: hesaplanan=11.104  rapor=11.1
+OK  [Gelişmiş] advanced_raw_r8_lr1e5_v2 CER: hesaplanan=3.4964  rapor=3.5
+OK  [Gelişmiş] advanced_raw_r8_lr1e5_v2 epoch sayısı: hesaplanan=6  rapor=6
+OK  [Gelişmiş] advanced_raw_r32_lr1e5_v2 en iyi epoch: hesaplanan=11  rapor=11
+OK  [Gelişmiş] advanced_raw_r32_lr1e5_v2 WER TR: hesaplanan=16.2003  rapor=16.2
+OK  [Gelişmiş] advanced_raw_r32_lr1e5_v2 WER EN: hesaplanan=6.0296  rapor=6.03
+OK  [Gelişmiş] advanced_raw_r32_lr1e5_v2 WER: hesaplanan=10.4621  rapor=10.46
+OK  [Gelişmiş] advanced_raw_r32_lr1e5_v2 CER: hesaplanan=3.3968  rapor=3.4
+OK  [Gelişmiş] advanced_raw_r32_lr1e5_v2 epoch sayısı: hesaplanan=15  rapor=15
+OK  [Gelişmiş] toplam epoch (38): hesaplanan=38  rapor=38
+OK  [Gelişmiş] r32 eğitim kaybı E1: hesaplanan=0.6884  rapor=0.688
+OK  [Gelişmiş] r32 eğitim kaybı E15: hesaplanan=0.3153  rapor=0.315
+OK  [Gelişmiş] r32 doğrulama kaybı E1: hesaplanan=0.4583  rapor=0.458
+OK  [Gelişmiş] r32 doğrulama kaybı E11: hesaplanan=0.2971  rapor=0.297
+OK  [Gelişmiş] r32 E12 WER: hesaplanan=11.0398  rapor=11.04
+OK  [Bellek] advanced_raw_r8_lr1e5_v2 tepe ayrılan MiB: hesaplanan=3801  rapor=3801
+OK  [Bellek] advanced_raw_r8_lr1e5_v2 tepe rezerve MiB: hesaplanan=4714  rapor=4714
+OK  [Bellek] advanced_raw_r16_lr1e5 tepe ayrılan MiB: hesaplanan=3825  rapor=3825
+OK  [Bellek] advanced_raw_r16_lr1e5 tepe rezerve MiB: hesaplanan=4486  rapor=4486
+OK  [Bellek] advanced_raw_r32_lr1e5_v2 tepe ayrılan MiB: hesaplanan=3860  rapor=3860
+OK  [Bellek] advanced_raw_r32_lr1e5_v2 tepe rezerve MiB: hesaplanan=4466  rapor=4466
+OK  [Bellek] 3801 MiB → GiB: hesaplanan=3.7119  rapor=3.71
+OK  [Bellek] 3860 MiB → GiB: hesaplanan=3.7695  rapor=3.77
+OK  [Test] clean tr WER baz: hesaplanan=15.1982  rapor=15.2
+OK  [Test] clean tr WER LoRA: hesaplanan=14.4824  rapor=14.48
+OK  [Test] clean en WER baz: hesaplanan=7.617  rapor=7.62
+OK  [Test] clean en WER LoRA: hesaplanan=7.1489  rapor=7.15
+OK  [Test] clean all WER baz: hesaplanan=10.9217  rapor=10.92
+OK  [Test] clean all WER LoRA: hesaplanan=10.3457  rapor=10.35
+OK  [Test] 20 all WER baz: hesaplanan=14.0663  rapor=14.07
+OK  [Test] 20 all WER LoRA: hesaplanan=13.4902  rapor=13.49
+OK  [Test] 10 all WER baz: hesaplanan=25.156  rapor=25.16
+OK  [Test] 10 all WER LoRA: hesaplanan=22.7316  rapor=22.73
+OK  [Test] 5 all WER baz: hesaplanan=37.8301  rapor=37.83
+OK  [Test] 5 all WER LoRA: hesaplanan=34.7336  rapor=34.73
+OK  [Test] 0 all WER baz: hesaplanan=68.819  rapor=68.82
+OK  [Test] 0 all WER LoRA: hesaplanan=53.7926  rapor=53.79
+OK  [Test] 0 tr WER baz: hesaplanan=86.8392  rapor=86.84
+OK  [Test] 0 tr WER LoRA: hesaplanan=62.0044  rapor=62.0
+OK  [Test] 0 en WER baz: hesaplanan=54.8936  rapor=54.89
+OK  [Test] 0 en WER LoRA: hesaplanan=47.4468  rapor=47.45
+OK  [Test] clean tr CER baz: hesaplanan=3.534  rapor=3.53
+OK  [Test] clean tr CER LoRA: hesaplanan=3.2663  rapor=3.27
+OK  [Test] clean en CER baz: hesaplanan=3.1803  rapor=3.18
+OK  [Test] clean en CER LoRA: hesaplanan=3.0775  rapor=3.08
+OK  [Test] clean all CER baz: hesaplanan=3.3536  rapor=3.35
+OK  [Test] clean all CER LoRA: hesaplanan=3.17  rapor=3.17
+OK  [Test] clean göreceli iyileşme %: hesaplanan=5.275  rapor=5.3
+OK  [Test] 20 göreceli iyileşme %: hesaplanan=4.096  rapor=4.1
+OK  [Test] 10 göreceli iyileşme %: hesaplanan=9.637  rapor=9.6
+OK  [Test] 5 göreceli iyileşme %: hesaplanan=8.185  rapor=8.2
+OK  [Test] 0 göreceli iyileşme %: hesaplanan=21.835  rapor=21.8
+OK  [Bootstrap] clean tr %95 GA alt (JSON ile): hesaplanan=-0.4494  rapor=-0.44943820224719044
+OK  [Bootstrap] clean tr %95 GA üst (JSON ile): hesaplanan=1.7857  rapor=1.785714285714285
+OK  [Bootstrap] clean en %95 GA alt (JSON ile): hesaplanan=-0.227  rapor=-0.22698391197755802
+OK  [Bootstrap] clean en %95 GA üst (JSON ile): hesaplanan=1.2437  rapor=1.2437150951525449
+OK  [Bootstrap] clean all %95 GA alt (JSON ile): hesaplanan=-0.0467  rapor=-0.04666573732235831
+OK  [Bootstrap] clean all %95 GA üst (JSON ile): hesaplanan=1.1716  rapor=1.1716488559339053
+OK  [Bootstrap] clean genel %99 GA alt: hesaplanan=-0.2412  rapor=-0.24
+OK  [Bootstrap] clean genel %99 GA üst: hesaplanan=1.3606  rapor=1.36
+OK  [Bootstrap] clean genel p (iki yönlü): hesaplanan=0.074  rapor=0.074
+OK  [Bootstrap] 20 tr %95 GA alt (JSON ile): hesaplanan=-1.0046  rapor=-1.004578382235793
+OK  [Bootstrap] 20 tr %95 GA üst (JSON ile): hesaplanan=2.0907  rapor=2.090662469771695
+OK  [Bootstrap] 20 en %95 GA alt (JSON ile): hesaplanan=-0.3331  rapor=-0.33312217438049113
+OK  [Bootstrap] 20 en %95 GA üst (JSON ile): hesaplanan=1.6936  rapor=1.6936213419198078
+OK  [Bootstrap] 20 all %95 GA alt (JSON ile): hesaplanan=-0.3038  rapor=-0.3038326361369168
+OK  [Bootstrap] 20 all %95 GA üst (JSON ile): hesaplanan=1.5128  rapor=1.5127875034211506
+OK  [Bootstrap] 20 genel %99 GA alt: hesaplanan=-0.555  rapor=-0.56
+OK  [Bootstrap] 20 genel %99 GA üst: hesaplanan=1.7788  rapor=1.78
+OK  [Bootstrap] 20 genel p (iki yönlü): hesaplanan=0.217  rapor=0.217
+OK  [Bootstrap] 10 tr %95 GA alt (JSON ile): hesaplanan=-1.5467  rapor=-1.546687299893278
+OK  [Bootstrap] 10 tr %95 GA üst (JSON ile): hesaplanan=16.0076  rapor=16.00756487384391
+OK  [Bootstrap] 10 en %95 GA alt (JSON ile): hesaplanan=-0.869  rapor=-0.8689618614865995
+OK  [Bootstrap] 10 en %95 GA üst (JSON ile): hesaplanan=1.9387  rapor=1.938741455784354
+OK  [Bootstrap] 10 all %95 GA alt (JSON ile): hesaplanan=-0.6121  rapor=-0.6121367223401906
+OK  [Bootstrap] 10 all %95 GA üst (JSON ile): hesaplanan=7.6308  rapor=7.630788479563715
+OK  [Bootstrap] 10 genel %99 GA alt: hesaplanan=-1.0824  rapor=-1.08
+OK  [Bootstrap] 10 genel %99 GA üst: hesaplanan=9.2982  rapor=9.3
+OK  [Bootstrap] 10 genel p (iki yönlü): hesaplanan=0.255  rapor=0.255
+OK  [Bootstrap] 5 tr %95 GA alt (JSON ile): hesaplanan=0.6172  rapor=0.6172149803434749
+OK  [Bootstrap] 5 tr %95 GA üst (JSON ile): hesaplanan=6.0356  rapor=6.035587168204181
+OK  [Bootstrap] 5 en %95 GA alt (JSON ile): hesaplanan=0.2166  rapor=0.2166284114828501
+OK  [Bootstrap] 5 en %95 GA üst (JSON ile): hesaplanan=5.7811  rapor=5.7811247686325355
+OK  [Bootstrap] 5 all %95 GA alt (JSON ile): hesaplanan=1.1511  rapor=1.15108767329162
+OK  [Bootstrap] 5 all %95 GA üst (JSON ile): hesaplanan=5.0909  rapor=5.090926394566651
+OK  [Bootstrap] 5 genel %99 GA alt: hesaplanan=0.7063  rapor=0.71
+OK  [Bootstrap] 5 genel %99 GA üst: hesaplanan=5.6034  rapor=5.6
+OK  [Bootstrap] 5 genel p (iki yönlü): hesaplanan=0.001  rapor=0.001
+OK  [Bootstrap] 0 tr %95 GA alt (JSON ile): hesaplanan=10.2329  rapor=10.232878481874259
+OK  [Bootstrap] 0 tr %95 GA üst (JSON ile): hesaplanan=44.2756  rapor=44.27562242876932
+OK  [Bootstrap] 0 en %95 GA alt (JSON ile): hesaplanan=-0.2987  rapor=-0.29868289646642804
+OK  [Bootstrap] 0 en %95 GA üst (JSON ile): hesaplanan=19.8417  rapor=19.841734140237264
+OK  [Bootstrap] 0 all %95 GA alt (JSON ile): hesaplanan=6.9198  rapor=6.919769845856272
+OK  [Bootstrap] 0 all %95 GA üst (JSON ile): hesaplanan=25.0645  rapor=25.06448415407071
+OK  [Bootstrap] 0 genel %99 GA alt: hesaplanan=4.9878  rapor=4.99
+OK  [Bootstrap] 0 genel %99 GA üst: hesaplanan=29.7535  rapor=29.75
+OK  [Bootstrap] 0 genel p (iki yönlü): hesaplanan=0.0  rapor=0.0
+OK  [Bootstrap] 5 tr p (iki yönlü): hesaplanan=0.014  rapor=0.014
+OK  [Bootstrap] 5 en p (iki yönlü): hesaplanan=0.031  rapor=0.031
+OK  [Bootstrap] 0 en p (iki yönlü): hesaplanan=0.077  rapor=0.077
+OK  [Bootstrap] 0 tr p (iki yönlü): hesaplanan=0.0  rapor=0.0
+OK  [Bootstrap] 0 dB TR %99,5 GA alt: hesaplanan=6.9226  rapor=6.92
+OK  [Bootstrap] 0 dB TR %99,5 GA üst: hesaplanan=54.3237  rapor=54.32
+OK  [Normalizasyon] baseline tr WER (kesme işareti silinerek): hesaplanan=14.0113  rapor=14.01
+OK  [Normalizasyon] baseline all WER (kesme işareti silinerek): hesaplanan=10.4019  rapor=10.4
+OK  [Normalizasyon] lora tr WER (kesme işareti silinerek): hesaplanan=12.9944  rapor=12.99
+OK  [Normalizasyon] lora all WER (kesme işareti silinerek): hesaplanan=9.7199  rapor=9.72
+OK  [Normalizasyon] TR referansta kesme işaretli cümle: hesaplanan=36  rapor=36
+OK  [Hata türü] clean baseline S%: hesaplanan=8.1853  rapor=8.19
+OK  [Hata türü] clean baseline D%: hesaplanan=1.1522  rapor=1.15
+OK  [Hata türü] clean baseline I%: hesaplanan=1.5843  rapor=1.58
+OK  [Hata türü] clean baseline aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] clean baseline döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hata türü] referans kelime N: hesaplanan=4166  rapor=4166
+OK  [Hata türü] clean lora S%: hesaplanan=7.5372  rapor=7.54
+OK  [Hata türü] clean lora D%: hesaplanan=1.4882  rapor=1.49
+OK  [Hata türü] clean lora I%: hesaplanan=1.3202  rapor=1.32
+OK  [Hata türü] clean lora aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] clean lora döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hata türü] 20 baseline aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] 20 baseline döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hata türü] 20 lora aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] 20 lora döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hata türü] 10 baseline S%: hesaplanan=17.8829  rapor=17.88
+OK  [Hata türü] 10 baseline D%: hesaplanan=2.2564  rapor=2.26
+OK  [Hata türü] 10 baseline I%: hesaplanan=5.0168  rapor=5.02
+OK  [Hata türü] 10 baseline aday >1,5x: hesaplanan=1  rapor=1
+OK  [Hata türü] 10 baseline döngü ≥4x: hesaplanan=1  rapor=1
+OK  [Hata türü] 10 lora S%: hesaplanan=18.3149  rapor=18.31
+OK  [Hata türü] 10 lora D%: hesaplanan=1.8483  rapor=1.85
+OK  [Hata türü] 10 lora I%: hesaplanan=2.5684  rapor=2.57
+OK  [Hata türü] 10 lora aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] 10 lora döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hata türü] 5 baseline S%: hesaplanan=28.2765  rapor=28.28
+OK  [Hata türü] 5 baseline D%: hesaplanan=4.3447  rapor=4.34
+OK  [Hata türü] 5 baseline I%: hesaplanan=5.2088  rapor=5.21
+OK  [Hata türü] 5 baseline aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] 5 baseline döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hata türü] 5 lora S%: hesaplanan=27.6284  rapor=27.63
+OK  [Hata türü] 5 lora D%: hesaplanan=2.3284  rapor=2.33
+OK  [Hata türü] 5 lora I%: hesaplanan=4.7768  rapor=4.78
+OK  [Hata türü] 5 lora aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] 5 lora döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hata türü] 0 baseline S%: hesaplanan=44.4071  rapor=44.41
+OK  [Hata türü] 0 baseline D%: hesaplanan=5.3529  rapor=5.35
+OK  [Hata türü] 0 baseline I%: hesaplanan=19.059  rapor=19.06
+OK  [Hata türü] 0 baseline aday >1,5x: hesaplanan=8  rapor=8
+OK  [Hata türü] 0 baseline döngü ≥4x: hesaplanan=6  rapor=6
+OK  [Hata türü] 0 lora S%: hesaplanan=43.1829  rapor=43.18
+OK  [Hata türü] 0 lora D%: hesaplanan=3.2405  rapor=3.24
+OK  [Hata türü] 0 lora I%: hesaplanan=7.3692  rapor=7.37
+OK  [Hata türü] 0 lora aday >1,5x: hesaplanan=0  rapor=0
+OK  [Hata türü] 0 lora döngü ≥4x: hesaplanan=0  rapor=0
+OK  [Hız] baseline RTF temiz: hesaplanan=0.0464  rapor=0.046
+OK  [Hız] baseline medyan üretim s: hesaplanan=0.4001  rapor=0.4
+OK  [Hız] baseline ort. çıktı kelime: hesaplanan=20.575  rapor=20.57
+OK  [Hız] lora RTF temiz: hesaplanan=0.0763  rapor=0.076
+OK  [Hız] lora medyan üretim s: hesaplanan=0.8175  rapor=0.82
+OK  [Hız] lora ort. çıktı kelime: hesaplanan=20.415  rapor=20.41
+OK  [Hız] baseline ort. belirteç: hesaplanan=36.145  rapor=36.15
+OK  [Hız] baseline medyan s/belirteç: hesaplanan=0.0112  rapor=0.011
+OK  [Hız] lora ort. belirteç: hesaplanan=36.265  rapor=36.27
+OK  [Hız] lora medyan s/belirteç: hesaplanan=0.0254  rapor=0.025
+OK  [Hız] baz ilk 50 kayıt ort s: hesaplanan=0.8539  rapor=0.85
+OK  [Hız] baz son 50 kayıt ort s: hesaplanan=0.2804  rapor=0.28
+OK  [Vosk] tr WER: hesaplanan=32.3789  rapor=32.38
+OK  [Vosk] tr CER: hesaplanan=11.038  rapor=11.04
+OK  [Vosk] en WER: hesaplanan=26.0  rapor=26.0
+OK  [Vosk] en CER: hesaplanan=13.9111  rapor=13.91
+OK  [Vosk] all WER: hesaplanan=28.7806  rapor=28.78
+OK  [Vosk] all CER: hesaplanan=12.5037  rapor=12.5
+OK  [Vosk] RTF (CPU): hesaplanan=0.0868  rapor=0.087
+OK  [Vosk] tr rakamlı cümle sayısı: hesaplanan=16  rapor=16
+OK  [Vosk] tr rakamsız WER: hesaplanan=29.0448  rapor=29.04
+OK  [Vosk] en rakamlı cümle sayısı: hesaplanan=16  rapor=16
+OK  [Vosk] en rakamsız WER: hesaplanan=23.6412  rapor=23.64
+
+TOPLAM: 249 kontrol, 249 doğru, 0 hatalı

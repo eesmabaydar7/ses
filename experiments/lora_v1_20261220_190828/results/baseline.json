@@ -1,0 +1,1827 @@
+{
+  "metrics": [
+    {
+      "lang": "tr",
+      "count": 100,
+      "wer": 0.16280353200883002,
+      "cer": 0.04027788042273298,
+      "rtf": 0.03443345252441565
+    },
+    {
+      "lang": "en",
+      "count": 100,
+      "wer": 0.06499535747446611,
+      "cer": 0.027538051153302996,
+      "rtf": 0.025992985592789095
+    },
+    {
+      "lang": "all",
+      "count": 200,
+      "wer": 0.10968229954614221,
+      "cer": 0.03409826083647296,
+      "rtf": 0.03083379210363871
+    }
+  ],
+  "predictions": [
+    {
+      "path": "data/prepared/tr/test/00000.wav",
+      "text": "mesela dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan 35 mm'dir",
+      "lang": "tr",
+      "id": "1685",
+      "seconds": 14.4,
+      "prediction": " Mesela dünyadaki en yaygın harekesiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan 35 mm'dir.",
+      "elapsed": 1.667090700007975
+    },
+    {
+      "path": "data/prepared/tr/test/00001.wav",
+      "text": "üniversitedeki araştırmacılar iki bileşik böbrek işlevini engelleyebilecek kristaller meydana getirmek için birbiriyle reaksiyona giriyor dediler",
+      "lang": "tr",
+      "id": "1696",
+      "seconds": 12.96,
+      "prediction": " Üniversitedeki araştırmacılar iki bileşik böbrek işlevini engelleyebilecek kristallen meydana getirmek için birbiriyle reaksiyona giriyor dediler.",
+      "elapsed": 0.47088649999932386
+    },
+    {
+      "path": "data/prepared/tr/test/00002.wav",
+      "text": "birleşik devletler'deki princeton üniversitesi ve i̇sveç'teki uppsala üniversitesi'nden araştırmacılar türlerin yalnızca iki nesilde evrimleştiğini bildirdi. halbuki bu sürecin endemik bir darwin ispinozu geospiza fortes ve göçmen kaktüs ispinozu geospiza conirostris arasındaki üreme nedeniyle çok daha uzun sürdüğüne inanılıyordu",
+      "lang": "tr",
+      "id": "1735",
+      "seconds": 25.92,
+      "prediction": " Birleşik Devletler'deki Princeton Üniversitesi ve İsveç'teki Uppsala Üniversitesi'nden araştırmacılar türlülerin yalnızca iki nesilde evrimleştiğine bildirdi. Halbuki bu sürecin endemik bir Darwin ispinozu Geospiza Fortes ve Göçmen Kaktüs ispinozu Geospiza Conerostres arasındaki üreme nedeniyle çok daha uzun sürdüğüne inanılıyordu.",
+      "elapsed": 1.0255933000007644
+    },
+    {
+      "path": "data/prepared/tr/test/00003.wav",
+      "text": "evrendeki her şey maddeden oluşur her madde atomlar denilen küçük parçacıklardan oluşur",
+      "lang": "tr",
+      "id": "1698",
+      "seconds": 7.44,
+      "prediction": " Evrendeki her şey maddenin oluşur. Her madde atomlar delinen küçük parçacıklardan oluşur.",
+      "elapsed": 0.28789159998996183
+    },
+    {
+      "path": "data/prepared/tr/test/00004.wav",
+      "text": "kilisenin merkezi otoritesi bin yılı aşkın süredir roma'da bulunuyordu güç ve paranın burada yoğunlaşması birçok kişinin bu ilkeye uygun davranılıp davranılmadığını sorgulamasına neden oldu",
+      "lang": "tr",
+      "id": "1878",
+      "seconds": 16.68,
+      "prediction": " Kilisen'in merkezi otoritesi bin yılı aşkın süredir Roma'da bulunuyordu. Güç ve paranın burada yoğunlaşması birçok kişinin bu ilkiye uygun davranılıp davranılmadığını sorgulamasına neden oldu.",
+      "elapsed": 0.6228806000144687
+    },
+    {
+      "path": "data/prepared/tr/test/00005.wav",
+      "text": "gianarlo fisichella arabasının kontrolünü kaybetti ve starttan çok kısa bir süre sonra yarışı bitirdi",
+      "lang": "tr",
+      "id": "1853",
+      "seconds": 11.94,
+      "prediction": " Cihan Arlu fisicelle arabasının kontrolünü kaybetti ve starttan çok kısa bir süre sonra yarışı bitirdi.",
+      "elapsed": 0.33433189999777824
+    },
+    {
+      "path": "data/prepared/tr/test/00006.wav",
+      "text": "ancak tüberkülozlu insanlar grubunun tamamındaki xdr-tb oranı hala düşük düzeyde toplam 330.000 kişiden 6.000'ine güney afrika'da belirli bir zamanda bulaştı",
+      "lang": "tr",
+      "id": "1997",
+      "seconds": 15.06,
+      "prediction": " Ancak Tuberculosis İnsanlar Grup'ün tamamındaki X-DRTB oranı hala düşük düzeyde. Toplam 330.000 kişiden 6000'ini Güney Afrika'da belirli bir zamanda bulaştı.",
+      "elapsed": 0.5450640000053681
+    },
+    {
+      "path": "data/prepared/tr/test/00007.wav",
+      "text": "kendi hükümetiniz dışındaki hükümetlerin tavsiyelerine de danışabilirsiniz ancak onların tavsiyeleri kendi vatandaşlarına yöneliktir",
+      "lang": "tr",
+      "id": "1666",
+      "seconds": 13.92,
+      "prediction": " Kendi hükümetiniz dışındaki hükümetlerin tahsiyerine de danışabilirsiniz. Ancak onların tahsiyeri kendi vatandaşlarına yöneliktir.",
+      "elapsed": 0.39937229998758994
+    },
+    {
+      "path": "data/prepared/tr/test/00008.wav",
+      "text": "benzer sayılır ama genellikle alp tarzı kayak turu veya dağcılıktan biraz farklıdır bu sporlar dik arazide yapılır ve çok daha sert kayaklar ve botlar gerektirir",
+      "lang": "tr",
+      "id": "1985",
+      "seconds": 14.88,
+      "prediction": " Benzer sayılır ama genellikle alp tarzı kayakturu veya dağcılıktan biraz farklıdır. Bu sporlar dik arazide yapılır ve çok daha sert kayaklar ve botlar gerektirir.",
+      "elapsed": 0.4973844999913126
+    },
+    {
+      "path": "data/prepared/tr/test/00009.wav",
+      "text": "bir gözlemci sokaklarında çetelerinin dolaşarak mağazaları yağmalamasıyla bişkek'in bir anarşi durumuna saplandığını söyledi",
+      "lang": "tr",
+      "id": "1699",
+      "seconds": 12.12,
+      "prediction": " Bir gözlemci sokaklarında çetelerinin dolaşarak mağazaları yağmalamasıyla, pişkek'in bir anarşi durumuna saplanacağını söyledi.",
+      "elapsed": 0.388598199991975
+    },
+    {
+      "path": "data/prepared/tr/test/00010.wav",
+      "text": "1920'lerde çoğu vatandaş ve ulusun egemen tavrı barışçılık ve izolasyondu",
+      "lang": "tr",
+      "id": "1988",
+      "seconds": 10.74,
+      "prediction": " 1920'lerde çoğu vatandaş ve ulusun Egemen tavrı, barışçılık ve izolasyondu.",
+      "elapsed": 0.33314050000626594
+    },
+    {
+      "path": "data/prepared/tr/test/00011.wav",
+      "text": "sıcak çikolata belçika standartlarındadır meyve suları pahalı fakat muhteşemdir",
+      "lang": "tr",
+      "id": "1720",
+      "seconds": 7.26,
+      "prediction": " Sıcak çikolata, belçika standartlarındadır. Meyve suları pahalı fakat muhteşemdir.",
+      "elapsed": 0.3450365000171587
+    },
+    {
+      "path": "data/prepared/tr/test/00012.wav",
+      "text": "kayak rotasını yürüyüş rotasının bir benzeri olarak düşünün",
+      "lang": "tr",
+      "id": "1839",
+      "seconds": 7.8,
+      "prediction": " Kayak rotasını, yürüyüş rotasının bir benzeri olarak düşünün.",
+      "elapsed": 0.20307109999703243
+    },
+    {
+      "path": "data/prepared/tr/test/00013.wav",
+      "text": "yirminci yüzyılda gerçekleştirilen araştırmalar iki farklı genetik varyasyon havuzu olduğunu göstermiştir gizli ve dışa vurulan",
+      "lang": "tr",
+      "id": "1914",
+      "seconds": 9.78,
+      "prediction": " 20. yüzyıldaki alçaklaştırılan araştırmalar iki parti genetik variasyon havuzu olduğunu göstermiştir. Gizli ve dışa vuruldu.",
+      "elapsed": 0.43153699999675155
+    },
+    {
+      "path": "data/prepared/tr/test/00014.wav",
+      "text": "köprünün brezilya gümrük kontrol noktalarının tamamlanmasının beklendiği eylül 2017'de tamamen faaliyete geçmesi planlanıyor",
+      "lang": "tr",
+      "id": "1800",
+      "seconds": 14.16,
+      "prediction": " Çöprünün, Brezilya Gümrük Kontrol noktalarının tamamlanmasının beklediği Eylül 2017'de tamamen faaliyete geçmesi planlanıyor.",
+      "elapsed": 0.5042051000054926
+    },
+    {
+      "path": "data/prepared/tr/test/00015.wav",
+      "text": "kuzeyde ve kolayca ulaşılabilecek mesafede romantik ve büyüleyici sintra kasabası vardır ve lord byron tarafından ihtişamına olan övgüsünün kaydedilmesinin ardından yabancılar tarafından ünlenmiştir",
+      "lang": "tr",
+      "id": "1950",
+      "seconds": 19.38,
+      "prediction": " Kuzeyde ve kolayca ulaşabilecek mesafede romantik ve büyüleyici Sintra kasabası vardır ve Lord Birin tarafından ihtişamına olan ölgüsünün kaydedilmesinin ardından yabancılar tarafından önlenmiştir.",
+      "elapsed": 0.5538670000096317
+    },
+    {
+      "path": "data/prepared/tr/test/00016.wav",
+      "text": "gezegenin nehirlerinden okyanuslara dökülen suyun tam yüzde 20'si amazon'dan geliyor",
+      "lang": "tr",
+      "id": "1875",
+      "seconds": 10.2,
+      "prediction": " Gezegenin nehirlerinden okyanuslara dökülen suyun tam %20'si Amazon'dan geliyor.",
+      "elapsed": 0.2810511999996379
+    },
+    {
+      "path": "data/prepared/tr/test/00017.wav",
+      "text": "son olarak böcekler kemirgenler kertenkeleler ve kuşlar gibi birçok küçük avı yiyen birçok küçük kedi serbest bırakılan evcil kediler dahil vardır",
+      "lang": "tr",
+      "id": "1933",
+      "seconds": 13.32,
+      "prediction": " Son olarak böcekler, kemirgenler, kertenkeliler ve kuşlar gibi birçok küçük avayı yiyen birçok küçük kedi serbest bırakılan evcil kediler dahil vardır.",
+      "elapsed": 0.4789757000107784
+    },
+    {
+      "path": "data/prepared/tr/test/00018.wav",
+      "text": "i̇talya'nın diğer pek çok kentinde ve dünyanın geri kalan kısmında özellikle polonya'da roma'dakilere benzeyen ve çok sayıda kişi tarafından izlenen dev ekranlar kuruldu",
+      "lang": "tr",
+      "id": "1840",
+      "seconds": 12.12,
+      "prediction": " İtalya'nın diğer pek çok kentinde ve dünyanın geri kalan kısmında özellikle Polonya'da, Roma'dakilere benzeyen ve çok sayıda kişi tarafından izlenen dev ekranlar kuruldu.",
+      "elapsed": 0.5284860999963712
+    },
+    {
+      "path": "data/prepared/tr/test/00019.wav",
+      "text": "blog yazma işbirliğine kapı aralayan ve öğrencilerin öğrenmeyi geleneksel okul müfredatının çok ötesine taşımaya teşvik eden bir araçtır",
+      "lang": "tr",
+      "id": "1787",
+      "seconds": 11.52,
+      "prediction": " Block yazma iş birliğine kapı aralayan ve öğrencilerin öğrenmeyi gelineksel okul müfredadının çok ötesine taşımaya teşvik eden bir araçtır.",
+      "elapsed": 0.3828712999820709
+    },
+    {
+      "path": "data/prepared/tr/test/00020.wav",
+      "text": "hastane diğer insanların muhtemel enfeksiyonunu önlemek için hastayı diğerlerinden tecrit etmeyi içeren bir enfeksiyon kontrol protokolü izledi",
+      "lang": "tr",
+      "id": "1938",
+      "seconds": 9.72,
+      "prediction": " Hastane et diğer insanların muhtemel infeksiyonunu ölemek için hastayı diğerlerinden tercih etmeyi içeren bir infeksiyon kontrol protokolü izledi.",
+      "elapsed": 0.39800660000764765
+    },
+    {
+      "path": "data/prepared/tr/test/00021.wav",
+      "text": "fakat kaptanın kalesini kaybetmesinin ardından hindistan sadece 36 puan alarak vuruş sırasını bitirebilmek için 7 kale kaybetti",
+      "lang": "tr",
+      "id": "1693",
+      "seconds": 16.56,
+      "prediction": " Fakat, kaptanın kalesini kaybetmesinin ardından Hindistan sadece 36 puan alarak Vuruç sırasında bitirebilmek için Yedi Kale kaybetti.",
+      "elapsed": 0.4120035999803804
+    },
+    {
+      "path": "data/prepared/tr/test/00022.wav",
+      "text": "daha önce maliyet tasarrufu ve işlevsellik faktörleri için dünya çapında piyasaya sürülen asus eee pc 2007 taipei bt ayında sıcak bir gündem maddesi haline geldi",
+      "lang": "tr",
+      "id": "1725",
+      "seconds": 18.6,
+      "prediction": " Daha önce maliyet tasarrufu ve işlevsellik faktörleri için dünya çapında piyasaya surulan ASUS EEEP'si 2007 Tayyipay BT ayında sıcak bir günden maddesi haline geldi.",
+      "elapsed": 0.480148000002373
+    },
+    {
+      "path": "data/prepared/tr/test/00023.wav",
+      "text": "liggins hastanede çalışmaktayken işten arta kalan zamanda prematüre doğumu incelemeye başladı",
+      "lang": "tr",
+      "id": "1887",
+      "seconds": 11.28,
+      "prediction": " Ligins hastanede çalışmakta iken işten arta kalan zamanda primatüre doğumu incelemeye başladı.",
+      "elapsed": 0.31228279997594655
+    },
+    {
+      "path": "data/prepared/tr/test/00024.wav",
+      "text": "nextgen faa'nın uçakların daha kısa güzergahlarda uçuş yapmalarına her sene milyonlarca galon yakıt tasarruf edilmesine ve karbon emisyonlarını düşürülmesine olanak tanıyacağını ileri sürdüğü bir sistemdir",
+      "lang": "tr",
+      "id": "1862",
+      "seconds": 13.8,
+      "prediction": " Nextgen FAA'nın uçakların daha kısa güzel yahlarda uçuş yapmalarına her sene milyonlarca galonu yakıt tasarruf edilmesine ve karbon emisyonlarını düşürülmesine olanak tanıyacağına ileri sürdüğü bir sistemdir.",
+      "elapsed": 0.6838836000242736
+    },
+    {
+      "path": "data/prepared/tr/test/00025.wav",
+      "text": "bazı bölgelerde suyu bir dakika kaynatmak yeterlidir diğer bölgelerde ise suyun kaynaması için birkaç dakika daha gerekir",
+      "lang": "tr",
+      "id": "1674",
+      "seconds": 14.7,
+      "prediction": " Bazı bölgelerde suyu 1 dakika kaynatmak yeterlidir. Diğer bölgelerde ise suyun kaynaması için birkaç dakika daha gerekir.",
+      "elapsed": 0.38930789998266846
+    },
+    {
+      "path": "data/prepared/tr/test/00026.wav",
+      "text": "söylentileri siyasi gevezelik ve aptallık olarak değerlendirdi",
+      "lang": "tr",
+      "id": "1957",
+      "seconds": 7.8,
+      "prediction": " Söylentileri siyasi gevezelik ve aptallık olarak değerlendirdi.",
+      "elapsed": 0.23139940001419745
+    },
+    {
+      "path": "data/prepared/tr/test/00027.wav",
+      "text": "maria'nın altında daha ince dağlık bölgelerde daha kalındır",
+      "lang": "tr",
+      "id": "1700",
+      "seconds": 8.34,
+      "prediction": " Maria'nın altında daha ince dağlık bölgelerde daha kalındır.",
+      "elapsed": 0.22062189999269322
+    },
+    {
+      "path": "data/prepared/tr/test/00028.wav",
+      "text": "saint petersburg gemi seyahatleri şehirde zaman geçirmeyi de içerir. turistik gemi yolcuları vize gereksinimlerinden muaftır şartları kontrol edin",
+      "lang": "tr",
+      "id": "1865",
+      "seconds": 16.56,
+      "prediction": " Seyint, Petersburg, gemi sayahatleri şehirde zaman geçirmeyi de içerir. Turistik gemi yolcuları vize gereksinimlerinden muhaftır. Parantez içinde şartları kontrol edin.",
+      "elapsed": 0.520782000006875
+    },
+    {
+      "path": "data/prepared/tr/test/00029.wav",
+      "text": "53 yaşındaki cuomo valiliğe bu yılın başında başladı ve geçtiiğimiz ay eşcinsel bireylerin evliliğini yasal hale getiren bir kanuna imza attı",
+      "lang": "tr",
+      "id": "1722",
+      "seconds": 13.26,
+      "prediction": " 53 yaşındaki Komo, Valye'ye bu yılın başında başladı ve geçtiğimiz ay eşcinsel bireylerin evliliğini yasal hali getiren bir kanına imza attı.",
+      "elapsed": 0.4457277999899816
+    },
+    {
+      "path": "data/prepared/tr/test/00030.wav",
+      "text": "şehir afrika'dan çok arap havasının esmesi nedeniyle ülkenin diğer şehirleriyle tam bir tezat oluşturuyor",
+      "lang": "tr",
+      "id": "1958",
+      "seconds": 12.42,
+      "prediction": " Şehir Afrika'dan çok Arap havasının esmesine denilen ülkenin diğer şehirleriyle tam bir tezap oluşturuyor.",
+      "elapsed": 0.3280442999966908
+    },
+    {
+      "path": "data/prepared/tr/test/00031.wav",
+      "text": "aynı ay başka bir yolcu uçağı meşhed'deki bir pisti aşarak bir duvara çarptı ve on yedi kişinin ölümüne neden oldu",
+      "lang": "tr",
+      "id": "2004",
+      "seconds": 10.2,
+      "prediction": " Aynı ay başka bir yolcu uçağı meşetteki bir piste aşarak bir duvara çarptı ve 17 kişinin ölümüne neden oldu.",
+      "elapsed": 0.37679119998938404
+    },
+    {
+      "path": "data/prepared/tr/test/00032.wav",
+      "text": "avrupa nispeten küçük ama birçok bağımsız ülkenin bulunduğu bir kıtadır normal şartlar altında birden fazla ülkeyi gezmek birçok vize uygulamalarından ve pasaport kontrollerinden geçmek anlamına gelmektedir",
+      "lang": "tr",
+      "id": "1689",
+      "seconds": 16.74,
+      "prediction": " Avrupa nispeden küçük ama birçok bağımsız ülkenin bulunduğu bir kıtadır. Normal şartlar altında birden fazla ülkeyi gezmek, birçok vize uygulamanlarından ve pasaport o kontrollerinden geçmek anlamına gelmektedir.",
+      "elapsed": 0.7206532999989577
+    },
+    {
+      "path": "data/prepared/tr/test/00033.wav",
+      "text": "fisyon bombası birçok proton ve nötrona sahip bir atom çekirdeğini bir araya getirmek için enerji alması ilkesine göre çalışır",
+      "lang": "tr",
+      "id": "1815",
+      "seconds": 9.12,
+      "prediction": " Fisyon bombası birçok proton ve nötrona sahip bir atom çekirdeğini bir araya getirmek için enerji alması ilkesine göre çalışır.",
+      "elapsed": 0.37687509998795576
+    },
+    {
+      "path": "data/prepared/tr/test/00034.wav",
+      "text": "ağır vergilendirmeye tabi ülkelere seyahat eden yolcular özellikle alkollü içeceklerden ve tütün mamullerinden bazen önemli ölçüde tasarruf edebilir",
+      "lang": "tr",
+      "id": "1829",
+      "seconds": 11.82,
+      "prediction": " Ağır vergilendirmeye tabi ülkelere, seyahat eden yolcular, özellikle alkorili içceklerden ve tütün mağmullerinden bazen önemli ölçüde tasarruf edebilir.",
+      "elapsed": 0.5374014000117313
+    },
+    {
+      "path": "data/prepared/tr/test/00035.wav",
+      "text": "bu teoriler bazı insanların yaptıkları şeyleri arzu etmelerine sebebiyet veren şeylere ve çevrelerindeki şeylerin onlara belirli şeyleri yapıp yapmamasına sebep olan şeyler ile ilgilenir",
+      "lang": "tr",
+      "id": "1711",
+      "seconds": 12.84,
+      "prediction": " Bu teoriler, bazı insanların yaptıkları şeyleri arzu etmelerine sebebiyet veren şeylere ve çevrenir ki şeylerin onlara belirli şeyleri yapıp yapmasına sebep olan şeyleri ile ilgilenir.",
+      "elapsed": 0.5180724000092596
+    },
+    {
+      "path": "data/prepared/tr/test/00036.wav",
+      "text": "sızdırılan belgenin filistin'in 1967'de gerçekleşen arap-i̇srail savaşından önceki sınırlara dönülmesini talep ettiği sınır anlaşmazlığından bahsettiği iddia edilmektedir",
+      "lang": "tr",
+      "id": "1665",
+      "seconds": 15.84,
+      "prediction": " Sızırılan belgenin Filistin 1967'de gerçekleşen Arap-Isra'ya savaşından önceki sınırlara dönülmesini talep ettiği sınır anlaşmazlığından bahsettiği iddia edilmektedir.",
+      "elapsed": 0.625783199997386
+    },
+    {
+      "path": "data/prepared/tr/test/00037.wav",
+      "text": "daha geleneksel kiliseler paskalya hafta sonu boyunca cumartesi gecesi paskalya nöbeti düzenlerler ve cemaatler genellikle mesih'in dirilişini kutlamak için gece yarısı kutlamalara başlarlar",
+      "lang": "tr",
+      "id": "1706",
+      "seconds": 15.84,
+      "prediction": " Daha gelenek güzel kiliseler, Pascalli hafta sonra boyunca Cumartesi gecesi, Pascalli nöbeti düzenler ve cemaatler genellikle mehisiğin dirileşini kutlamak için gece yırsık kutlamalara başlarlar.",
+      "elapsed": 0.6372378000232857
+    },
+    {
+      "path": "data/prepared/tr/test/00038.wav",
+      "text": "hidrojen iyonları elektronları kendilerinden sıyrılan protonlardır çünkü hidrojen atomları bir proton ve bir elektrondan oluşur",
+      "lang": "tr",
+      "id": "1814",
+      "seconds": 15.06,
+      "prediction": " Hidrojen ionları, elektronları kendilerinden sıyrılan protonlardır. Çünkü hidrojen atomları bir proton ve bir elektronla oluşur.",
+      "elapsed": 0.34605029999511316
+    },
+    {
+      "path": "data/prepared/tr/test/00039.wav",
+      "text": "bir örgütün işlevsel departmanlarında mümkün olan tüm kaynaklar etkin biçimde kullanıldığında yaratıcılık ve ustalık ortaya çıkabilir",
+      "lang": "tr",
+      "id": "1903",
+      "seconds": 9.3,
+      "prediction": " Bir örgütün, işlesel departmanlarını mümkün olan tüm kaynaklar etkin bir çimde kullanıldığında yaratıcılık ve ustalık ortaya çıkabilir.",
+      "elapsed": 0.41908089999924414
+    },
+    {
+      "path": "data/prepared/tr/test/00040.wav",
+      "text": "güreşçi arkadaşları da luna'ya saygılarını sundular",
+      "lang": "tr",
+      "id": "1747",
+      "seconds": 6.72,
+      "prediction": " Güneşçi arkadaşları da Bunaya saygılarını sundular.",
+      "elapsed": 0.18201759998919442
+    },
+    {
+      "path": "data/prepared/tr/test/00041.wav",
+      "text": "keçilerin ilk kez yaklaşık 10.000 yıl önce i̇ran'ın zagros dağları'nda evcilleştirildikleri tahmin edilmektedir",
+      "lang": "tr",
+      "id": "1701",
+      "seconds": 11.52,
+      "prediction": " Keçilerin ilk kez, yaklaşık 10 bin yıl önce İran'ın Zagros dağlarında ecrileştirilirlerini tahmin ediliriz.",
+      "elapsed": 0.4385189000167884
+    },
+    {
+      "path": "data/prepared/tr/test/00042.wav",
+      "text": "bu oyunculara cihazı havada hareket ettirerek video oyunlarındaki hareket ve eylemleri kontrol etme imkanı sunacaktır",
+      "lang": "tr",
+      "id": "2002",
+      "seconds": 10.38,
+      "prediction": " Bu oyunculara cihazı havada hareket ettirerek video oyunlarındaki hareket ve eylemleri kontrol etme imkanı sunacaktır.",
+      "elapsed": 0.34335949999513105
+    },
+    {
+      "path": "data/prepared/tr/test/00043.wav",
+      "text": "finlandiya muhteşem bir tekne gezintisi merkezidir bin göller ülkesinin binlerce adası da vardır bunlar daha çok göllerde ve kıyı takımadaları olarak görülürler",
+      "lang": "tr",
+      "id": "1856",
+      "seconds": 16.5,
+      "prediction": " Finlandiya muhteşem bir tekne gezintesi merkezidir. Bin göller ülkesinin binlerce adası da vardır. Bunlar daha çok göllerde ve kıyı takım adaları olarak görülürler.",
+      "elapsed": 0.4741605000162963
+    },
+    {
+      "path": "data/prepared/tr/test/00044.wav",
+      "text": "başkomiser chandra shekhar solanki sanığın mahkemeye yüzünü gizleyerek çıktığını söyledi",
+      "lang": "tr",
+      "id": "1669",
+      "seconds": 10.92,
+      "prediction": " Başkomiser Çandrasekhar Solanki sanığın mahkemeye yüzünü gizleyerek çıktığını söyledi.",
+      "elapsed": 0.2591233999992255
+    },
+    {
+      "path": "data/prepared/tr/test/00045.wav",
+      "text": "bölge kuzeyde sahel ile güneyde ve batıda ise atlantik okyanusu ile sınırlanmıştır",
+      "lang": "tr",
+      "id": "1897",
+      "seconds": 12.06,
+      "prediction": " Bölge Kuzeyde Sahel ile Güneyde ve Batı'da ise Atlantik okyanusu ile sınırlanmıştır.",
+      "elapsed": 0.3288035999867134
+    },
+    {
+      "path": "data/prepared/tr/test/00046.wav",
+      "text": "siz anlamına gelen sie ile birlikte tüm isimler her zaman cümle ortasında dahi büyük harfle başlar",
+      "lang": "tr",
+      "id": "1675",
+      "seconds": 11.28,
+      "prediction": " Siz anlamına gelen si ile birlikte tüm isimler her zaman cümle ortasında dahi büyük harfle başlar.",
+      "elapsed": 0.3067037999862805
+    },
+    {
+      "path": "data/prepared/tr/test/00047.wav",
+      "text": "uzun çeneleri ağzının üst kısmında fazladan bir grup diş ile birlikte 70'ten fazla jilet keskinliğinde diş ile doluydu bu da yolunun kesiştiği hiçbir şey için kaçış olmadığı anlamına geliyordu",
+      "lang": "tr",
+      "id": "1869",
+      "seconds": 15.12,
+      "prediction": " Uzun çeneleri ağzının üst kısmında fazladan bir grup diş ile birlikte 70'den fazla cilet keskinliğinde diş ile doluydu. Bu da yolunun kesiştiği hiçbir şey için kaçışı olmadığı anlamına geliyordu.",
+      "elapsed": 0.5703226999903563
+    },
+    {
+      "path": "data/prepared/tr/test/00048.wav",
+      "text": "kanada'nın büyüleyici çift dilli başkenti ottawa kanada'nın geçmişini ve bugününü gözler önüne seren birçok sanat galerisi ve müzeye sahiptir",
+      "lang": "tr",
+      "id": "1777",
+      "seconds": 16.32,
+      "prediction": " Kanada'nın büyüleyici çift dilde başkenti Ottava, Kanada'nın geçmişini ve bugününü gözler önüne seren birçok sanat galerisi ve müzeye sahiptir.",
+      "elapsed": 0.5126951000129338
+    },
+    {
+      "path": "data/prepared/tr/test/00049.wav",
+      "text": "oy sandıkları 1988'den beri şeffaftır böylece seçmenler ve gözlemciler oylama başlangıcında oy sandıkları içinde hiçbir zarfın olmadığını ve sandıklara usulüne uygun sayılan ve onaylı seçmenlerin attığı zarflar dışında herhangi bir zarf eklenmediğini teyit edebilmektedir",
+      "lang": "tr",
+      "id": "1795",
+      "seconds": 22.8,
+      "prediction": " Oy sandıkları 1988'den beri şeffafdır. Böylece seçmenler ve gözlemciler oylama başlangıcında oy sandıkları içinde hiçbir zarfın olmadığını ve sandıkları usulüne uygun sayılan ve onaylı seçmenlerinin attığı zarflar dışında herhangi bir zarf eklenmediğini teyit edebilmektedir.",
+      "elapsed": 0.8326373999880161
+    },
+    {
+      "path": "data/prepared/tr/test/00050.wav",
+      "text": "televizyon haberleri santralden yükselen beyaz dumanı gösteriyor",
+      "lang": "tr",
+      "id": "1778",
+      "seconds": 8.04,
+      "prediction": " Televizyon haberleri Santral'den yükselen beyaz dumanı gösteriyor.",
+      "elapsed": 0.2088041999959387
+    },
+    {
+      "path": "data/prepared/tr/test/00051.wav",
+      "text": "apia samoa'nın başkentidir şehir upolu adasındadır ve 40.000'in biraz altında bir nüfusa sahiptir",
+      "lang": "tr",
+      "id": "1684",
+      "seconds": 11.64,
+      "prediction": " Apia Samoa'nın başkentidir. Şehir Upul Adası'ndadır ve 40 binin biraz altında bir nüfusa sahiptir.",
+      "elapsed": 0.3470476999937091
+    },
+    {
+      "path": "data/prepared/tr/test/00052.wav",
+      "text": "bilim insanları kuyruklu yıldızların uzun zaman önce dünya ile çarpışması nedeniyle gezegenlerin özellikle de dünya'nın nasıl oluştuğunu anlamayı umuyorlar",
+      "lang": "tr",
+      "id": "1882",
+      "seconds": 12.18,
+      "prediction": " Bilim insanlara kuyruklu yıldızların uzun zaman önce dünya ile çarpışmasının nedeniyle gezegenlerin özellikle de dünyanın nasıl oluştuğunu anlamayı umuyorlar.",
+      "elapsed": 0.40277009998681024
+    },
+    {
+      "path": "data/prepared/tr/test/00053.wav",
+      "text": "traversler oldukça erken bir tarihte rayları yerinde tutmak için kullanılmaya başlamıştır fakat zaman içinde rayların üstlerinde demir bir şerit olduğunda daha verimli olabileceği keşfedilmiştir",
+      "lang": "tr",
+      "id": "1809",
+      "seconds": 16.44,
+      "prediction": " Traversler oldukça erken bir tarihte rayları yerinde tutmak için kullanılmaya başlamıştır. Fakat zaman içinde rayların üstlerinde demir bir şerit olduğunda daha verimli olabileceği keşfedilmiştir.",
+      "elapsed": 0.5462542999885045
+    },
+    {
+      "path": "data/prepared/tr/test/00054.wav",
+      "text": "carpanedo çarşamba günkü etkinliğin yanı sıra şampiyonluk turnuvasında iki farklı yarışta yer aldı",
+      "lang": "tr",
+      "id": "1799",
+      "seconds": 8.34,
+      "prediction": " Carpaneido çarşamba hüncü etkinliğin yarın sıra şampiyonluk durumunu uzuna 2 farklı yarışta yer aldı.",
+      "elapsed": 0.39191479998407885
+    },
+    {
+      "path": "data/prepared/tr/test/00055.wav",
+      "text": "neredeyse tamamı güvenle yüzülebilen kumlu plajlardır ve çoğunda pohutukawa ağacı tarafından sağlanan gölgelikler vardır",
+      "lang": "tr",
+      "id": "1965",
+      "seconds": 14.64,
+      "prediction": " Neredeyse tamamı güvenli yüzülebilen kulluk plajdardır ve çoğunda puhutu kava ağacı tarafından sağlanan gölgelikler vardır.",
+      "elapsed": 0.4266085999843199
+    },
+    {
+      "path": "data/prepared/tr/test/00056.wav",
+      "text": "huhne istifa etti ve kabinede yerine milletvekili ed davey getirilecek davey'in boşalttığı ekonomi bakanı koltuğunu milletvekili norman lamb'in alması bekleniyor",
+      "lang": "tr",
+      "id": "1708",
+      "seconds": 13.92,
+      "prediction": " Huy'un istifa etti ve kabinede yerine milletvekili Ed Davy getirecek. Davy'in boşalttığı ekonomi bakanı koltuğunu milletvekili Norman Lambin alması bekleniyor.",
+      "elapsed": 0.535433400014881
+    },
+    {
+      "path": "data/prepared/tr/test/00057.wav",
+      "text": "ana sahnelerde müzik bitmiş olsa bile festivalin gece geç saatlere kadar müzik çalmaya devam edecek olan kısımları olabileceğini unutmayın",
+      "lang": "tr",
+      "id": "1771",
+      "seconds": 12.0,
+      "prediction": " Anlasanelerde müzik bitmiş olsa bile festivalin gece geç saatlere kadar müzik çalmaya devam edecek olan kısımlarını olabileceğini unutmayın.",
+      "elapsed": 0.3210356000054162
+    },
+    {
+      "path": "data/prepared/tr/test/00058.wav",
+      "text": "orta çağ'ın sonlarına doğru batı avrupa kendi tarzını oluşturmaya başladı haçlı seferlerinin son bulmasıyla dönemin en büyük ilerlemelerinden biri halkın kıyafetlerini iliklemek için düğme kullanmaya başlamasıydı",
+      "lang": "tr",
+      "id": "1859",
+      "seconds": 16.56,
+      "prediction": " Ortaçağın sonlarına doğru Batı Avrupa kendi tarzını oluşturmaya başladı. Haçlı seferlerinin son bulmasıyla dönemin en büyük ilerlemelerinden biri halkın kıyafetlerini iliklemek için düğme kullanmaya başlamasıydı.",
+      "elapsed": 0.6232240000099409
+    },
+    {
+      "path": "data/prepared/tr/test/00059.wav",
+      "text": "tüm unsurlar dikkate alındığında atalarımızın protein sorunlarını bugün savandaki şempanzelerle benzer şekilde çözmeleri bizi şaşırtmamalı",
+      "lang": "tr",
+      "id": "1940",
+      "seconds": 13.62,
+      "prediction": " Tüm unsurlar dikkate alındığında atalarımızın protein sorunlarını bugün savandaki şampanzelerle benzer şekilde çözmeleri bizi şaşırtmamalı.",
+      "elapsed": 0.42173810000531375
+    },
+    {
+      "path": "data/prepared/tr/test/00060.wav",
+      "text": "avrupa tarihinin bu dönemi sırasında zengin ve güçlü hale gelmiş olan katolik kilisesi denetim altına alınmıştır",
+      "lang": "tr",
+      "id": "1991",
+      "seconds": 11.46,
+      "prediction": " Avrupa tarihinin bu dönemi sırasında zengin ve güçlü hale gelmiş olan katolik kilisesi denetim altına alınmıştır.",
+      "elapsed": 0.33159789998899214
+    },
+    {
+      "path": "data/prepared/tr/test/00061.wav",
+      "text": "daha yeni bir şey çıktığında klavyenin kullanımına ne olacağını kim bilebilir",
+      "lang": "tr",
+      "id": "1879",
+      "seconds": 6.6,
+      "prediction": " Daha yeni bir şey çıktığında, klavye'nin kullanımına ne olacağını kim bilebilir?",
+      "elapsed": 0.23115239999606274
+    },
+    {
+      "path": "data/prepared/tr/test/00062.wav",
+      "text": "ayrıca gelişme kademelerinin,mesuliyetlerinin ve kabiliyetlerinin ötesine geçen sorumlulukları üstlenmeleri istenmemelidir diye ekledi",
+      "lang": "tr",
+      "id": "1857",
+      "seconds": 13.26,
+      "prediction": " Ayrıca gelişme kademelerinin, mesuliyetlerinin ve kabiliyetlerinin ötesine geçen sorumlulukları üstlenmeleri, istenmemelidir diye ekledi.",
+      "elapsed": 0.43381059999228455
+    },
+    {
+      "path": "data/prepared/tr/test/00063.wav",
+      "text": "aslan sürüleri otuz civarında dişi ve yavruyla birlikte bir ila üç arasında değişen yetişkin akraba erkekten oluşur",
+      "lang": "tr",
+      "id": "1977",
+      "seconds": 10.26,
+      "prediction": " Aslan sürüleri 30 civarında deşi ve yavru ile birlikte 1 ila 3 arasında değişen yetişkin akraba erkektan oluşur.",
+      "elapsed": 0.39665379998041317
+    },
+    {
+      "path": "data/prepared/tr/test/00064.wav",
+      "text": "tibet meditasyonunun merkezi tanrı yogası'dır çeşitli tanrıların görselleştirilmesiyle enerji kanalları temizlenir çakralar aktif hale getirilir ve aydınlanma bilinci oluşturulur",
+      "lang": "tr",
+      "id": "1863",
+      "seconds": 18.24,
+      "prediction": " Tibet Meditasyonunun merkezi Tanrı Yogası'dır. Çeşitli Tanrıların görselleştirilmesiyle enerji kanalları temizlenir. Çakralar aktif hale getirilir ve aydınlanma bilinci oluşturulur.",
+      "elapsed": 0.6639132000273094
+    },
+    {
+      "path": "data/prepared/tr/test/00065.wav",
+      "text": "i̇ki yetişkin çocukla evli olan duvall hikayenin ilişkili olduğu miller üzerinde büyük bir intiba bırakmadı",
+      "lang": "tr",
+      "id": "1816",
+      "seconds": 10.62,
+      "prediction": " 2 yetişkin çocukta evli olan Duvul, hikayenin ilişkili olduğu Miller üzerinde büyük bir intiba bırakmadı.",
+      "elapsed": 0.2937320999917574
+    },
+    {
+      "path": "data/prepared/tr/test/00066.wav",
+      "text": "i̇talyanca eyalette çalışanların çoğu tarafından konuşulan günlük dildir latince ise genellikle dini törenlerde kullanılır",
+      "lang": "tr",
+      "id": "1807",
+      "seconds": 11.58,
+      "prediction": " İtalyanca eyalette çalışanların çoğu tarafından konuşulan günlük değildir. Latinceyi ise genellikle dini törenlerde kullanılır.",
+      "elapsed": 0.40159090000088327
+    },
+    {
+      "path": "data/prepared/tr/test/00067.wav",
+      "text": "uzak adalarda kredi kartları muhtemelen kabul edilmeyecektir ancak sterlin ve abd doları kullanılıyor olabilir kabul edilen ödeme yöntemini belirlemek için önceden mekan sahipleriyle görüşün",
+      "lang": "tr",
+      "id": "1774",
+      "seconds": 16.44,
+      "prediction": " Uzak adalarda kredi kartları muhtemelen kabul edilmeyecektir. Ancak sterlin ve abd doları kullanılıyor olabilir. Kabul edilen ödeme yöntemini belirlemek için önceden mekan sahipleriyle görüşün.",
+      "elapsed": 0.5300543000048492
+    },
+    {
+      "path": "data/prepared/tr/test/00068.wav",
+      "text": "ana subje için en etkili alanın görüntüyü boylamsal ve düzlemsel biçimde üçe ayıran hatların birleşme noktası olduğunu ifade eder örneğe bakın",
+      "lang": "tr",
+      "id": "1969",
+      "seconds": 12.12,
+      "prediction": " Anasubji için en etkili alanının görüntüyü boylamsal ve düzlemsel biçimde 3'e ayıran hatların birleşme noktası olduğunu ifade eder. Örneğe bakın.",
+      "elapsed": 0.46973079998861067
+    },
+    {
+      "path": "data/prepared/tr/test/00069.wav",
+      "text": "özellikle mikro ifadeleri doğru bir şekilde yorumlama yöntemi ile bir kişinin yalan söyleyip söylemediğinin anlaşılabileceği öne sürülüyor",
+      "lang": "tr",
+      "id": "1884",
+      "seconds": 9.78,
+      "prediction": " Özellikle mikro ifadeleri doğru bir şekilde yorumlama yöntemiyle bir kişinin yalan sayıp söylemediğinin anlaşılabileceği öne sürülüyor.",
+      "elapsed": 0.40233339997939765
+    },
+    {
+      "path": "data/prepared/tr/test/00070.wav",
+      "text": "arasında çocuk ve yaşlıların da dahil olduğu altı tane rehine de filipinli fotoğrafçılarla birlikte salıverildi",
+      "lang": "tr",
+      "id": "1930",
+      "seconds": 12.48,
+      "prediction": " Arasında çocuk ve yaşlıların da dahil olduğu 6 tane rehine de Filipinli fotoğrafçılarla birlikte salıverildi.",
+      "elapsed": 0.32904060001601465
+    },
+    {
+      "path": "data/prepared/tr/test/00071.wav",
+      "text": "i̇nsanların büyük bir kısmı tüylerinin bulunması ve uçabilmeleri nedeniyle onları dinozor olarak görmez",
+      "lang": "tr",
+      "id": "1972",
+      "seconds": 10.92,
+      "prediction": " İnsanların büyük bir kısmı tüylerinin bulunması ve uçabilmeleri nedeniyle onları dinozor olarak görmez.",
+      "elapsed": 0.3286894999910146
+    },
+    {
+      "path": "data/prepared/tr/test/00072.wav",
+      "text": "haiti adalet ve demokrasi enstitüsü nepal bm barışı koruma birliğinin hastalığı farkına varmadan haiti'ye taşıdığını ileri süren bağımsız çalışmalara gönderme yaptı",
+      "lang": "tr",
+      "id": "1804",
+      "seconds": 19.62,
+      "prediction": " Hayti Adalet ve Demokrasi Enstitüsü Nepal Birleşmiş Milletler Barışı Koruma Birliği'nin hastalığı farkına varmadan Hayti'ye taşıdığını ileri süren bağımsız çalışmalara gönderme yaptı.",
+      "elapsed": 0.6094613999885041
+    },
+    {
+      "path": "data/prepared/tr/test/00073.wav",
+      "text": "dr malar malasubramanian 29 cincinnati'nin yaklaşık 15 mil kuzeyindeki bir banliyö olan blue ash ohio'da yol kenarında üzerinde bir tişört ve iç çamaşırıyla ağır ilaç etkisi altında görünür biçimde yatarken bulundu",
+      "lang": "tr",
+      "id": "1759",
+      "seconds": 22.68,
+      "prediction": " Doktor Malar Malasup Ramayyan 29, Cincinnati'nin yaklaşık 15 milik düzeyindeki bir balonluğu olan Blue Ash, Ohio'da yol kenarında üzerinde bir t-shirt ve iç çamaşırıyla ağır ilaç etkisi altında görünür biçimde yatarken bulundu.",
+      "elapsed": 0.6603395999991335
+    },
+    {
+      "path": "data/prepared/tr/test/00074.wav",
+      "text": "aynı şekilde erkeklerin dizleri kapatan pantolonlar giymesi gerekir",
+      "lang": "tr",
+      "id": "1974",
+      "seconds": 9.9,
+      "prediction": " Aynı şekilde erkeklerin dizleri kapatan pantolonlar giymesi gerekir.",
+      "elapsed": 0.2051352999988012
+    },
+    {
+      "path": "data/prepared/tr/test/00075.wav",
+      "text": "2009'dan itibaren yalnızca gemi seyahatleri yaparak karaya çıkarsanız ayrıca bir vizeye ihtiyacınız olmayacaktır",
+      "lang": "tr",
+      "id": "1981",
+      "seconds": 8.1,
+      "prediction": " 2009'den itibaren yalnızca gemi seyahatleri yaparak karaya çıkarsanız ayrıca bir vize ihtiyacınız olmayacaktır.",
+      "elapsed": 0.3276895000017248
+    },
+    {
+      "path": "data/prepared/tr/test/00076.wav",
+      "text": "kırsal bölgelerde araba kullanmaya aşina değilseniz gözünüzü dört açın dik eğimler dar şeritler ve keskin virajlar sizi bekliyor",
+      "lang": "tr",
+      "id": "1793",
+      "seconds": 13.32,
+      "prediction": " Kırsal bölgelerde araba kullanmaya aşına değilseniz gözünüzü dört açın. Dike yıms, dar şeritler ve keskin virajlar sizi bekliyor.",
+      "elapsed": 0.41170080000301823
+    },
+    {
+      "path": "data/prepared/tr/test/00077.wav",
+      "text": "aynı şekilde schengen vizesine sahip olarak her bir schengen üye ülkesine ayrıca vize başvurusunda bulunmanıza gerek kalmaz böylece zaman para ve evrak işlemlerinden tasarruf sağlarsınız",
+      "lang": "tr",
+      "id": "1911",
+      "seconds": 20.28,
+      "prediction": " Aynı şekilde Schengen vizesine sahip olarak her bir Schengen üye ülkesine ayrıca vize başvurusunda bulunmanıza gerek kalmaz. Böylece zaman, para ve evrak işlemlerinden tasarlı sağlarsınız.",
+      "elapsed": 0.5279407000052743
+    },
+    {
+      "path": "data/prepared/tr/test/00078.wav",
+      "text": "çoğu modern araştırma teleskobu uygun atmosfer koşullarına sahip ücra bölgelerdeki devasa tesislerdir",
+      "lang": "tr",
+      "id": "1890",
+      "seconds": 8.16,
+      "prediction": " Çoğu modern araştırma teleskobu, uygun atmosfer koşullarına sahip, ücra bölgelerdeki devasa teessislerdir.",
+      "elapsed": 0.40011990000493824
+    },
+    {
+      "path": "data/prepared/tr/test/00079.wav",
+      "text": "i̇ktidar partisi güneybatı afrika halk örgütü swapo de parlamento seçimlerinde çoğunluğunu korumayı başardı",
+      "lang": "tr",
+      "id": "1830",
+      "seconds": 17.04,
+      "prediction": " İktidar Partisi, Güneybatı Afrika Halk Örgütü SWAPO ve Parlemento seçimlerinde çoğunluğunu korumayı başardı.",
+      "elapsed": 0.4605186000117101
+    },
+    {
+      "path": "data/prepared/tr/test/00080.wav",
+      "text": "latin dil ailesinden bir dil biliyorsanız portekizce öğrenmenin daha kolay olacağını söylemeye bile gerek yok",
+      "lang": "tr",
+      "id": "1994",
+      "seconds": 12.0,
+      "prediction": " Latin dil ailesinden bir dil biliyorsanız, portekizce öğrenmenin daha kolay olacağını söylemeye bile gerek yok.",
+      "elapsed": 0.27902000001631677
+    },
+    {
+      "path": "data/prepared/tr/test/00081.wav",
+      "text": "geçen hafta meti apple'ın kendilerine 34 yeni aşırı ısınma olayı hakkında bilgi verdiğini ve şirketin bu olayları ciddi değil sınıfında gördüğünü duyurdu",
+      "lang": "tr",
+      "id": "1710",
+      "seconds": 17.28,
+      "prediction": " Geçen hafta M-E-T-I, Apple'ın kendilerine 34 yeni aşırı ısınma olayı hakkında bilgi verdiğini ve şirketin bu olayları ciddi değil sınıfında gördüğünü duyurdu.",
+      "elapsed": 0.5702450000098906
+    },
+    {
+      "path": "data/prepared/tr/test/00082.wav",
+      "text": "ulusal hazine filmini izlediyseniz bağımsızlık bildirgesi'nin arkasına bir hazine haritası çizilmiş olduğunu düşünebilirsiniz",
+      "lang": "tr",
+      "id": "1849",
+      "seconds": 11.58,
+      "prediction": " Ulusal hazine filmini izlediyseniz bağımsızlık bildirgesinin arkasında bir hazine haritası çizilmiş olduğunu düşünebilirsiniz.",
+      "elapsed": 0.3466187000158243
+    },
+    {
+      "path": "data/prepared/tr/test/00083.wav",
+      "text": "ay'ın yüzeyi kayalardan ve tozdan oluşur ay'ın dış katmanına kabuk ismi verilir",
+      "lang": "tr",
+      "id": "1844",
+      "seconds": 7.5,
+      "prediction": " Ayın yüzeyi kayalardan ve tozdan oluşur. Ayın dış katmanına kabuk ismi verilir.",
+      "elapsed": 0.26428850000957027
+    },
+    {
+      "path": "data/prepared/tr/test/00084.wav",
+      "text": "bazı insanlar onun haklı olduğunu düşündü ama birçok insan aksine; güneş ve hatta diğer yıldızlar dahil güneş sisteminin dünyanın etrafında hareket ettiğine inandı",
+      "lang": "tr",
+      "id": "1874",
+      "seconds": 13.32,
+      "prediction": " Bazı insanlar onun haklı olduğunu düşündü ama birçok insan aksine güneş ve hatta diğer yıldıza dahil güneş sisteminin dünyanın etrafında hareket ettiğine inandı.",
+      "elapsed": 0.48623249999945983
+    },
+    {
+      "path": "data/prepared/tr/test/00085.wav",
+      "text": "fas sultanı şehri daru l-badya olarak yeniden inşa etti ve daha sonra şehirde ticaret merkezleri kuran i̇spanyol tüccarlar tarafından buraya kazablanka adı verildi",
+      "lang": "tr",
+      "id": "1822",
+      "seconds": 10.92,
+      "prediction": " Faz Sultanı şehrit Darul Badia olarak yeniden inşa etti ve daha sonra şehirde ticaret merkezleri kuran İspanyol tüccarlar tarafından buraya kazabilen kaadı verildi.",
+      "elapsed": 0.4772987999895122
+    },
+    {
+      "path": "data/prepared/tr/test/00086.wav",
+      "text": "hangi üretilmiş nesnelerin antika olduğuna dair kapsamlı bir tanım yoktur bazı vergi daireleri 100 yıldan eski malları antika olarak tanımlıyor",
+      "lang": "tr",
+      "id": "1718",
+      "seconds": 9.54,
+      "prediction": " Hangi üretilmiş nesnelerin antik olduğuna dair kapsamlı bir tanım yoktur. Bazı vergi daireleri 100 yıldan eski malların antik olarak tanımlıyor.",
+      "elapsed": 0.48932319998857565
+    },
+    {
+      "path": "data/prepared/tr/test/00087.wav",
+      "text": "i̇nsanlar asla bir kalemtıraşa yaklaşmak zorunda kalmadan artık bilgisayar ekranlarından mesajlar yazıyor",
+      "lang": "tr",
+      "id": "1820",
+      "seconds": 8.64,
+      "prediction": " İnsanlar asla bir kalemtre aşağı yaklaşmak zorunda kalmadan artık bilgisayar ekranlarından mesajlar yazıyor.",
+      "elapsed": 0.3295598999829963
+    },
+    {
+      "path": "data/prepared/tr/test/00088.wav",
+      "text": "pek çok alman hamur işi ayrıca badem fındık ve diğer ağaç yemişlerini içerir çok talep gören kekler genel olarak bir fincan şekersiz sade kahve ile özellikle iyi bir ikili oluşturur",
+      "lang": "tr",
+      "id": "1916",
+      "seconds": 15.36,
+      "prediction": " Pek çok alman hamur işi, ayrıca badem, fındık ve diğer ağaç yemişlerini içerir. Çok talep gören kekler genel olarak bir fincan şekersiz, sade kahve ile özellikle iyi bir ikili oluşturur.",
+      "elapsed": 0.5990319999982603
+    },
+    {
+      "path": "data/prepared/tr/test/00089.wav",
+      "text": "araç aynı gün takriben 12.00 gmt'de kaza yerinden kaldırıldı",
+      "lang": "tr",
+      "id": "1854",
+      "seconds": 8.88,
+      "prediction": " Araç aynı gün ta ki ben 12.00 GTM'de kaza yerine kaldırılı.",
+      "elapsed": 0.20705899997847155
+    },
+    {
+      "path": "data/prepared/tr/test/00090.wav",
+      "text": "romantizm goethe fichte ve schlegel gibi yazarlardan geçen geniş bir kültürel determinizm özelliği taşıyordu",
+      "lang": "tr",
+      "id": "1660",
+      "seconds": 12.36,
+      "prediction": " Romantizin, göte, pihte ve şile gel gibi yazarlardan geçen geniş bir kültürel determinizin özelliği taşıyordu.",
+      "elapsed": 0.3039934000116773
+    },
+    {
+      "path": "data/prepared/tr/test/00091.wav",
+      "text": "keşif aynı zamanda kuşlardaki tüylerin evrimi konusunda fikirler veriyor",
+      "lang": "tr",
+      "id": "1750",
+      "seconds": 6.0,
+      "prediction": " Keşif aynı zamanda kuşlardaki tüylerin evrimi konusunda fikirler veriyor.",
+      "elapsed": 0.23410970001714304
+    },
+    {
+      "path": "data/prepared/tr/test/00092.wav",
+      "text": "ai bilim kurgu ile güçlü bir çağrışıma sahip olsa da ai bir makinede davranış öğrenme ve akıllı adaptasyonla ilgilenen bilgisayar biliminin çok önemli bir dalı oluşturur",
+      "lang": "tr",
+      "id": "1901",
+      "seconds": 15.12,
+      "prediction": " AI bilim kurgu ile güçlü bir çağrışma sahip olsa da AI bir makinede davranış, öğrenme ve akıllı adaptasyonla ilgilenen bilgisayar biliminin çok önemli bir dalı oluşturur.",
+      "elapsed": 0.510886699979892
+    },
+    {
+      "path": "data/prepared/tr/test/00093.wav",
+      "text": "rapor yönetimin irak politikasının hemen hemen her yönünü yoğun bir şekilde eleştiriyor ve acilen bir yön değişikliği çağrısında bulunuyor",
+      "lang": "tr",
+      "id": "1709",
+      "seconds": 11.88,
+      "prediction": " Rapor yönetimin ırak politikasının hemen hemen her yönünü yoğun bir şekilde eleştiriyor ve acilen bir yoğun değişikliği çağrısında bulunuyor.",
+      "elapsed": 0.3891769000038039
+    },
+    {
+      "path": "data/prepared/tr/test/00094.wav",
+      "text": "hong kong adası hong kong bölgesine adını verir ve pek çok ziyaretçinin asıl odak noktası olarak değerlendirdiği yerdir",
+      "lang": "tr",
+      "id": "1742",
+      "seconds": 12.06,
+      "prediction": " Hong Kong adası Hong Kong bölgesine adımı verir ve pek çok ziyaretinin asıl odak noktası olarak değerlendirdiği yerdir.",
+      "elapsed": 0.33126229999470524
+    },
+    {
+      "path": "data/prepared/tr/test/00095.wav",
+      "text": "tesisin etrafındaki çoğu bina turistlere orijinalde nasıl göründüklerine dair daha iyi bir fikir vermek için yeniden inşa edilmiştir",
+      "lang": "tr",
+      "id": "1768",
+      "seconds": 10.92,
+      "prediction": " Tesli'nin etrafındaki çoğu bina turistlere orijinalde nasıl gördüklerine dair daha iyi bir fikir vermek için yeniden inşa edilmiştir.",
+      "elapsed": 0.36818469999707304
+    },
+    {
+      "path": "data/prepared/tr/test/00096.wav",
+      "text": "layton başbakan ile toplantı sırasında muhafazakarların çevre kanun teklifinde değişiklikler talep ederek muhafazakar partinin çevre kanun teklifinin kapsamlı ve bütüncül bir şekilde yeniden yazımını istedi",
+      "lang": "tr",
+      "id": "1967",
+      "seconds": 17.64,
+      "prediction": " Leyton başbakan ile toplantı sırasında muhafazakarların çevre kanun teklifinde değişiklikler talep ederek muhafazakar partinin çevre kanun teklifinin kapsamlı ve bütüncül bir şekilde yeniden yazımını istedi.",
+      "elapsed": 0.632023099984508
+    },
+    {
+      "path": "data/prepared/tr/test/00097.wav",
+      "text": "kundalini yoga yoga pozları nefes egzersizleri mantralar ve görselleştirmelerle kundalini enerjisini aydınlanma enerjisi uyandırır",
+      "lang": "tr",
+      "id": "1780",
+      "seconds": 12.66,
+      "prediction": " Kundalini yoga, yoga pozları, nefes egzersizleri, mantralar ve görselleştirmelerle Kundalini enerjisini, adınlanma enerjisi uyandırır.",
+      "elapsed": 0.41007889999309555
+    },
+    {
+      "path": "data/prepared/tr/test/00098.wav",
+      "text": "ms 400 dolaylarında lüksün merkezi olarak ün kazandı ve bu şöhreti yaklaşık ms 1100 yılına kadar sürdürdü",
+      "lang": "tr",
+      "id": "1724",
+      "seconds": 12.6,
+      "prediction": " Miliattan sonra 400 dolaylarında Lüksun merkeze olarak ün kazandı ve bu şöhreti yaklaşık milattan sonra 1100 yılına kadar sürdürdü.",
+      "elapsed": 0.4069921000045724
+    },
+    {
+      "path": "data/prepared/tr/test/00099.wav",
+      "text": "örneğin kuzey carolina'daki bennet okulu'ndan öğrenciler her yıl eyalet başkenti'ne yaptıkları gezilerle ilgili bir web sitesi tasarlarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere çevrimiçi olarak tutulur",
+      "lang": "tr",
+      "id": "1729",
+      "seconds": 22.2,
+      "prediction": " Orneyin, Kuzelik Karolay'ınadaki Bennett okulundan öğrenciler her yıl Eyalet Başkanıltı'ne yaptıkları gezilerle ilgili bir web sitesi tasarlarlar. Her yıl web sitesi yeniden düzenlenir. Ancak eski sürüler bir not defteri olarak kullanılmak üzere çevrimiçi olarak tutulur.",
+      "elapsed": 0.7619935999973677
+    },
+    {
+      "path": "data/prepared/en/test/00000.wav",
+      "text": "as a result two fish species have become extinct and two others have become endangered including the humpback chub",
+      "lang": "en",
+      "id": "1752",
+      "seconds": 11.44,
+      "prediction": " As a result, two fish species have become extinct and two others have become endangered, including the humpback chub.",
+      "elapsed": 0.2580284000141546
+    },
+    {
+      "path": "data/prepared/en/test/00001.wav",
+      "text": "children are placed in foster care for a wide variety of reasons that range from neglect to abuse and even to extortion",
+      "lang": "en",
+      "id": "1694",
+      "seconds": 7.98,
+      "prediction": " Children are placed in foster care for a wide variety of reasons that range from neglect to abuse and even to extortion.",
+      "elapsed": 0.24280219999491237
+    },
+    {
+      "path": "data/prepared/en/test/00002.wav",
+      "text": "scotturb bus 403 travels regularly to sintra stopping at cabo da roca",
+      "lang": "en",
+      "id": "1805",
+      "seconds": 5.64,
+      "prediction": " Scottport bus 403 travels regularly to Central stopping at Cabo de Roca.",
+      "elapsed": 0.17716180000570603
+    },
+    {
+      "path": "data/prepared/en/test/00003.wav",
+      "text": "with two years of the end of the war the former allies were now enemies and the cold war began",
+      "lang": "en",
+      "id": "1808",
+      "seconds": 7.68,
+      "prediction": " With two years of the end of the war, the former allies were now enemies and the Cold War began.",
+      "elapsed": 0.23056779999751598
+    },
+    {
+      "path": "data/prepared/en/test/00004.wav",
+      "text": "congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography",
+      "lang": "en",
+      "id": "1671",
+      "seconds": 10.02,
+      "prediction": " Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "elapsed": 0.2375631000031717
+    },
+    {
+      "path": "data/prepared/en/test/00005.wav",
+      "text": "resting on the top of one of the mountains north of mecca the cave is completely isolated from the rest of the world",
+      "lang": "en",
+      "id": "1739",
+      "seconds": 10.14,
+      "prediction": " Resting on the top of one of the mountains north of Mecca, the cave is closely isolated from the rest of the world.",
+      "elapsed": 0.26220789999933913
+    },
+    {
+      "path": "data/prepared/en/test/00006.wav",
+      "text": "if you only go ashore using shipboard excursions you will not need a separate visa as of 2009",
+      "lang": "en",
+      "id": "1981",
+      "seconds": 9.26,
+      "prediction": " If you only go ashore using ship or excursions, you will not need a separate visa as of 2009.",
+      "elapsed": 0.2326146000123117
+    },
+    {
+      "path": "data/prepared/en/test/00007.wav",
+      "text": "they have feet with scales and claws they lay eggs and they walk on their two back legs like a t-rex",
+      "lang": "en",
+      "id": "1998",
+      "seconds": 6.6,
+      "prediction": " They have feet with scales and claws. They lay eggs and they walk on their two back legs like a two-rex.",
+      "elapsed": 0.2729335999756586
+    },
+    {
+      "path": "data/prepared/en/test/00008.wav",
+      "text": "built by the egyptians in the third century bce the great pyramid is one of many large pyramid structures built to honor dead pharaoh",
+      "lang": "en",
+      "id": "1769",
+      "seconds": 8.94,
+      "prediction": " Built by the Egyptians in the 3rd century BCE, the Great Pyramid is one of many large pyramid structures built to honor dead pharaoh.",
+      "elapsed": 0.31572190002771094
+    },
+    {
+      "path": "data/prepared/en/test/00009.wav",
+      "text": "on 15 august 1940 the allies invaded southern france the invasion was called operation dragoon",
+      "lang": "en",
+      "id": "1705",
+      "seconds": 10.12,
+      "prediction": " On August 15, 1940, the Allies invaded southern France and the invasion was called Operation Dragoon.",
+      "elapsed": 0.23646249997545965
+    },
+    {
+      "path": "data/prepared/en/test/00010.wav",
+      "text": "one bomb exploded outside the governor general's office",
+      "lang": "en",
+      "id": "1755",
+      "seconds": 6.64,
+      "prediction": " One bomb exploded outside the Governor General's office.",
+      "elapsed": 0.1266295999812428
+    },
+    {
+      "path": "data/prepared/en/test/00011.wav",
+      "text": "barcelona's official languages are catalan and spanish about a half prefer to speak catalan a vast majority understands it and virtually everyone knows spanish",
+      "lang": "en",
+      "id": "1813",
+      "seconds": 11.22,
+      "prediction": " Barcelona's official languages are Catalan and Spanish. About half prefer to speak Catalan, a vast majority understands it and virtually everyone knows Spanish.",
+      "elapsed": 0.2942044000083115
+    },
+    {
+      "path": "data/prepared/en/test/00012.wav",
+      "text": "australia's mitchell gourley finished eleventh in the men's standing super-g czech competitor oldrich jelinek finished sixteenth in the men's sitting super-g",
+      "lang": "en",
+      "id": "1996",
+      "seconds": 15.6,
+      "prediction": " Australia's Mitchell Gallery finished the 11th in the men's standing Super G. Chet's competitor Ulrich Jeklin finished 16th in the men's sitting Super G.",
+      "elapsed": 0.3675585000019055
+    },
+    {
+      "path": "data/prepared/en/test/00013.wav",
+      "text": "it is thinner under the maria and thicker under the highlands",
+      "lang": "en",
+      "id": "1700",
+      "seconds": 7.2,
+      "prediction": " It is thinner under the Maria and thicker under the Highlands.",
+      "elapsed": 0.14005159999942407
+    },
+    {
+      "path": "data/prepared/en/test/00014.wav",
+      "text": "soon after the outbreak of hostilities britain initiated a naval blockade of germany",
+      "lang": "en",
+      "id": "1907",
+      "seconds": 5.46,
+      "prediction": " Soon after the outbreak of hostilities, Britain initiated a naval blockade of Germany.",
+      "elapsed": 0.19343640000442974
+    },
+    {
+      "path": "data/prepared/en/test/00015.wav",
+      "text": "everyone participates in society and uses transportation systems almost everyone complains about transportation systems",
+      "lang": "en",
+      "id": "1797",
+      "seconds": 7.26,
+      "prediction": " Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+      "elapsed": 0.20488919998751953
+    },
+    {
+      "path": "data/prepared/en/test/00016.wav",
+      "text": "the u.s. corps of engineers estimated that 6 inches of rainfall could breach the previously damaged levees",
+      "lang": "en",
+      "id": "2007",
+      "seconds": 8.76,
+      "prediction": " The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees.",
+      "elapsed": 0.16459699999541044
+    },
+    {
+      "path": "data/prepared/en/test/00017.wav",
+      "text": "a well rounded athlete the tiger can climb though not well swim leap great distances and pull with five times the force of a strong human",
+      "lang": "en",
+      "id": "1680",
+      "seconds": 10.2,
+      "prediction": " A well-rounded athlete, the tiger can climb, though not well, swim, leap great distances and pull with five times the force of a strong human.",
+      "elapsed": 0.2487468000035733
+    },
+    {
+      "path": "data/prepared/en/test/00018.wav",
+      "text": "but after losing the captain's wicket india only made 36 runs loosing 7 wickets to end the innings",
+      "lang": "en",
+      "id": "1693",
+      "seconds": 6.66,
+      "prediction": " But after losing the captain's wicket, India only made 36 runs, losing 7 wickets to end the innings.",
+      "elapsed": 0.20155880000675097
+    },
+    {
+      "path": "data/prepared/en/test/00019.wav",
+      "text": "while goma is reasonably safe any visits outside of goma should be researched to understand the state of the fighting that persists in the north kivu province",
+      "lang": "en",
+      "id": "1713",
+      "seconds": 9.84,
+      "prediction": " While Goma is reasonably safe, any visits outside of Goma should be researched to understand the state of the fighting that persists in the North Kivu province.",
+      "elapsed": 0.2652591000078246
+    },
+    {
+      "path": "data/prepared/en/test/00020.wav",
+      "text": "rolando mendoza fired his m16 rifle at the tourists",
+      "lang": "en",
+      "id": "1736",
+      "seconds": 6.0,
+      "prediction": " Rolando Mendoza fire his M16 rifle at the tourist.",
+      "elapsed": 0.14190319998306222
+    },
+    {
+      "path": "data/prepared/en/test/00021.wav",
+      "text": "it may also be beneficial for one to buy a wild card which provides entry to either selections of parks in south africa or all of the south african national parks",
+      "lang": "en",
+      "id": "1668",
+      "seconds": 13.32,
+      "prediction": " It may also be beneficial for one to buy a wild card, which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+      "elapsed": 0.2574142999947071
+    },
+    {
+      "path": "data/prepared/en/test/00022.wav",
+      "text": "last week meti announced that apple had informed it of 34 additional overheating incidents which the company called non-serious",
+      "lang": "en",
+      "id": "1710",
+      "seconds": 9.12,
+      "prediction": " Last week, Mehdi announced that Apple had informed it of 34 additional overheating incidents which the company called non-serious.",
+      "elapsed": 0.20711889999802224
+    },
+    {
+      "path": "data/prepared/en/test/00023.wav",
+      "text": "the vehicle itself was taken away from the scene of the accident at approximately 1200 gmt on the same day",
+      "lang": "en",
+      "id": "1854",
+      "seconds": 8.58,
+      "prediction": " The vehicle itself was taken away from the scene of the accident at approximately 1200 GMT on the same day.",
+      "elapsed": 0.17971349999425001
+    },
+    {
+      "path": "data/prepared/en/test/00024.wav",
+      "text": "according to japan's nuclear agency radioactive caesium and iodine has been identified at the plant",
+      "lang": "en",
+      "id": "1692",
+      "seconds": 7.38,
+      "prediction": " According to Japan's Nuclear Agency, radioactive KCM and iodine has been identified at the plant.",
+      "elapsed": 0.1810160999884829
+    },
+    {
+      "path": "data/prepared/en/test/00025.wav",
+      "text": "california governor arnold schwarzenegger signed into law a bill that bans the sale or rental of violent video games to minors",
+      "lang": "en",
+      "id": "1810",
+      "seconds": 11.34,
+      "prediction": " California Governor Arnold Schwarzenegger signed into law a bill that bans the sale or rental of violent video games to minors.",
+      "elapsed": 0.29703399998834357
+    },
+    {
+      "path": "data/prepared/en/test/00026.wav",
+      "text": "the announcement was made after trump had a phone conversation with turkish president recep tayyip erdoğan",
+      "lang": "en",
+      "id": "1779",
+      "seconds": 10.8,
+      "prediction": " The announcement was made after Trump had a phone conversation with President-Turkish President Recep Tayyip Erdogan.",
+      "elapsed": 0.2709772000089288
+    },
+    {
+      "path": "data/prepared/en/test/00027.wav",
+      "text": "popular sports include football basketball volleyball water-polo fencing rugby cycling ice hockey roller hockey and f1 motor racing",
+      "lang": "en",
+      "id": "1832",
+      "seconds": 9.3,
+      "prediction": " Popular sports include football, basketball, volleyball, water polo, fencing, rugby, cycling, ice hockey, roller hockey, and F1 motor racing.",
+      "elapsed": 0.3034498000051826
+    },
+    {
+      "path": "data/prepared/en/test/00028.wav",
+      "text": "late on sunday the united states president donald trump in a statement delivered via the press secretary announced us troops would be leaving syria",
+      "lang": "en",
+      "id": "1756",
+      "seconds": 9.96,
+      "prediction": " Late on Sunday, the United States President Donald Trump in a statement delivered via the press secretary announced U.S. troops would be leaving Syria.",
+      "elapsed": 0.2811502999975346
+    },
+    {
+      "path": "data/prepared/en/test/00029.wav",
+      "text": "however these plans were rendered obsolete nearly overnight when over 800,000 soldiers from the soviet's union red army entered and created the belarussian and ukrainian fronts after invading the eastern regions of poland in violation of the riga peace treaty the soviet-polish non-aggression pact and other international treaties both bilateral and multilateral",
+      "lang": "en",
+      "id": "1937",
+      "seconds": 23.76,
+      "prediction": " However, these plans were rendered obsolete nearly overnight when over 80,000 soldiers from the Soviet Union Red Army entered and created the Bulatsovrushan and Ukrainian Fronts after invading the eastern regions of Poland in violation of the Riga Peace Treaty, the Soviet Polish Non-Aggression Pact, and other international treaties both bilateral and multilateral.",
+      "elapsed": 0.6216157999879215
+    },
+    {
+      "path": "data/prepared/en/test/00030.wav",
+      "text": "the sundarbans are the largest littoral mangrove belt in the world stretching 80 km 50 mi into the bangladeshi and indian hinterland from the coast",
+      "lang": "en",
+      "id": "1893",
+      "seconds": 10.2,
+      "prediction": " The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+      "elapsed": 0.39131549999001436
+    },
+    {
+      "path": "data/prepared/en/test/00031.wav",
+      "text": "it was ruled by the vichy french these were french people who had made peace with the germans in 1940 and worked with the invaders instead of fighting them",
+      "lang": "en",
+      "id": "1749",
+      "seconds": 9.6,
+      "prediction": " It was ruled by the Vicky French. These were French people who had made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+      "elapsed": 0.3057470000057947
+    },
+    {
+      "path": "data/prepared/en/test/00032.wav",
+      "text": "it has brought us the train the car and many other transportation devices",
+      "lang": "en",
+      "id": "1889",
+      "seconds": 6.78,
+      "prediction": " It has brought us to train the car and many other transportation devices.",
+      "elapsed": 0.1510091999953147
+    },
+    {
+      "path": "data/prepared/en/test/00033.wav",
+      "text": "for example the most common still image photography format in the world is 35mm which was the dominant film size at the close of the analog film era",
+      "lang": "en",
+      "id": "1685",
+      "seconds": 13.92,
+      "prediction": " For example, the most common still-image photography format in the world is 35mm, which was the dominant film size at the close of the analog film era.",
+      "elapsed": 0.3201439999975264
+    },
+    {
+      "path": "data/prepared/en/test/00034.wav",
+      "text": "finally there are many small cats including loose pet cats that eat the far more numerous small prey like insects rodents lizards and birds",
+      "lang": "en",
+      "id": "1933",
+      "seconds": 8.64,
+      "prediction": " Finally, there are many small cats, including loose pet cats, that eat the far more numerous small prey like insects, rodents, lizards, and birds.",
+      "elapsed": 0.35043409999343567
+    },
+    {
+      "path": "data/prepared/en/test/00035.wav",
+      "text": "during this period of european history the catholic church which had become rich and powerful came under scrutiny",
+      "lang": "en",
+      "id": "1991",
+      "seconds": 9.74,
+      "prediction": " During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+      "elapsed": 0.21437380000134
+    },
+    {
+      "path": "data/prepared/en/test/00036.wav",
+      "text": "also after the revolution occupations were open to all male applicants allowing the most ambitious and successful to succeed",
+      "lang": "en",
+      "id": "1939",
+      "seconds": 7.02,
+      "prediction": " Also after the Revolution, occupations for open to full mail applicants allowing the most ambitious and successful to succeed.",
+      "elapsed": 0.21491559999412857
+    },
+    {
+      "path": "data/prepared/en/test/00037.wav",
+      "text": "using ships to transport goods is by far the most efficient way to move large amounts of people and goods across oceans",
+      "lang": "en",
+      "id": "1956",
+      "seconds": 7.62,
+      "prediction": " Using ships to transport goods is by far the most efficient way to move large amounts of people and goods across oceans.",
+      "elapsed": 0.23185020001255907
+    },
+    {
+      "path": "data/prepared/en/test/00038.wav",
+      "text": "goats seem to have been first domesticated roughly 10,000 years ago in the zagros mountains of iran",
+      "lang": "en",
+      "id": "1701",
+      "seconds": 10.62,
+      "prediction": " Goats seem to have been first domesticated roughly 10,000 years ago in the Zagros mountains of Iran.",
+      "elapsed": 0.2334131000097841
+    },
+    {
+      "path": "data/prepared/en/test/00039.wav",
+      "text": "accepted were aristotle's views on all matters of science including psychology",
+      "lang": "en",
+      "id": "1926",
+      "seconds": 6.72,
+      "prediction": " Accepted were Aristotle's views on all matters of science, including physiology.",
+      "elapsed": 0.16469460001098923
+    },
+    {
+      "path": "data/prepared/en/test/00040.wav",
+      "text": "he added that they should not however be asked to take on obligations that go beyond their development stage responsibility and capabilities",
+      "lang": "en",
+      "id": "1857",
+      "seconds": 12.22,
+      "prediction": " He added they should not however be asked to take on obligations that go beyond their development stage, responsibility, and capabilities.",
+      "elapsed": 0.2292334999947343
+    },
+    {
+      "path": "data/prepared/en/test/00041.wav",
+      "text": "the aspect ratio of this format dividing by twelve to obtain the simplest whole-number ratio is therefore said to be 3:2",
+      "lang": "en",
+      "id": "1846",
+      "seconds": 8.76,
+      "prediction": " The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+      "elapsed": 0.2613734000187833
+    },
+    {
+      "path": "data/prepared/en/test/00042.wav",
+      "text": "the term safari in popular use refers to overland travel to view the stunning african wildlife particularly on savanna",
+      "lang": "en",
+      "id": "1992",
+      "seconds": 8.64,
+      "prediction": " The term safari in popular loose refers to overland travel to view the stunning African wildlife particularly on Savannah.",
+      "elapsed": 0.2719409999845084
+    },
+    {
+      "path": "data/prepared/en/test/00043.wav",
+      "text": "in a carriage they traveled back to paris surrounded by a mob of people screaming and shouting threats against the king and queen",
+      "lang": "en",
+      "id": "1845",
+      "seconds": 10.22,
+      "prediction": " In a carriage, they travel back to Paris surrounded by a mob of people screaming and shouting threats against the king and queen.",
+      "elapsed": 0.23335240001324564
+    },
+    {
+      "path": "data/prepared/en/test/00044.wav",
+      "text": "saint petersburg cruises include time in town. cruise passengers are exempted from visa requirements check the terms",
+      "lang": "en",
+      "id": "1865",
+      "seconds": 7.5,
+      "prediction": " St. Petersburg cruises include time in town. Cruise passengers are exempted from visa requirements. Check the terms.",
+      "elapsed": 0.22902209998574108
+    },
+    {
+      "path": "data/prepared/en/test/00045.wav",
+      "text": "the city is also the base to climb the nyiragongo volcano along with some of the cheapest mountain gorilla tracking in africa",
+      "lang": "en",
+      "id": "1919",
+      "seconds": 10.38,
+      "prediction": " The city is also the base to climb the Nyrogongo volcano along with some of the cheapest mountain gorilla trafficking in Africa.",
+      "elapsed": 0.23484690001350828
+    },
+    {
+      "path": "data/prepared/en/test/00046.wav",
+      "text": "the central authority of the church had been in rome for over a thousand years and this concentration of power and money led many to question whether this tenet was being met",
+      "lang": "en",
+      "id": "1878",
+      "seconds": 9.24,
+      "prediction": " A central authority of the church had been in Rome for over a thousand years and this concentration of power and money led money to question whether this tenant was being met.",
+      "elapsed": 0.29996430000755936
+    },
+    {
+      "path": "data/prepared/en/test/00047.wav",
+      "text": "he referred to the rumors as political chatter and silliness",
+      "lang": "en",
+      "id": "1957",
+      "seconds": 3.84,
+      "prediction": " He refers to the rumors as political chatter and silliness.",
+      "elapsed": 0.14545320000615902
+    },
+    {
+      "path": "data/prepared/en/test/00048.wav",
+      "text": "the hot chocolate is up to belgian standards fruit juices are pricey but excellent",
+      "lang": "en",
+      "id": "1720",
+      "seconds": 6.42,
+      "prediction": " The hot chocolate is up to Belgian standards. Free juices are pricey but excellent.",
+      "elapsed": 0.20955649999086745
+    },
+    {
+      "path": "data/prepared/en/test/00049.wav",
+      "text": "cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same-sex marriage",
+      "lang": "en",
+      "id": "1722",
+      "seconds": 9.3,
+      "prediction": " QOMO 53 began his governorship earlier this year and signed a bill last month legalizing same-sex marriage.",
+      "elapsed": 0.26417200002470054
+    },
+    {
+      "path": "data/prepared/en/test/00050.wav",
+      "text": "mass car ownership also leads to a higher incidence of accidents on the roads which leads to the invention of new techniques in healthcare for repairing damaged bodies",
+      "lang": "en",
+      "id": "1984",
+      "seconds": 9.48,
+      "prediction": " Mass car ownership also leads to a higher incidence of accidents on the road, which leads to the invention of new techniques in healthcare for repairing damaged bodies.",
+      "elapsed": 0.320973399997456
+    },
+    {
+      "path": "data/prepared/en/test/00051.wav",
+      "text": "large areas further north are quite sparsely populated and some is nearly uninhabited wilderness",
+      "lang": "en",
+      "id": "1741",
+      "seconds": 7.44,
+      "prediction": " Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+      "elapsed": 0.1932229000085499
+    },
+    {
+      "path": "data/prepared/en/test/00052.wav",
+      "text": "for example each year students from bennet school in north carolina design a website about their trip to the state capital each year the website gets remodeled but old versions are kept online to serve as a scrapbook",
+      "lang": "en",
+      "id": "1729",
+      "seconds": 11.28,
+      "prediction": " For example, each year students from Bennett School in North Carolina design a website about their trip to the state capitol. Each year the website gets remodeled, but old versions are kept online to service a scrapbook.",
+      "elapsed": 0.4359058999980334
+    },
+    {
+      "path": "data/prepared/en/test/00053.wav",
+      "text": "entertainment news website tmz understands the photographer stopped his vehicle on the other side of sepulveda boulevard and attempted to take pictures of the police stop before crossing the road and continuing prompting the california highway patrol police officer conducting the traffic stop to order him back across twice",
+      "lang": "en",
+      "id": "1716",
+      "seconds": 21.72,
+      "prediction": " Entertainment news website TMZ understands the photographer stopped his vehicle on the other side of Subbub for the Boulevard and attempted to take pictures of the police stopped before crossing the road and continuing, prompting the California Highway Patrol police officer conducting the traffic stop to order him back cross twice.",
+      "elapsed": 0.5576743999845348
+    },
+    {
+      "path": "data/prepared/en/test/00054.wav",
+      "text": "the ph level is indicated by the amount of hydrogen the h in ph ions in the tested chemical",
+      "lang": "en",
+      "id": "1962",
+      "seconds": 6.6,
+      "prediction": " The pH level is indicated by the amount of hydrogen, the H and pH, ions, and the tested chemical.",
+      "elapsed": 0.2288043999869842
+    },
+    {
+      "path": "data/prepared/en/test/00055.wav",
+      "text": "do not deface the site by marking or scratching graffiti into structures",
+      "lang": "en",
+      "id": "1791",
+      "seconds": 4.5,
+      "prediction": " Do not deface the site by marking or scratching graffiti into structures.",
+      "elapsed": 0.14597690000664443
+    },
+    {
+      "path": "data/prepared/en/test/00056.wav",
+      "text": "bishkek was described as sinking into a state of anarchy by one observer as gangs of people roamed the streets and plundered stores of consumer goods",
+      "lang": "en",
+      "id": "1699",
+      "seconds": 7.92,
+      "prediction": " Beachcake was described as sinking into a state of anarchy by one observer as gangs of people roam the street and plunder stores of consumer goods.",
+      "elapsed": 0.266412799974205
+    },
+    {
+      "path": "data/prepared/en/test/00057.wav",
+      "text": "also to the north visit the great sanctuary of our lady of fatima shrine a place of worldwide famous marian apparitions",
+      "lang": "en",
+      "id": "1834",
+      "seconds": 7.56,
+      "prediction": " Also to the north, this is the great sanctuary of our Lady of Fatima Shrine, a place of worldwide famous Marian apparitions.",
+      "elapsed": 0.28362099998048507
+    },
+    {
+      "path": "data/prepared/en/test/00058.wav",
+      "text": "current senator and argentine first lady cristina fernandez de kirchner announced her presidential candidacy yesterday evening in la plata a city 50 kilometers 31 miles away from buenos aires",
+      "lang": "en",
+      "id": "1877",
+      "seconds": 12.12,
+      "prediction": " Current Senator and Argentine First Lady Cristina Fernandez de Kirchner announced her presidential candidacy yesterday evening in La Plata, a city 50 kilometers 31 miles away from Buenos Aires.",
+      "elapsed": 0.335956900002202
+    },
+    {
+      "path": "data/prepared/en/test/00059.wav",
+      "text": "italian is also the everyday language used by most of those who work in the state while latin is often used in religious ceremonies",
+      "lang": "en",
+      "id": "1807",
+      "seconds": 12.32,
+      "prediction": " Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+      "elapsed": 0.30288990002009086
+    },
+    {
+      "path": "data/prepared/en/test/00060.wav",
+      "text": "usa gymnastics and the usoc have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe positive and empowered environment",
+      "lang": "en",
+      "id": "1896",
+      "seconds": 15.0,
+      "prediction": " USA Gymnastics and the USOC have the same goal, making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+      "elapsed": 0.3612677000055555
+    },
+    {
+      "path": "data/prepared/en/test/00061.wav",
+      "text": "there is no universal definition for which manufactured items are antiques some tax agencies define goods older than 100 years as antiques",
+      "lang": "en",
+      "id": "1718",
+      "seconds": 11.8,
+      "prediction": " There is no universal definition for which manufactured items are antiques. Some tax agencies define goods older than 100 years as antiques.",
+      "elapsed": 0.24648590001743287
+    },
+    {
+      "path": "data/prepared/en/test/00062.wav",
+      "text": "this will allow players to control actions and movements in video games by moving the device through the air",
+      "lang": "en",
+      "id": "2002",
+      "seconds": 5.76,
+      "prediction": " This will allow players to control actions and movements in video games by moving the device through the air.",
+      "elapsed": 0.2180997999967076
+    },
+    {
+      "path": "data/prepared/en/test/00063.wav",
+      "text": "women it is recommended that any women travellers say that they are married regardless of actual marital status",
+      "lang": "en",
+      "id": "1982",
+      "seconds": 10.14,
+      "prediction": " Women is recommended that any women travelers say that they are married regardless of actual marital status.",
+      "elapsed": 0.16526899999007583
+    },
+    {
+      "path": "data/prepared/en/test/00064.wav",
+      "text": "the cabbage juice changes color depending on how acidic or basic alkaline the chemical is",
+      "lang": "en",
+      "id": "1728",
+      "seconds": 6.72,
+      "prediction": " The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+      "elapsed": 0.16973729999153875
+    },
+    {
+      "path": "data/prepared/en/test/00065.wav",
+      "text": "these theories look at what it is about certain people that make them want the things that they do and what things in their environment will make them do or not do certain things",
+      "lang": "en",
+      "id": "1711",
+      "seconds": 9.84,
+      "prediction": " These theories look at what it is about certain people that make them want the things that they do and what things in their environment will make them do or not do certain things.",
+      "elapsed": 0.2895393999933731
+    },
+    {
+      "path": "data/prepared/en/test/00066.wav",
+      "text": "mrs kirchner announced her intention to run for president at the argentine theatre the same location she used to start her 2005 campaign for the senate as member of the buenos aires province delegation",
+      "lang": "en",
+      "id": "1864",
+      "seconds": 19.12,
+      "prediction": " Mrs. Kirchner announced her intention to run for president at the Argentine Theater, same location she used to start her 2005 campaign for the Senate as member of the Buenos Aires Province delegation.",
+      "elapsed": 0.3218271000077948
+    },
+    {
+      "path": "data/prepared/en/test/00067.wav",
+      "text": "this is called a chemical's ph you can make an indicator using red cabbage juice",
+      "lang": "en",
+      "id": "1792",
+      "seconds": 4.56,
+      "prediction": " This is called a chemical's pH. You can make an indicator using red cabbage juice.",
+      "elapsed": 0.18104910000693053
+    },
+    {
+      "path": "data/prepared/en/test/00068.wav",
+      "text": "he was subsequently relocated to addenbrooke's hospital in cambridge",
+      "lang": "en",
+      "id": "1953",
+      "seconds": 6.84,
+      "prediction": " He was subsequently relocated to Addenbrook's Hospital in Cambridge.",
+      "elapsed": 0.14654389998759143
+    },
+    {
+      "path": "data/prepared/en/test/00069.wav",
+      "text": "in particular it is claimed that one can detect whether a person is lying by interpreting micro-expressions correctly",
+      "lang": "en",
+      "id": "1884",
+      "seconds": 6.12,
+      "prediction": " In particular, it is claimed that one can detect whether a person is lying by interpreting micro expressions correctly.",
+      "elapsed": 0.1812035999901127
+    },
+    {
+      "path": "data/prepared/en/test/00070.wav",
+      "text": "ms is a disease that affects the central nervous system which is made up of the brain the spinal cord and the optic nerve",
+      "lang": "en",
+      "id": "1955",
+      "seconds": 7.2,
+      "prediction": " MS is a disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic nerve.",
+      "elapsed": 0.2551227000076324
+    },
+    {
+      "path": "data/prepared/en/test/00071.wav",
+      "text": "the composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy ftir",
+      "lang": "en",
+      "id": "1786",
+      "seconds": 7.74,
+      "prediction": " The composition of these crystals matches the span of the urine of infected pants when compared by infrared spectroscopy.",
+      "elapsed": 0.23394570001983084
+    },
+    {
+      "path": "data/prepared/en/test/00072.wav",
+      "text": "by 1976 thirty percent of machu picchu had been restored and restoration continues till today",
+      "lang": "en",
+      "id": "1928",
+      "seconds": 6.78,
+      "prediction": " By 1976, 30% of Machu Picchu has been re-distorted and restoration continues till today.",
+      "elapsed": 0.18075650001992472
+    },
+    {
+      "path": "data/prepared/en/test/00073.wav",
+      "text": "the term bug is used by entomologists in a formal sense for this group of insects",
+      "lang": "en",
+      "id": "1949",
+      "seconds": 6.48,
+      "prediction": " The term bug is used by entomologists in a formal sense for this group of insects.",
+      "elapsed": 0.17185430001700297
+    },
+    {
+      "path": "data/prepared/en/test/00074.wav",
+      "text": "this sediment was necessary for creating sandbars and beaches which served as wildlife habitats",
+      "lang": "en",
+      "id": "1796",
+      "seconds": 11.22,
+      "prediction": " This sediment was necessary for creating sidebars and beaches which served as wildlife habitats.",
+      "elapsed": 0.14889780001249164
+    },
+    {
+      "path": "data/prepared/en/test/00075.wav",
+      "text": "oliver sacks in his paper the president's speech indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately",
+      "lang": "en",
+      "id": "1678",
+      "seconds": 12.78,
+      "prediction": " Oliver Sacks in his paper, the President's speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+      "elapsed": 0.28699890000279993
+    },
+    {
+      "path": "data/prepared/en/test/00076.wav",
+      "text": "crossties were introduced fairly early to hold the tracks in place gradually however it was realised that tracks would be more efficient if they had a stip of iron on the top",
+      "lang": "en",
+      "id": "1809",
+      "seconds": 10.74,
+      "prediction": " Cross ties were introduced fairly early to hold the tracks in place. Gradually, however, it was realized that tracks would be more efficient if they had a strip of iron on the top.",
+      "elapsed": 0.29383889999007806
+    },
+    {
+      "path": "data/prepared/en/test/00077.wav",
+      "text": "more traditional churches often hold an easter vigil on saturday night during the easter weekend with the congregations often breaking into celebration at the stroke of midnight to celebrate christ's resurrection",
+      "lang": "en",
+      "id": "1706",
+      "seconds": 12.72,
+      "prediction": " More traditional churches often hold an Easter vigil on Saturday night during the Easter weekend, but the congregations often breaking into celebration at the stroke of midnight to celebrate crisis resurrection.",
+      "elapsed": 0.2843511000100989
+    },
+    {
+      "path": "data/prepared/en/test/00078.wav",
+      "text": "the haitian institute for justice and democracy has referenced independent studies that suggest the nepalese un peacekeeping battalion unknowingly brought the disease to haiti",
+      "lang": "en",
+      "id": "1804",
+      "seconds": 11.04,
+      "prediction": " The Haitian Institute for Justice and Democracy has referenced independent studies that suggest that Nepalese UN peacekeeping battalion unknowingly brought the disease to Haiti.",
+      "elapsed": 0.26117559999693185
+    },
+    {
+      "path": "data/prepared/en/test/00079.wav",
+      "text": "no tsunami warning has been issued and according to the jakarta geophysics agency no tsunami warning will be issued because the quake did not meet the magnitude 6.5 requirement",
+      "lang": "en",
+      "id": "1835",
+      "seconds": 11.88,
+      "prediction": " No tsunami warning has been issued and according to the Jakarta Geophysics Agency, no tsunami warning will be issued because the quake did not meet the magnitude 6.5 requirement.",
+      "elapsed": 0.34046890001627617
+    },
+    {
+      "path": "data/prepared/en/test/00080.wav",
+      "text": "the governor's office said nineteen of the injured were police officers",
+      "lang": "en",
+      "id": "1860",
+      "seconds": 7.26,
+      "prediction": " The governor's office said 19 of the injured were police officers.",
+      "elapsed": 0.14222979999613017
+    },
+    {
+      "path": "data/prepared/en/test/00081.wav",
+      "text": "still take advice from authorities obey all signs and pay close attention to safety warnings",
+      "lang": "en",
+      "id": "1959",
+      "seconds": 8.64,
+      "prediction": " Still, take advice from authorities, obey all signs, and pay close attention to safety warnings.",
+      "elapsed": 0.1934569000150077
+    },
+    {
+      "path": "data/prepared/en/test/00082.wav",
+      "text": "people may not anticipate that patience and understanding are also necessary for travellers returning home",
+      "lang": "en",
+      "id": "1818",
+      "seconds": 5.94,
+      "prediction": " People may not anticipate that patience and understanding are also necessary for travelers returning home.",
+      "elapsed": 0.15570070000831038
+    },
+    {
+      "path": "data/prepared/en/test/00083.wav",
+      "text": "prides are made up of one to three related adult males along with as many as thirty females and cubs",
+      "lang": "en",
+      "id": "1977",
+      "seconds": 6.78,
+      "prediction": " Prydes are made up of 1-3 related adult males along with as many as 30 females and cubs.",
+      "elapsed": 0.2322308000002522
+    },
+    {
+      "path": "data/prepared/en/test/00084.wav",
+      "text": "beyond wednesday's event carpanedo competed in two individual races at the championships",
+      "lang": "en",
+      "id": "1799",
+      "seconds": 5.7,
+      "prediction": " Beyond Wednesday's event, Car Panado competed in two individual races at the championships.",
+      "elapsed": 0.16820169999846257
+    },
+    {
+      "path": "data/prepared/en/test/00085.wav",
+      "text": "a car bomb detonated at police headquarters in gaziantep turkey yesterday morning killed two police officers and injured more than twenty other people",
+      "lang": "en",
+      "id": "1848",
+      "seconds": 10.02,
+      "prediction": " A car bomb detonated at police headquarters in Gaysentep, Turkey yesterday morning killed two police officers and injured more than 20 other people.",
+      "elapsed": 0.26045470000826754
+    },
+    {
+      "path": "data/prepared/en/test/00086.wav",
+      "text": "similarly by having a schengen visa you do not need to apply for visas to each of the schengen member countries separately hence saving time money and paperwork",
+      "lang": "en",
+      "id": "1911",
+      "seconds": 14.88,
+      "prediction": " Similarly, by having a shingan visa, you do not need to apply for visas to each of the shingan member countries separately. Hence, saving time, money, and paperwork.",
+      "elapsed": 0.3384632999950554
+    },
+    {
+      "path": "data/prepared/en/test/00087.wav",
+      "text": "aerosmith have cancelled their remaining concerts on their tour",
+      "lang": "en",
+      "id": "1679",
+      "seconds": 3.96,
+      "prediction": " Aerosmith have cancelled their remaining concerts on their tour.",
+      "elapsed": 0.12122879998059943
+    },
+    {
+      "path": "data/prepared/en/test/00088.wav",
+      "text": "europe is a continent that is relatively small but with many independent countries under normal circumstances travelling through multiple countries would mean having to go through visa applications and passport control multiple times",
+      "lang": "en",
+      "id": "1689",
+      "seconds": 20.76,
+      "prediction": " Europe is a continent that is relatively small but with many independent countries. Under normal circumstances, traveling through multiple countries would mean having to go through visa applications and passport control multiple times.",
+      "elapsed": 0.33395820000441745
+    },
+    {
+      "path": "data/prepared/en/test/00089.wav",
+      "text": "due to the underwater topology the return flow is concentrated at a few deeper sections and a fast current to deep water may form there",
+      "lang": "en",
+      "id": "1717",
+      "seconds": 10.92,
+      "prediction": " Due to the underwater topology, the return flow is concentrated at a few deeper sections and a fast current to deep water may form there.",
+      "elapsed": 0.27130209997994825
+    },
+    {
+      "path": "data/prepared/en/test/00090.wav",
+      "text": "the official falklands currency is the falkland pound fkp whose value is set equivalent to that of one british pound gbp",
+      "lang": "en",
+      "id": "1979",
+      "seconds": 10.08,
+      "prediction": " The official Falkland's currency is the Falkland Pound, FKP, whose value is equivalent to that of a British pound, GPP.",
+      "elapsed": 0.27449289997457527
+    },
+    {
+      "path": "data/prepared/en/test/00091.wav",
+      "text": "in the archipelagos and lakes you do not necessarily need a yacht",
+      "lang": "en",
+      "id": "1731",
+      "seconds": 7.48,
+      "prediction": " In the archipelagoes and lakes you do not necessarily need a yacht.",
+      "elapsed": 0.15800329999183305
+    },
+    {
+      "path": "data/prepared/en/test/00092.wav",
+      "text": "they are almost all sandy beaches with safe swimming and most have shade provided by pohutukawa trees",
+      "lang": "en",
+      "id": "1965",
+      "seconds": 8.46,
+      "prediction": " There are almost all sandy beaches with safe swimming and most have shade provided by Pahoo Tua trees.",
+      "elapsed": 0.18976179999299347
+    },
+    {
+      "path": "data/prepared/en/test/00093.wav",
+      "text": "all nouns alongside the word sie for you always begin with a capital letter even in the middle of a sentence",
+      "lang": "en",
+      "id": "1675",
+      "seconds": 8.76,
+      "prediction": " All nouns alongside the world's say for you always begin with a capital letter even in the middle of a sentence.",
+      "elapsed": 0.2019391999929212
+    },
+    {
+      "path": "data/prepared/en/test/00094.wav",
+      "text": "the city is in stark contrast to the rest of the country's cities because it has more of an arabic flair than of an african",
+      "lang": "en",
+      "id": "1958",
+      "seconds": 6.72,
+      "prediction": " The city has to start contracts to the rest of the country's cities because it is more of an Arabic Flair than of an African.",
+      "elapsed": 0.28504960000282153
+    },
+    {
+      "path": "data/prepared/en/test/00095.wav",
+      "text": "the hospital has followed protocol for infection control including separating the patient from others to prevent possible infection of others",
+      "lang": "en",
+      "id": "1938",
+      "seconds": 10.56,
+      "prediction": " The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+      "elapsed": 0.1874007000005804
+    },
+    {
+      "path": "data/prepared/en/test/00096.wav",
+      "text": "greenland was settled sparsely in the norse sagas they say that erik the red was exiled from iceland for murder and when travelling further west found greenland and named it greenland",
+      "lang": "en",
+      "id": "1784",
+      "seconds": 19.02,
+      "prediction": " Greenland was settled sparsely in the North Sagas they say that Eric the Red was exiled from Iceland for murder and when traveling further west found Greenland and named it Greenland.",
+      "elapsed": 0.3536762000003364
+    },
+    {
+      "path": "data/prepared/en/test/00097.wav",
+      "text": "the 802.11n standard operates on both the 2.4ghz and 5.0ghz frequencies",
+      "lang": "en",
+      "id": "1811",
+      "seconds": 12.0,
+      "prediction": " The 802.11N standard operates on both the 2.4GHz and 5.0GHz frequencies.",
+      "elapsed": 0.22148290000041015
+    },
+    {
+      "path": "data/prepared/en/test/00098.wav",
+      "text": "the photographers later took the place of an aged lady as she needed the lavatory mendoza was gunned down",
+      "lang": "en",
+      "id": "1761",
+      "seconds": 8.62,
+      "prediction": " The photographer's layer took the place of an aged lady as she needed the lavatory. Mendoza was gunned down.",
+      "elapsed": 0.2669578999921214
+    },
+    {
+      "path": "data/prepared/en/test/00099.wav",
+      "text": "most interpretations of technological determinism share two general ideas that the development of technology itself follows a path largely beyond cultural or political influence and that technology in turn has effects on societies that are inherent rather than socially conditioned",
+      "lang": "en",
+      "id": "1743",
+      "seconds": 16.44,
+      "prediction": " Most interpretations of technological determinism share two general ideas. That the development of technology itself follows a path largely beyond cultural or political influence and that technology in turn has effects on society that are inherent rather than socially conditioned.",
+      "elapsed": 0.46870810000109486
+    }
+  ]
+}

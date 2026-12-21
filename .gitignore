@@ -1,0 +1,27 @@
+# ortam ve onbellek
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# buyuk dosyalar: ses ve indirilen modeller
+*.wav
+*.flac
+*.mp3
+models/
+
+# yerel kayitlar (kendi sesinizden metin icerebilir)
+logs/
+
+# gecersiz / deneme calismalari
+experiments/vosk_fresh_test/
+experiments/vosk_fresh_test_v2/
+experiments/vosk_fresh_test_v3/
+experiments/*smoke*/
+experiments/**/*.tmp
+
+# ara checkpoint'ler ve paketler
+experiments/**/checkpoint*/
+*.zip
+*.pt
+*.bin

@@ -1,0 +1,28 @@
+{
+  "run": "final_fresh_test",
+  "adapter": "experiments/advanced_raw_r32_lr1e5_v2/adapter",
+  "snr": "clean,20,10,5,0",
+  "bootstrap": 2000,
+  "precision": "bf16",
+  "seed": 42,
+  "conditions": [
+    "clean",
+    "20",
+    "10",
+    "5",
+    "0"
+  ],
+  "n_utterances": 200,
+  "noise": "additive white Gaussian, per-utterance seed crc32(seed|lang|id|snr); synthetic, not real-world noise",
+  "rtf_note": "rtf_generation: only model.generate (GPU synchronized); rtf_end_to_end: noise+feature extraction+generate, audio already in RAM",
+  "protocol": "same as train_advanced.py evaluate(): fp32 weights + autocast, greedy, attention_mask, reference=text, same norm()",
+  "lora": "merge_and_unload() before evaluation",
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.6.0+cu118",
+    "transformers": "4.48.3",
+    "peft": "0.14.0",
+    "jiwer": "n/a",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

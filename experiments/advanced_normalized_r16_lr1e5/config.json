@@ -1,0 +1,12 @@
+{
+  "run": "advanced_normalized_r16_lr1e5",
+  "mode": "train",
+  "text": "normalized",
+  "epochs": 15,
+  "patience": 4,
+  "lr": 1e-05,
+  "rank": 16,
+  "batch": 4,
+  "precision": "bf16",
+  "checkpointing": false
+}

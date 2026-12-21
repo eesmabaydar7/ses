@@ -1,0 +1,902 @@
+[
+  {
+    "path": "data/full_raw/tr/holdout/v3_00000.wav",
+    "text": "oliver sacks the president's speech olarak adlandırılan makalesinde beyin hasarı sebebi ile konuşmayı düzgün bir biçimde algılamakta problem yaşayan insanların bu soruna rağmen samimiyeti doğru bir şekilde değerlendirebildiğini belirtti",
+    "raw_text": "Oliver Sacks, The President's Speech olarak adlandırılan makalesinde, beyin hasarı sebebi ile konuşmayı düzgün bir biçimde algılamakta problem yaşayan insanların bu soruna rağmen samimiyeti doğru bir şekilde değerlendirebildiğini belirtti.",
+    "lang": "tr",
+    "id": "1678",
+    "seconds": 20.04,
+    "sha256": "0ebaeb8c666d3c711812ae959493e61bba29d1b7961579bcdc8b033a1a9e5196"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00001.wav",
+    "text": "20li yaşlarda olduğu bildirildi bieber yaptığı açıklamada bu trajik kazada bulunmamış veya kazaya direkt olarak karışmamış olsam da kurbanın ailesine sabırlar diliyorum dedi",
+    "raw_text": "20li yaşlarda olduğu bildirildi. Bieber yaptığı açıklamada, \"Bu trajik kazada bulunmamış veya kazaya direkt olarak karışmamış olsam da kurbanın ailesine sabırlar diliyorum.\" dedi.",
+    "lang": "tr",
+    "id": "1960",
+    "seconds": 16.56,
+    "sha256": "cde1852ac8ab3f234709315196cdd68491ec246bda93d8ef0b091c91d15e6e96"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00002.wav",
+    "text": "askerlerin gelmesinden önce haiti 1800'lerden beri hastalıkla ilgili sorunlarla karşılaşmamıştı",
+    "raw_text": "Askerlerin gelmesinden önce Haiti 1800'lerden beri hastalıkla ilgili sorunlarla karşılaşmamıştı.",
+    "lang": "tr",
+    "id": "1947",
+    "seconds": 7.62,
+    "sha256": "29d9b1c4dd267f371d940e7c449cbdfddfe63a71a7fcae55a57ba362389e99d0"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00003.wav",
+    "text": "vahşi çocuklar terk edilmeden veya kaçmadan önce ciddi çocuk istismarına veya travmalara maruz kalmış olabilirler",
+    "raw_text": "Vahşi çocuklar terk edilmeden veya kaçmadan önce ciddi çocuk istismarına veya travmalara maruz kalmış olabilirler.",
+    "lang": "tr",
+    "id": "1727",
+    "seconds": 12.48,
+    "sha256": "f1e0a1a97fe62c52933d98320094c68817d36c68f1887aa0eb798c041dc2401f"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00004.wav",
+    "text": "takımada yarımadanın 120 km kuzeyinde bulunmaktadır en büyüğü villa las estrellas yerleşiminin bulunduğu king george adası'dır",
+    "raw_text": "Takımada, yarımadanın 120 km kuzeyinde bulunmaktadır. En büyüğü Villa Las Estrellas yerleşiminin bulunduğu King George Adası'dır.",
+    "lang": "tr",
+    "id": "1758",
+    "seconds": 15.0,
+    "sha256": "90a1365f3bfd147543e396510fbc23748ec478a9f05fa4b99b0056d50824fa27"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00005.wav",
+    "text": "i̇nsanlar ülkeye dönen yolculara karşı sabırlı ve anlayışlı olmaları gerektiğini öngöremeyebilir",
+    "raw_text": "İnsanlar, ülkeye dönen yolculara karşı sabırlı ve anlayışlı olmaları gerektiğini öngöremeyebilir.",
+    "lang": "tr",
+    "id": "1818",
+    "seconds": 10.14,
+    "sha256": "b4987e66b9a7981654ec20ee79d1d2c1827a3f0795dfc585477d5e9e8f03f104"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00006.wav",
+    "text": "metro'da düzenli anonslar yalnızca katalanca yapılır. ancak planlanmamış aksaklıklar otomatik bir sistem tarafından i̇spanyolca i̇ngilizce fransızca arapça ve japonca dahil olmak üzere çok çeşitli dillerde duyurulur",
+    "raw_text": "Metro'da düzenli anonslar yalnızca Katalanca yapılır. Ancak planlanmamış aksaklıklar otomatik bir sistem tarafından İspanyolca, İngilizce, Fransızca, Arapça ve Japonca dahil olmak üzere çok çeşitli dillerde duyurulur.",
+    "lang": "tr",
+    "id": "1715",
+    "seconds": 22.5,
+    "sha256": "4f7128e0ae1e80a3baa32c6abe9b7cdcdfdfdf8e4d010b3c58bd048ef9f8a3f2"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00007.wav",
+    "text": "bazı sıkı maliye politikası savunucuları tarafından alaya alır bir şekilde bush's new orleans deal bush'un new orleans anlaşması olarak adlandırılan katrina kasırgası sonrası yardım ve yeniden inşa harcamaları ile ilgili anlaşmazlıklar tartışmayı alevlendirdi",
+    "raw_text": "Bazı sıkı maliye politikası savunucuları tarafından alaya alır bir şekilde \"Bush's New Orleans Deal\" (Bush'un New Orleans Anlaşması) olarak adlandırılan Katrina Kasırgası sonrası yardım ve yeniden inşa harcamaları ile ilgili anlaşmazlıklar tartışmayı alevlendirdi.",
+    "lang": "tr",
+    "id": "1751",
+    "seconds": 16.8,
+    "sha256": "d172d3a061ab64895ca83fd99983482c29d19be9087413ee9b033ef580876435"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00008.wav",
+    "text": "lakkha singh şarkıcı raju khandelwal'ın eşliğinde chhappan bhog bhajan'ı söyledi",
+    "raw_text": "Lakkha Singh, şarkıcı Raju Khandelwal’ın eşliğinde chhappan bhog bhajan'ı söyledi.",
+    "lang": "tr",
+    "id": "1891",
+    "seconds": 12.54,
+    "sha256": "d96caf5679d701d139abc2e252ddd94e65b523523bd05d87977d5c35cd2af07c"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00009.wav",
+    "text": "genel anlamda yöneticiler eski meslektaşlarını sevk ve idare etmeye başladığına iki davranış meydana gelebilir. yelpazenin bir tarafı erkeklerden biri veya kızlardan biri şeklinde kalmaya çalışmaktır",
+    "raw_text": "Genel anlamda, yöneticiler eski meslektaşlarını sevk ve idare etmeye başladığına iki davranış meydana gelebilir. Yelpazenin bir tarafı \"erkeklerden biri\" (veya kızlardan biri) şeklinde kalmaya çalışmaktır.",
+    "lang": "tr",
+    "id": "1667",
+    "seconds": 20.52,
+    "sha256": "01047d8c04d522ea36a67727d81cf23480c18fbd768300faaa1de44c33c6e51d"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00010.wav",
+    "text": "japonya'nın nükleer ajansına göre tesiste radyoaktif sezyum ve iyodin tespit edildi",
+    "raw_text": "Japonya'nın nükleer ajansına göre, tesiste radyoaktif sezyum ve iyodin tespit edildi.",
+    "lang": "tr",
+    "id": "1692",
+    "seconds": 11.1,
+    "sha256": "b10d9e9b7383db0ef8f9febdb9e463d1d33897023e38db212940f6ef2bc78eba"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00011.wav",
+    "text": "tüm güney afrika ulusal parklarında olduğu gibi park için günlük muhafaza ücretleri ve giriş ücretleri vardır",
+    "raw_text": "Tüm Güney Afrika Ulusal Parklarında olduğu gibi, park için günlük muhafaza ücretleri ve giriş ücretleri vardır.",
+    "lang": "tr",
+    "id": "1676",
+    "seconds": 10.86,
+    "sha256": "8b0a1fa545d01966c43a6cde522a03d2f7e5451116ba3cc5cd7fc358ab27edab"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00012.wav",
+    "text": "orta doğu'nun sıcak ikliminde ev o kadar da önemli değildi",
+    "raw_text": "Orta Doğu'nun sıcak ikliminde ev o kadar da önemli değildi.",
+    "lang": "tr",
+    "id": "1871",
+    "seconds": 6.0,
+    "sha256": "406b9a090b86b29d986f7f95e598983109b843c2d938e612b091073ab64d7505"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00013.wav",
+    "text": "valilik yaralıların on dokuzunun polis olduğunu ifade etti",
+    "raw_text": "Valilik, yaralıların on dokuzunun polis olduğunu ifade etti.",
+    "lang": "tr",
+    "id": "1860",
+    "seconds": 9.0,
+    "sha256": "ca6dc18c32513039c5d43ad0b055d774afe51d7171b4b41646569195d1ca20a7"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00014.wav",
+    "text": "buna rağmen yetkili makamlara danışın bütün işaretlere uyun ve güvenlik uyarılarına oldukça dikkat gösterin",
+    "raw_text": "Buna rağmen yetkili makamlara danışın, bütün işaretlere uyun ve güvenlik uyarılarına oldukça dikkat gösterin.",
+    "lang": "tr",
+    "id": "1959",
+    "seconds": 10.98,
+    "sha256": "93ccf7f306637886c8bbff41dcf0381fce4f9c4f13985f284667fac15f600480"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00015.wav",
+    "text": "ancak iletişim kanallarının yavaş olması nedeniyle batıdaki tarzlar 25 ila 30 yıl geriden gelebiliyordu",
+    "raw_text": "Ancak, iletişim kanallarının yavaş olması nedeniyle batıdaki tarzlar 25 ila 30 yıl geriden gelebiliyordu.",
+    "lang": "tr",
+    "id": "1904",
+    "seconds": 7.92,
+    "sha256": "d8b506c557d6a2ccbe685c450a75738af21930504871f2f03e56deb576c32ef3"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00016.wav",
+    "text": "ağır hava koşulları zarara ciddi sosyal hasara veya can kaybına neden olabilen tehlikeli hava durumları için kullanılan genel bir terimdir",
+    "raw_text": "Ağır hava koşulları; zarara, ciddi sosyal hasara veya can kaybına neden olabilen tehlikeli hava durumları için kullanılan genel bir terimdir.",
+    "lang": "tr",
+    "id": "1719",
+    "seconds": 11.82,
+    "sha256": "292211a56a9b664fe923874536141731dc88236e4357fe08ff2f97eb1dcfd947"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00017.wav",
+    "text": "antik kültürler ve kabileler süte yüne ete ve posta kolay erişim için onları beslemeye başladı",
+    "raw_text": "Antik kültürler ve kabileler süte, yüne, ete ve posta kolay erişim için onları beslemeye başladı.",
+    "lang": "tr",
+    "id": "1886",
+    "seconds": 12.24,
+    "sha256": "268d54fcc942d964f5d1ed26124fdd0b4fe037e0e6ddc1e02cc7a3116d57802a"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00018.wav",
+    "text": "bu formatın görüntü oranının en basit tam sayı oranın bulunması için on ikiye bölünür dolayısıyla 3:2 olduğu söylenir",
+    "raw_text": "Bu formatın görüntü oranının (en basit tam sayı oranın bulunması için on ikiye bölünür) dolayısıyla 3:2 olduğu söylenir.",
+    "lang": "tr",
+    "id": "1846",
+    "seconds": 12.12,
+    "sha256": "8508c12ab9946ec36d7c3fbf10fa6e5a5dab7ca3791836d19623d9ed1fb7ae59"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00019.wav",
+    "text": "madagaskar adaların açık ara en büyüğüdür ve yaban hayatı söz konusu olduğunda başlı başına bir kıta niteliği taşır",
+    "raw_text": "Madagaskar adaların açık ara en büyüğüdür ve yaban hayatı söz konusu olduğunda başlı başına bir kıta niteliği taşır.",
+    "lang": "tr",
+    "id": "1781",
+    "seconds": 12.0,
+    "sha256": "3a621abe7f2232d15bb12d352aacd4ce4aced2d323cd2d89af9122ffa69b34fc"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00020.wav",
+    "text": "1963'te barajın inşa edilmesi sayesinde nehir boyunca çökelti bırakan mevsimsel seller engellendi",
+    "raw_text": "1963'te barajın inşa edilmesi sayesinde nehir boyunca çökelti bırakan mevsimsel seller engellendi.",
+    "lang": "tr",
+    "id": "1721",
+    "seconds": 10.26,
+    "sha256": "7bdd70d8138aa6db5b46c7cd1c39a2bddcc65a5ca8ae6a5c3e97034560d27971"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00021.wav",
+    "text": "bunun neticesinde iki balık cinsinin soyu tükendi ve aralarında kambur kefalin de yer aldığı iki balık cinsi tehlike altına girdi",
+    "raw_text": "Bunun neticesinde iki balık cinsinin soyu tükendi ve aralarında kambur kefalin de yer aldığı iki balık cinsi tehlike altına girdi.",
+    "lang": "tr",
+    "id": "1752",
+    "seconds": 15.6,
+    "sha256": "8a3dcea02c53e1a30c45fa10862bd75e6efcc548cf13371ff57732e40a1f5e71"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00022.wav",
+    "text": "disiplinli savunmaları top hakimiyeti becerileri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçilecek takımın bu olduğu açıkça görülüyordu",
+    "raw_text": "Disiplinli savunmaları, top hakimiyeti becerileri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçilecek takımın bu olduğu açıkça görülüyordu.",
+    "lang": "tr",
+    "id": "1954",
+    "seconds": 10.38,
+    "sha256": "b23a7e3048a5f30a4f933df683c7eca4b831d0d43134db0e595183cd43846edd"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00023.wav",
+    "text": "böcek terimi böcek bilimciler tarafından bu böcek türü için resmî şekilde kullanılır",
+    "raw_text": "Böcek terimi, böcek bilimciler tarafından bu böcek türü için resmî şekilde kullanılır.",
+    "lang": "tr",
+    "id": "1949",
+    "seconds": 9.3,
+    "sha256": "d0726a32f2d5cc924429ab2a3f1faa78f25bc85a487033168bc9636a0e58bcde"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00024.wav",
+    "text": "çok yönlü bir atlet olan kaplan tırmanabilir iyi olmasa da yüzebilir büyük mesafeler atlayabilir ve güçlü bir insanın beş katı kuvvetle çekebilir",
+    "raw_text": "Çok yönlü bir atlet olan kaplan tırmanabilir (iyi olmasa da), yüzebilir, büyük mesafeler atlayabilir ve güçlü bir insanın beş katı kuvvetle çekebilir.",
+    "lang": "tr",
+    "id": "1680",
+    "seconds": 18.3,
+    "sha256": "b38d0202bf58daeafcc3f7cc6a30b544e9a9bd65d1f7b51b5277d518ba5af3cf"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00025.wav",
+    "text": "aerosmith turnesindeki geriye kalan konserleri iptal etti",
+    "raw_text": "Aerosmith, turnesindeki geriye kalan konserleri iptal etti.",
+    "lang": "tr",
+    "id": "1679",
+    "seconds": 8.28,
+    "sha256": "d245c4a69001da41cd5167c49d3fcf5543cca61fc2383440618ba48476b83fb6"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00026.wav",
+    "text": "futbol ​​basketbol ​​voleybol sutopu eskrim ragbi bisiklete binme buz hokeyi patenli hokey ve f1 motorlu araç yarışları popüler sporlardandır",
+    "raw_text": "Futbol, ​​basketbol, ​​voleybol, sutopu, eskrim, ragbi, bisiklete binme, buz hokeyi, patenli hokey ve F1 motorlu araç yarışları popüler sporlardandır.",
+    "lang": "tr",
+    "id": "1832",
+    "seconds": 10.2,
+    "sha256": "5882b697c30fc63f437797d547690eac8d793e8018feac8a00e0e4f07b56fc26"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00027.wav",
+    "text": "hiçbir tsunami uyarısı yapılmadı ve cakarta jeofizik ajansına göre sarsıntı 6.5 büyüklüğü koşulunu karşılamadığından tsunami uyarısı yapılmayacak",
+    "raw_text": "Hiçbir tsunami uyarısı yapılmadı ve Cakarta jeofizik ajansına göre sarsıntı 6.5 büyüklüğü koşulunu karşılamadığından tsunami uyarısı yapılmayacak.",
+    "lang": "tr",
+    "id": "1835",
+    "seconds": 13.92,
+    "sha256": "c3f93985e6c1e20bf13b3974985257a186cff19069e877d8a075bd6388dc3da0"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00028.wav",
+    "text": "martelly dün dokuz üyeden oluşan yeni geçici seçim konseyi cep huzurunda and içti",
+    "raw_text": "Martelly dün, dokuz üyeden oluşan yeni Geçici Seçim Konseyi (CEP) huzurunda and içti.",
+    "lang": "tr",
+    "id": "1703",
+    "seconds": 10.86,
+    "sha256": "b4445787ee750147e5dfb7ed3982940a84ff5399df1c5bbbb69acefc02a37755"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00029.wav",
+    "text": "78 önerisinden ilki bu yılın sonuna kadar irak'ın sınırlarının düşman müdahalesine karşı korunması ve komşularıyla diplomatik ilişkilerin yeniden kurulmasını sağlamak için yeni bir diplomatik inisiyatifin alınmasıdır",
+    "raw_text": "78 önerisinden ilki, bu yılın sonuna kadar Irak'ın sınırlarının düşman müdahalesine karşı korunması ve komşularıyla diplomatik ilişkilerin yeniden kurulmasını sağlamak için yeni bir diplomatik inisiyatifin alınmasıdır.",
+    "lang": "tr",
+    "id": "1733",
+    "seconds": 16.92,
+    "sha256": "d44ff75422d2187c960485a081a90b915b567641ee98492425cb206cf4e92952"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00030.wav",
+    "text": "bu bir veda olmayacak bu bir bölümün kapanışı ve bir yenisinin açılışıdır",
+    "raw_text": "Bu bir veda olmayacak. Bu bir bölümün kapanışı ve bir yenisinin açılışıdır.",
+    "lang": "tr",
+    "id": "1906",
+    "seconds": 5.88,
+    "sha256": "4b9ee1eaa1930103db7f6fe2ce299db9818f5601e574aec0254124fa7d2d3ef3"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00031.wav",
+    "text": "diğer adaylıklar en i̇yi film yönetmen kostüm tasarımı film düzenleme orijinal müzik prodüksiyon tasarımı ses düzenleme ses miksleme ve orijinal senaryoyu içeriyor",
+    "raw_text": "Diğer adaylıklar En İyi Film, Yönetmen, Kostüm Tasarımı, Film düzenleme, Orijinal Müzik, Prodüksiyon Tasarımı, Ses Düzenleme, Ses Miksleme ve Orijinal Senaryoyu içeriyor.",
+    "lang": "tr",
+    "id": "1789",
+    "seconds": 18.0,
+    "sha256": "d39210041524149eced2de5cfc2c406a639d6dcdd420f33b82d8cb82e3f201c0"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00032.wav",
+    "text": "hastalık konusunda bm uzmanı olan danielle lantagne salgına muhtemelen barış gücündekilerin neden olduğunu söyledi",
+    "raw_text": "Hastalık konusunda BM uzmanı olan Danielle Lantagne, salgına muhtemelen barış gücündekilerin neden olduğunu söyledi.",
+    "lang": "tr",
+    "id": "1858",
+    "seconds": 12.42,
+    "sha256": "198b4548d308ecaa830fdc6fa013197ca4e039ecb0ae2931502945b3a5aa9ace"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00033.wav",
+    "text": "safari teriminin sıkça kullanılan kullanımı özellikle savanalarda yaşayan çarpıcı afrika yaban hayvanlarını izlemek için yapılan yolculukları ifade etmektedir",
+    "raw_text": "Safari teriminin sıkça kullanılan kullanımı, özellikle savanalarda yaşayan çarpıcı Afrika yaban hayvanlarını izlemek için yapılan yolculukları ifade etmektedir.",
+    "lang": "tr",
+    "id": "1992",
+    "seconds": 15.0,
+    "sha256": "36b4f02a4f487623ace26f575751bc119cae43be3868f97109cb08ad4f999abf"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00034.wav",
+    "text": "sosyalleşmenin önemini göstermek için kullanılan en yaygın yöntemlerden birisi büyürken yetişkinler tarafından ihmal yoluyla istemeyerek veya bilerek taciz ederek sosyalleşmesi sağlanan çocukların yer aldığı birkaç talihsiz olaya dikkat çekmektir",
+    "raw_text": "Sosyalleşmenin önemini göstermek için kullanılan en yaygın yöntemlerden birisi büyürken yetişkinler tarafından ihmal yoluyla, istemeyerek veya bilerek taciz ederek sosyalleşmesi sağlanan çocukların yer aldığı birkaç talihsiz olaya dikkat çekmektir.",
+    "lang": "tr",
+    "id": "1961",
+    "seconds": 19.62,
+    "sha256": "e8aaf767fc51f01e54b7bed950dd907d691c283c8d7ab1b6e757dd1e3ce79fb3"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00035.wav",
+    "text": "bitkiler insanların soluduğu oksijeni üretir ve insanların çıkardığı yani soluk verdiği karbondioksiti alır",
+    "raw_text": "Bitkiler insanların soluduğu oksijeni üretir ve insanların çıkardığı (yani soluk verdiği) karbondioksiti alır.",
+    "lang": "tr",
+    "id": "1867",
+    "seconds": 12.84,
+    "sha256": "1ad24f5c0ed5e666e5e76f7266f86b4d7383cf711d32142f70851f8640bce754"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00036.wav",
+    "text": "fakat deneyler tek başına değildir deney olası hipotezlerden bir ya da daha fazlasını elemek sorular sormak için kullanılan bir testtir gözlem yapmak da bilimsel araştırmalara rehberlik eder",
+    "raw_text": "Fakat deneyler tek başına değildir. Deney, olası hipotezlerden bir ya da daha fazlasını elemek, sorular sormak için kullanılan bir testtir, gözlem yapmak da bilimsel araştırmalara rehberlik eder.",
+    "lang": "tr",
+    "id": "1681",
+    "seconds": 16.92,
+    "sha256": "effac5b310c81e36a719ae82b00957a68521defa851e314399ea53f677db72c3"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00037.wav",
+    "text": "yapıları kazıyarak ya da duvar yazısı yazarak onlara saygısızlık etmeyin",
+    "raw_text": "Yapıları kazıyarak ya da duvar yazısı yazarak onlara saygısızlık etmeyin.",
+    "lang": "tr",
+    "id": "1791",
+    "seconds": 7.32,
+    "sha256": "c65fcc1e0adc8a339b7eedcde80f9df5eaa359d91f35adf0fcd4f001fa448681"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00038.wav",
+    "text": "plitvice gölleri ulusal parkı çoğunlukla kayın ladin ve köknar ağaçlarıyla dolu yoğun bir ormanlık alandır ve alp ve akdeniz bitki örtüsünün bir bileşimini yansıtır",
+    "raw_text": "Plitvice Gölleri ulusal parkı, çoğunlukla kayın, ladin ve köknar ağaçlarıyla dolu yoğun bir ormanlık alandır ve Alp ve Akdeniz bitki örtüsünün bir bileşimini yansıtır.",
+    "lang": "tr",
+    "id": "1831",
+    "seconds": 19.32,
+    "sha256": "6042aa358fb2aa5745583ea4fc9889675d09e313e9fe943c0a8a1485b5bada9b"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00039.wav",
+    "text": "springboks için 5 maçlık bir mağlubiyet serisi sona erdi",
+    "raw_text": "Springboks için, 5 maçlık bir mağlubiyet serisi sona erdi.",
+    "lang": "tr",
+    "id": "1978",
+    "seconds": 8.58,
+    "sha256": "0ba7fa11f53658fef8d6b50a56dcdaf5dd17a1ac4be3de265ae08e56798bc7d6"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00040.wav",
+    "text": "günümüzde kanatlarını geriye doğru katlayamayan böcek türleri yalnızca yusufçuklar ve mayıs sinekleridir",
+    "raw_text": "Günümüzde, kanatlarını geriye doğru katlayamayan böcek türleri yalnızca yusufçuklar ve mayıs sinekleridir.",
+    "lang": "tr",
+    "id": "1677",
+    "seconds": 7.56,
+    "sha256": "0572567bd82b1aeb738c130565a258abb4eca28395ebadf344972578ed502bd7"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00041.wav",
+    "text": "ek olarak kanada'nın yeni 5 ve 100 dolarlık banknotlarının ön yüzünde bulunan başbakanlık portreleri de dahil olmak üzere birçok ülke için banknot gravürleri üzerine çalıştı",
+    "raw_text": "Ek olarak, Kanada'nın yeni 5 ve 100 dolarlık banknotlarının ön yüzünde bulunan Başbakanlık portreleri de dahil olmak üzere, birçok ülke için banknot gravürleri üzerine çalıştı.",
+    "lang": "tr",
+    "id": "1989",
+    "seconds": 16.8,
+    "sha256": "7c6d8395e638f684f3572f543f9ced71862de829dba26c46c0b992d935e9270d"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00042.wav",
+    "text": "i̇nternette yapılan 'düşman çevre rotası' araması muhtemelen yerel bir şirketin adresini sağlayacaktır",
+    "raw_text": "İnternette yapılan 'Düşman çevre rotası' araması muhtemelen yerel bir şirketin adresini sağlayacaktır.",
+    "lang": "tr",
+    "id": "1828",
+    "seconds": 13.08,
+    "sha256": "8add614baa43b342426be33c97c391f4091bfd725c2cb8d027f30cfc4fc3c225"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00043.wav",
+    "text": "uçak dağlık arazinin yüksek kısımlarında düştü ve nedeninin düşman ateşi olduğu düşünülüyor",
+    "raw_text": "Uçak dağlık arazinin yüksek kısımlarında düştü ve nedeninin düşman ateşi olduğu düşünülüyor.",
+    "lang": "tr",
+    "id": "1987",
+    "seconds": 6.6,
+    "sha256": "75cc02ffdd8a99c0e569d78f9bc86e6770138e3ddcd02a148da5ffec22ac6b5b"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00044.wav",
+    "text": "antik çin farklı zaman dönemlerini göstermek konusunda özgün bir yol izlemiştir çin'in her dönemi veya iktidardaki her aile ayrı bir hanedanlıktır",
+    "raw_text": "Antik Çin, farklı zaman dönemlerini göstermek konusunda özgün bir yol izlemiştir; Çin'in her dönemi veya iktidardaki her aile ayrı bir hanedanlıktır.",
+    "lang": "tr",
+    "id": "1819",
+    "seconds": 14.64,
+    "sha256": "541c22156cdca59fbc2f0aae667de8ae1bbef07b97cc9466e75f479a2fad39a6"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00045.wav",
+    "text": "donanmaların görevi geleneksel olarak bir yandan ülkenizin halkınızı ve mallarınızı taşıma kabiliyetini korumak bir yandan da düşmanın halkını ve mallarını taşıma kabiliyetine müdahale etmesini sağlamak olagelmiştir",
+    "raw_text": "Donanmaların görevi geleneksel olarak bir yandan ülkenizin, halkınızı ve mallarınızı taşıma kabiliyetini korumak, bir yandan da düşmanın halkını ve mallarını taşıma kabiliyetine müdahale etmesini sağlamak olagelmiştir.",
+    "lang": "tr",
+    "id": "1688",
+    "seconds": 17.94,
+    "sha256": "81e18ebc37c6cc66f27a7c9cc3cbcbd4f0eb4e1895fda513fe28c16315c9ca5a"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00046.wav",
+    "text": "burası i̇ngiliz sömürgecilerin kendileri için aldıkları yer ve bu sebeple bölgenin sömürge geçmişine dair delil arıyorsanız başlamak için burası iyi bir yerdir",
+    "raw_text": "Burası İngiliz sömürgecilerin kendileri için aldıkları yer ve bu sebeple, bölgenin sömürge geçmişine dair delil arıyorsanız, başlamak için burası iyi bir yerdir.",
+    "lang": "tr",
+    "id": "1892",
+    "seconds": 14.58,
+    "sha256": "bec7cbfb997976e379e41cc27a99b151aa122e5f848828489aad005f2eba3953"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00047.wav",
+    "text": "beyin patolojisi ve davranış arasındaki bağıntı bilim insanlarını araştırmalarında destekliyor",
+    "raw_text": "Beyin patolojisi ve davranış arasındaki bağıntı, bilim insanlarını araştırmalarında destekliyor.",
+    "lang": "tr",
+    "id": "1821",
+    "seconds": 9.84,
+    "sha256": "c2831cfe02b511aa941bfb1753191fc14f217fe50b412879044ae08578b182a4"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00048.wav",
+    "text": "2002 yılında goma nyiragongo yanardağından gelen özellikle şehir merkezi olmak üzere şehrin sokaklarının çoğunu örten lavla harap oldu",
+    "raw_text": "2002 yılında Goma, Nyiragongo yanardağından gelen, özellikle şehir merkezi olmak üzere şehrin sokaklarının çoğunu örten lavla harap oldu.",
+    "lang": "tr",
+    "id": "1951",
+    "seconds": 13.62,
+    "sha256": "5ada879fc6714a420e4f72a241942592342f7583e54ecfdd8fea0a7f5178337e"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00049.wav",
+    "text": "dolayısıyla bilgilendirmenin basit bir şekilde bir etiket olarak eklenmesi muhtemeldir",
+    "raw_text": "Dolayısıyla, bilgilendirmenin basit bir şekilde, bir etiket olarak eklenmesi muhtemeldir.",
+    "lang": "tr",
+    "id": "1772",
+    "seconds": 10.62,
+    "sha256": "c7d57d629985cda7e8a5156e195d0deccc436f96c3ca089c56396b7202f223b6"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00050.wav",
+    "text": "bir okul gezisini sanal ortamda paylaşmak geziyle ilgili düşüncüleri ve deneyimleri diğer sınıflarla paylaşmak için harika bir yöntemdir",
+    "raw_text": "Bir okul gezisini sanal ortamda paylaşmak, geziyle ilgili düşüncüleri ve deneyimleri diğer sınıflarla paylaşmak için harika bir yöntemdir.",
+    "lang": "tr",
+    "id": "1881",
+    "seconds": 12.3,
+    "sha256": "9f11f27869e372d0966b3433d26b44f7b08e4c51c46817490411ef91470e48e5"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00051.wav",
+    "text": "erkekler ayakta super-g.'yi avustralyalı mitchell gourley on birinci sırada bitirdi çek yarışmacı oldrich jelinek erkekler oturarak super-g.'de on altıncı bitirdi",
+    "raw_text": "Erkekler ayakta Super-G.'yi Avustralyalı Mitchell Gourley on birinci sırada bitirdi, Çek yarışmacı Oldrich Jelinek erkekler oturarak Super-G.'de on altıncı bitirdi.",
+    "lang": "tr",
+    "id": "1996",
+    "seconds": 17.28,
+    "sha256": "5510bb065ac3b044c0631e0e0d04bd0af85662c554983d8700b68195bf731412"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00052.wav",
+    "text": "barselona'nın resmi dilleri katalanca ve i̇spanyolcadır. halkın yaklaşık yarısı katalanca konuşmayı tercih etmekte büyük çoğunluğu bu dili anlamakta ve neredeyse herkes i̇spanyolca bilmektedir",
+    "raw_text": "Barselona'nın resmi dilleri Katalanca ve İspanyolcadır. Halkın yaklaşık yarısı Katalanca konuşmayı tercih etmekte, büyük çoğunluğu bu dili anlamakta ve neredeyse herkes İspanyolca bilmektedir.",
+    "lang": "tr",
+    "id": "1813",
+    "seconds": 15.6,
+    "sha256": "bc54956c0bf1910cae5ed690f471bcd0772b38b21fb61754e585a038e23127f1"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00053.wav",
+    "text": "evlerimizi bitkilerden yapıyoruz ve kıyafetlerimizi bitkilerden yapıyoruz yediğimiz yiyeceklerin çoğu bitkidir bitkiler olmadan hayvanlar hayatta kalamazdı",
+    "raw_text": "Evlerimizi bitkilerden yapıyoruz ve kıyafetlerimizi bitkilerden yapıyoruz. Yediğimiz yiyeceklerin çoğu bitkidir. Bitkiler olmadan hayvanlar hayatta kalamazdı.",
+    "lang": "tr",
+    "id": "1942",
+    "seconds": 14.1,
+    "sha256": "1eaaf376cb80d3867b174ee8b6c724574e0ef2d76ea0ddce0f961899b1dba5d5"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00054.wav",
+    "text": "sonuç olarak bir engelin üstesinden gelmek için beraber çalışılan bir kuruluşun süreci müşterilerin gereksinimlerine hizmet edecek yeni bir yenilikçi sürece öncü olabilir",
+    "raw_text": "Sonuç olarak, bir engelin üstesinden gelmek için beraber çalışılan bir kuruluşun süreci, müşterilerin gereksinimlerine hizmet edecek yeni bir yenilikçi sürece öncü olabilir.",
+    "lang": "tr",
+    "id": "1686",
+    "seconds": 12.84,
+    "sha256": "cf7b74d7fa485097912c149a4373ea4f6c29e916547a76890c63464eb28051cb"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00055.wav",
+    "text": "kaplanın kükremesi bir aslanın tam sesli kükremesi gibi değil çok daha hırıltılı bağıran sözlerle kurulan bir cümleyi andırıyor",
+    "raw_text": "Kaplanın kükremesi bir aslanın tam sesli kükremesi gibi değil, çok daha hırıltılı, bağıran sözlerle kurulan bir cümleyi andırıyor.",
+    "lang": "tr",
+    "id": "1913",
+    "seconds": 10.56,
+    "sha256": "880b27f57837b4bbfea55dc68de1faedfb7716720af5fda9b23e1b6304acccf3"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00056.wav",
+    "text": "orta sıra vurucuları sachin tendulkar ve rahul dravid yüksek performans sergiledi ve birlikte yüz run yaptı",
+    "raw_text": "Orta sıra vurucuları, Sachin Tendulkar ve Rahul Dravid yüksek performans sergiledi ve birlikte yüz run yaptı.",
+    "lang": "tr",
+    "id": "1976",
+    "seconds": 14.04,
+    "sha256": "6bfcd641c18dc1c8f190906aa3dae868b8f203d8cd13be1494e492c42d3afab0"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00057.wav",
+    "text": "yolcuların gidecekleri bölgeyi etkileyecek ağır hava koşuları riskinin bilincinde olmaları önemle tavsiye edilir aksi halde seyahat planları olumsuz etkilenebilir",
+    "raw_text": "Yolcuların, gidecekleri bölgeyi etkileyecek ağır hava koşuları riskinin bilincinde olmaları önemle tavsiye edilir. Aksi halde seyahat planları olumsuz etkilenebilir.",
+    "lang": "tr",
+    "id": "2001",
+    "seconds": 14.22,
+    "sha256": "1019d438e98223bf228af50e9d06f66282f1408c55e14aa2e87ad818212e2252"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00058.wav",
+    "text": "uyku kesintisi normal uyku sırasında bilinçli olarak uyanma ve kısa bir süre sonra 10-60 dakika kadar tekrar uykuya dalma sürecidir",
+    "raw_text": "Uyku kesintisi, normal uyku sırasında bilinçli olarak uyanma ve kısa bir süre sonra (10-60 dakika kadar) tekrar uykuya dalma sürecidir.",
+    "lang": "tr",
+    "id": "1773",
+    "seconds": 11.76,
+    "sha256": "02d5c8856ab5d9893b17a4f04360275f19e8c2e359cae122215aec3bf306c127"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00059.wav",
+    "text": "diğer taraftan buzlu ve karlı hava durumu pek çok ülkede olağandır ve trafik genellikle tüm yıl boyunca kesintisiz şekilde akmaktadır",
+    "raw_text": "Diğer taraftan, buzlu ve karlı hava durumu pek çok ülkede olağandır ve trafik genellikle tüm yıl boyunca kesintisiz şekilde akmaktadır.",
+    "lang": "tr",
+    "id": "1921",
+    "seconds": 12.12,
+    "sha256": "eaf4500f8188bdd0ac9a6e05d58f192f09516faa8475d6a4b42143d90e9e0561"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00060.wav",
+    "text": "sonuç olarak oyuncular sahne üzerinde esrar içiyor ve tiyatronun kendisi de izleyicileri katılmaya teşvik ediyor",
+    "raw_text": "Sonuç olarak oyuncular, sahne üzerinde esrar içiyor ve tiyatronun kendisi de izleyicileri katılmaya teşvik ediyor.",
+    "lang": "tr",
+    "id": "1861",
+    "seconds": 11.04,
+    "sha256": "4446bd3e7ebe6ab282e9500fe1561ad809980ddb8fca74262a8661ab467a4ce7"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00061.wav",
+    "text": "gerilim ne kadar az olursa mevcut yaşam gücü de o kadar pozitif olur her insanın mutlak huzur ve memnuniyeti bulma potansiyeli vardır",
+    "raw_text": "Gerilim ne kadar az olursa, mevcut yaşam gücü de o kadar pozitif olur. Her insanın mutlak huzur ve memnuniyeti bulma potansiyeli vardır.",
+    "lang": "tr",
+    "id": "1943",
+    "seconds": 12.42,
+    "sha256": "f6eb46f29307ed0aefe42d9c53e161364d3d389d4ac6a1127b37d79681098142"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00062.wav",
+    "text": "sundarbans 1966 yılından beri vahşi hayatı koruma bölgesidir ve şu anda bölgede 400 royal bengal kaplanı ve yaklaşık 30.000 benekli geyik olduğu düşünülmektedir",
+    "raw_text": "Sundarbans 1966 yılından beri vahşi hayatı koruma bölgesidir ve şu anda bölgede 400 Royal Bengal kaplanı ve yaklaşık  30.000 benekli geyik olduğu düşünülmektedir.",
+    "lang": "tr",
+    "id": "1712",
+    "seconds": 19.32,
+    "sha256": "31c8cfbdff87a40bfcd1642d1ce21b85a30ca0dcc6627b6df375491fe93abc57"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00063.wav",
+    "text": "amerikan bağımsızlık savaşı sırasında on üç koloni konfederasyon anayasası altında ilk olarak zayıf bir merkezi hükümet kurdu ve kongre bu hükumetin tek bileşeniydi",
+    "raw_text": "Amerikan Bağımsızlık Savaşı sırasında on üç koloni, Konfederasyon Anayasası altında ilk olarak zayıf bir merkezi hükümet kurdu ve Kongre, bu hükumetin tek bileşeniydi.",
+    "lang": "tr",
+    "id": "1673",
+    "seconds": 14.04,
+    "sha256": "439853c6b7fdccacab0a55bd610362bbafa4e9cccb44a556ad51bcd0601d0923"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00064.wav",
+    "text": "del potro ikinci sette erken avantajı vardı ancak bu da 6-6'ya gelindikten sonra bir beraberlik molasını gerektirdi",
+    "raw_text": "Del Potro, ikinci sette erken avantajı vardı ancak bu da 6-6'ya gelindikten sonra bir beraberlik molasını gerektirdi.",
+    "lang": "tr",
+    "id": "1929",
+    "seconds": 11.04,
+    "sha256": "6ca367fb826013ae2a640b4cc3b2202a32fddcecdc634305d1f58ef344326bc4"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00065.wav",
+    "text": "yarışmalarda yasaklı olduklarından acısını dindirmesi için ihtiyacı olan ilaçları alamadı",
+    "raw_text": "Yarışmalarda yasaklı olduklarından acısını dindirmesi için ihtiyacı olan ilaçları alamadı.",
+    "lang": "tr",
+    "id": "1697",
+    "seconds": 10.98,
+    "sha256": "e00e94dfe69ceab54a8cf15e376a34a1dfbc452f01bffa20b1752a75be1c21d8"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00066.wav",
+    "text": "1976'da yılında machu picchu'nun yüzde otuzu restore edildi ve restorasyon bugün hala devam ediyor",
+    "raw_text": "1976'da yılında Machu Picchu'nun yüzde otuzu restore edildi ve restorasyon bugün hala devam ediyor.",
+    "lang": "tr",
+    "id": "1928",
+    "seconds": 12.9,
+    "sha256": "ba9d0bc374d879bbae94a30517746dc39fc8631c0e0eda3494eafb0401f458f4"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00067.wav",
+    "text": "savaşın başlamasından hemen sonra i̇ngiltere almanya'ya deniz ablukası uygulamıştır",
+    "raw_text": "Savaşın başlamasından hemen sonra İngiltere, Almanya'ya deniz ablukası uygulamıştır.",
+    "lang": "tr",
+    "id": "1907",
+    "seconds": 10.02,
+    "sha256": "f416e7494fbe6ef0929b88b7e27c57f19ae44f9389e9d1b31d94a838fd4f1c6e"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00068.wav",
+    "text": "403 numaralı scotturb otobüsü oldukça sık bir şekilde cabo da roca'da durarak sintra'ya gider",
+    "raw_text": "403 numaralı Scotturb Otobüsü, oldukça sık bir şekilde Cabo da Roca'da durarak Sintra'ya gider.",
+    "lang": "tr",
+    "id": "1805",
+    "seconds": 15.84,
+    "sha256": "976c5713df078591648c87a3dfe5fcc19e7a0960902d4d312490618b8bc32db8"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00069.wav",
+    "text": "tıpkı sert rüzgarlar dolu aşırı yağış ve orman yangınları gibi fırtına hortum su hortumu ve kasırga da ağır hava koşullarının biçimleri ve etkileri arasında yer alır",
+    "raw_text": "Tıpkı sert rüzgarlar, dolu, aşırı yağış ve orman yangınları gibi fırtına, hortum, su hortumu ve kasırga da ağır hava koşullarının biçimleri ve etkileri arasında yer alır.",
+    "lang": "tr",
+    "id": "1971",
+    "seconds": 16.68,
+    "sha256": "d841fa4b2d480fbfef9fc97101bcf493327765edbc6e40d22d05787a7c687a98"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00070.wav",
+    "text": "kral ve kraliçe'ye karşı bağıran ve tehditler savuran bir grup insanla çevrili olarak bir arabayla paris'e geri döndüler",
+    "raw_text": "Kral ve Kraliçe'ye karşı bağıran ve tehditler savuran bir grup insanla çevrili olarak bir arabayla Paris'e geri döndüler.",
+    "lang": "tr",
+    "id": "1845",
+    "seconds": 11.52,
+    "sha256": "970f8577755c2cfc3eaf15eda8a6aa850672f29c3b73c0d553a3f508ee50ecfb"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00071.wav",
+    "text": "üzerimizdeki açık güzel gökyüzü ve civardaki dağlar haricinde hiçbir şey görülemez bu dünyanın pek az bir bölümü mağaranın içinden görülebilir veya duyulabilir",
+    "raw_text": "Üzerimizdeki açık, güzel gökyüzü ve civardaki dağlar haricinde hiçbir şey görülemez. Bu dünyanın pek az bir bölümü mağaranın içinden görülebilir veya duyulabilir.",
+    "lang": "tr",
+    "id": "1841",
+    "seconds": 16.2,
+    "sha256": "e0b4aba4523c89a9e697eec5d5992a757b4968d63f18bb63d1e8709aeb7b4c2a"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00072.wav",
+    "text": "schengen bölgesi bu anlamda az çok tek bir ülke gibi işliyor",
+    "raw_text": "Schengen bölgesi, bu anlamda az çok tek bir ülke gibi işliyor.",
+    "lang": "tr",
+    "id": "1817",
+    "seconds": 9.66,
+    "sha256": "a1b70c33175edf57d2106cfff22c3dfd306f97f5946aca732b4054ae40cdee8b"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00073.wav",
+    "text": "lahana suyu içerdiği kimyasalın ne kadar asidik veya bazik alkali olduğuna bağlı olarak renk değiştirir",
+    "raw_text": "Lahana suyu, içerdiği kimyasalın ne kadar asidik veya bazik (alkali) olduğuna bağlı olarak renk değiştirir.",
+    "lang": "tr",
+    "id": "1728",
+    "seconds": 11.34,
+    "sha256": "1c14fcba7bd24f256ee0895313dd98f6d3553734c987a2d5378098b4d9dc6fe5"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00074.wav",
+    "text": "eserleri öylesine saygın kalite ve detaya sahiptir ki filatelistler arasında çok az sayıdaki ünlü kişiden biridir bazı kişilerin tek uzmanlık alanı onun eserlerini toplamaktır",
+    "raw_text": "Eserleri öylesine saygın kalite ve detaya sahiptir ki, filatelistler arasında çok az sayıdaki \"ünlü\" kişiden biridir. Bazı kişilerin tek uzmanlık alanı onun eserlerini toplamaktır.",
+    "lang": "tr",
+    "id": "1790",
+    "seconds": 13.32,
+    "sha256": "932bcfb8a7cb64aa7c25e6f515e873d5b0d4e5827646ebbdb005cb1187e701fd"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00075.wav",
+    "text": "grönland seyrek yerleşime sahiptir. i̇skandinav destanlarında kızıl erik'in cinayet sebebiyle i̇zlanda'dan sürüldüğü ve batıya seyahat ederken grönland'ı bulup ona grönland adını verdiği anlatılmaktadır",
+    "raw_text": "Grönland seyrek yerleşime sahiptir. İskandinav destanlarında Kızıl Erik'in cinayet sebebiyle İzlanda'dan sürüldüğü ve batıya seyahat ederken Grönland'ı bulup ona Grönland adını verdiği anlatılmaktadır.",
+    "lang": "tr",
+    "id": "1784",
+    "seconds": 21.12,
+    "sha256": "2de317c19cf09a9ee2874540f0660beef22b8d5fc16e9a4e651f2b6988ecaf16"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00076.wav",
+    "text": "nemli kıyafetleri ütülemek kurumalarına yardımcı olabilir çoğu otelde odada bulunmasa bile ödünç alınabilecek bir ütü ve ütü masası vardır",
+    "raw_text": "Nemli kıyafetleri ütülemek kurumalarına yardımcı olabilir. Çoğu otelde, odada bulunmasa bile ödünç alınabilecek bir ütü ve ütü masası vardır.",
+    "lang": "tr",
+    "id": "1963",
+    "seconds": 13.32,
+    "sha256": "30a011e3069db749f94e0fa38fd0dfca34e2f54d8476cc5573e951e626407f1c"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00077.wav",
+    "text": "1960'lar boyunca brzezinski john f kennedy'nin danışmanı olarak ve sonra da lyndon b johnson yönetimnde çalıştı",
+    "raw_text": "1960'lar boyunca Brzezinski, John F. Kennedy'nin danışmanı olarak ve sonra da Lyndon B. Johnson yönetimnde çalıştı.",
+    "lang": "tr",
+    "id": "1999",
+    "seconds": 16.8,
+    "sha256": "d6f1f1985775a88e15015fd8ce42873d5709415618be567ea722b5ddcd4fb806"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00078.wav",
+    "text": "abd jimnastik federasyonu birleşik devletler olimpiyat komitesi'nin mektubunu destekler ve olimpiyat ailesinin tüm sporcularımız için güvenli bir çevre oluşturulmasını desteklemeye mutlaka ihtiyaç olduğunu kabul eder",
+    "raw_text": "ABD Jimnastik Federasyonu, Birleşik Devletler Olimpiyat Komitesi'nin mektubunu destekler ve Olimpiyat ailesinin tüm sporcularımız için güvenli bir çevre oluşturulmasını desteklemeye mutlaka ihtiyaç olduğunu kabul eder.",
+    "lang": "tr",
+    "id": "1788",
+    "seconds": 16.26,
+    "sha256": "7a74b5b73562b8b457c00920959a5485f07b7ced9369f0bbb26dc464b869198d"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00079.wav",
+    "text": "aslanlar en sosyal kedilerdir sürü denilen büyük gruplarda yaşarlar",
+    "raw_text": "Aslanlar en sosyal kedilerdir. Sürü denilen büyük gruplarda yaşarlar.",
+    "lang": "tr",
+    "id": "1737",
+    "seconds": 7.92,
+    "sha256": "ff06bcc8be488f914c5c9621879db8ed9a62aa78292c4901bab5b7eae64d27be"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00080.wav",
+    "text": "paraguay asunción'un 1537'de kurulmasından bu yana yerli kimliğini ve karakterini büyük ölçüde korumayı başardı",
+    "raw_text": "Paraguay, Asunción'un 1537'de kurulmasından bu yana yerli kimliğini ve karakterini büyük ölçüde korumayı başardı.",
+    "lang": "tr",
+    "id": "1765",
+    "seconds": 9.84,
+    "sha256": "a1183c7ef754e311eff6c1836fdd1420137410b2f500131c9e997396ff4ee566"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00081.wav",
+    "text": "güney afrika'nın en çekici noktalarından biri olmanın yanı sıra güney afrika ulusal parklarının sanparks da amiral gemisi olarak görülür",
+    "raw_text": "Güney Afrika'nın en çekici noktalarından biri olmanın yanı sıra Güney Afrika Ulusal Parklarının (SANParks) da amiral gemisi olarak görülür.",
+    "lang": "tr",
+    "id": "1707",
+    "seconds": 15.0,
+    "sha256": "fbe8f04b4f05beb67378d71424989c536bdbaadcd8f5265f268b2050028f54d3"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00082.wav",
+    "text": "sonrasında fotoğrafçılar tuvalete gitmesi gereken yaşlı bir kadının yerine geçti mendoza vuruldu",
+    "raw_text": "Sonrasında fotoğrafçılar tuvalete gitmesi gereken yaşlı bir kadının yerine geçti. Mendoza vuruldu.",
+    "lang": "tr",
+    "id": "1761",
+    "seconds": 11.28,
+    "sha256": "76dc0296e4d2ba84a66880cf484bcbf9473c9f443f4fcd85e6c24604b04c0786"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00083.wav",
+    "text": "video görüntülerinden faydalanılması mimiklerin yorumlanmasında birkaç milisaniye devam eden yüz hareketlerinde önemli keşiflere yol açmıştır",
+    "raw_text": "Video görüntülerinden faydalanılması, mimiklerin yorumlanmasında, birkaç milisaniye devam eden yüz hareketlerinde önemli keşiflere yol açmıştır.",
+    "lang": "tr",
+    "id": "1775",
+    "seconds": 13.14,
+    "sha256": "035521b626b3a1893c260a2b4c03615f76efbd720fd707cd02efa9c76f5c965d"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00084.wav",
+    "text": "melek 2006 kuruluşların daha yüksek bir performans seviyesine ulaşmasına yardımcı olarak kullanılan bir yöntem olan süreklilik yaklaşımını açıklar",
+    "raw_text": "Melek (2006), kuruluşların daha yüksek bir performans seviyesine ulaşmasına yardımcı olarak kullanılan bir yöntem olan Süreklilik yaklaşımını açıklar.",
+    "lang": "tr",
+    "id": "1927",
+    "seconds": 14.64,
+    "sha256": "68642e405fe5b1a8e55c30e26cbfefb0c3d311efc110ed9b205348107e1d01e8"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00085.wav",
+    "text": "virtual scaffolds yazılımda içselleştirilmiştir ve öğrencinin tek başına halletmesinin zorlayıcı olabildiği prosedürleri sorgulamak yönlendirmek ve açıklamak içindir",
+    "raw_text": "Virtual Scaffolds yazılımda içselleştirilmiştir ve öğrencinin tek başına halletmesinin zorlayıcı olabildiği prosedürleri sorgulamak, yönlendirmek ve açıklamak içindir.",
+    "lang": "tr",
+    "id": "1995",
+    "seconds": 19.26,
+    "sha256": "23ffcea95eb7bab72205935edf7e8a4bc235c3763ca033acb2205a82943b49e9"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00086.wav",
+    "text": "hastalık domuzlar tarafından taşınır daha sonra sivrisinekler yoluyla insanlara geçer",
+    "raw_text": "Hastalık domuzlar tarafından taşınır, daha sonra sivrisinekler yoluyla insanlara geçer.",
+    "lang": "tr",
+    "id": "1762",
+    "seconds": 9.24,
+    "sha256": "166e5a97631cb4ca95d1d5c163deb4f19b6f33ca58ed010b6dcaf42dec4d14a9"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00087.wav",
+    "text": "bize treni arabayı ve daha birçok ulaşım aracını getirdi",
+    "raw_text": "Bize treni, arabayı ve daha birçok ulaşım aracını getirdi.",
+    "lang": "tr",
+    "id": "1889",
+    "seconds": 9.48,
+    "sha256": "c79d90aff742e4831c472f0a5dad94c697c4fb1de2a9c52eae5c20a4392bad0d"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00088.wav",
+    "text": "martelly ekim ayında başlayan ve katılımın yüksek olduğu rejim karşıtı gösterilere bu komisyonla yanıt verdi",
+    "raw_text": "Martelly, ekim ayında başlayan ve katılımın yüksek olduğu rejim karşıtı gösterilere bu komisyonla yanıt verdi.",
+    "lang": "tr",
+    "id": "1966",
+    "seconds": 9.06,
+    "sha256": "6d6b042002883410e23d5ebe72fe3fec00f37fc3819469b4d26a39c056b66829"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00089.wav",
+    "text": "bitkiler besinlerini güneşten fotosentezle elde ederler gölge de sağlarlar",
+    "raw_text": "Bitkiler besinlerini güneşten fotosentezle elde ederler. Gölge de sağlarlar.",
+    "lang": "tr",
+    "id": "1746",
+    "seconds": 7.2,
+    "sha256": "12d1e9d72f7b8a69b2ee3ca1d4180895faf61ed122433fc677d24dcf3432b53f"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00090.wav",
+    "text": "spektrumun diğer ucunda kişi ekibin yaptığı her şeyi değiştirip kendisi yapması gerektiğini düşünen tanınamaz bir bireye dönüşür",
+    "raw_text": "Spektrumun diğer ucunda kişi, ekibin yaptığı her şeyi değiştirip kendisi yapması gerektiğini düşünen tanınamaz bir bireye dönüşür.",
+    "lang": "tr",
+    "id": "1868",
+    "seconds": 13.2,
+    "sha256": "605a45afbf516d9f76b8551f203902fb08c76e219c3968831cd4b0d846fb363c"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00091.wav",
+    "text": "görüntünün ilk beş dakikasında bir rüzgar esmeye başlıyor yaklaşık bir dakika sonra rüzgar saatte 70 km'ye ulaşıyor daha sonra yağmur geliyor ama o kadar sert ve büyük ki cildinize bir iğne gibi çarpıyor daha sonra gökten dolu yağıyor insanlar panik halinde bağırmaya ve birbirlerinin üstüne çıkmaya başlıyorlar",
+    "raw_text": "Görüntünün ilk beş dakikasında bir rüzgar esmeye başlıyor, yaklaşık bir dakika sonra rüzgar saatte 70 km'ye ulaşıyor... daha sonra yağmur geliyor ama o kadar sert ve büyük ki cildinize bir iğne gibi çarpıyor, daha sonra gökten dolu yağıyor, insanlar panik halinde bağırmaya ve birbirlerinin üstüne çıkmaya başlıyorlar.",
+    "lang": "tr",
+    "id": "1932",
+    "seconds": 27.72,
+    "sha256": "62be6caecef48fb777818d02ad31104cd8c167464cce2c780b42728d80ba4df7"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00092.wav",
+    "text": "parislilerin ben merkezci kaba ve kibirli olma konusunda ünleri vardır",
+    "raw_text": "Parislilerin ben merkezci, kaba ve kibirli olma konusunda ünleri vardır.",
+    "lang": "tr",
+    "id": "1910",
+    "seconds": 8.76,
+    "sha256": "2ab8da84ac1a8789d186c6910b8515f8b6613f5518d1798534d9cdfb5ceee6fb"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00093.wav",
+    "text": "sadece iki hafta içinde amerikalılar ve özgür fransız kuvvetleri güney fransa'yı kurtarıp almanya'ya yöneldiler",
+    "raw_text": "Sadece iki hafta içinde Amerikalılar ve Özgür Fransız kuvvetleri güney Fransa'yı kurtarıp Almanya'ya yöneldiler.",
+    "lang": "tr",
+    "id": "1702",
+    "seconds": 13.02,
+    "sha256": "8e9e783e1144fc4ff47a3dcdeec5fa7220c2c035806d9b6d5164dd2537d42cde"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00094.wav",
+    "text": "yüksek enlemlerde veya dağ geçitlerinde araç kullanacak olan herhangi bir kimse kar buz veya donma ihtimalini göz önünde bulundurmalıdır",
+    "raw_text": "Yüksek enlemlerde veya dağ geçitlerinde araç kullanacak olan herhangi bir kimse kar, buz veya donma ihtimalini göz önünde bulundurmalıdır.",
+    "lang": "tr",
+    "id": "1952",
+    "seconds": 12.48,
+    "sha256": "ac0b9978388e36ee9cf38b1c2fd54afa02deeab9312087d673d88c0288e43593"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00095.wav",
+    "text": "savaş sona erdikten sonra iki yıl geçmesiyle birlikte eski müttefikler artık düşmandı ve soğuk savaş başladı",
+    "raw_text": "Savaş sona erdikten sonra iki yıl geçmesiyle birlikte, eski müttefikler artık düşmandı ve Soğuk Savaş başladı.",
+    "lang": "tr",
+    "id": "1808",
+    "seconds": 9.96,
+    "sha256": "b681a5d0d2047b1a46b398e5888c2672481e5f38658de77010d2e04abb717603"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00096.wav",
+    "text": "civilization' kelimesi civil' anlamına gelen latince civilis kelimesinden gelir ayrıca citizen' anlamına gelen latince civis kelimesi ve city' veya city-state' anlamına gelen latince civitas kelimeleri ile ilişkilidir ve bunun yanı sıra toplumun büyüklüğünü de tanımlar",
+    "raw_text": "Civilization' kelimesi 'civil' anlamına gelen Latince civilis kelimesinden gelir. Ayrıca, 'citizen' anlamına gelen Latince civis kelimesi ve 'city' veya 'city-state' anlamına gelen Latince civitas kelimeleri ile ilişkilidir ve bunun yanı sıra, toplumun büyüklüğünü de tanımlar.",
+    "lang": "tr",
+    "id": "1983",
+    "seconds": 23.4,
+    "sha256": "c1c844f0ff0d573fd07ce4b351d45b814381f547a41fe0c508b256c46e1e1744"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00097.wav",
+    "text": "ancak sovyetler birliği kızıl ordusu'ndan 800.000'den fazla askerin riga barış antlaşması sovyet-polonya saldırmazlık paktı ve hem ikili hem de çok taraflı diğer uluslararası anlaşmaları ihlal ederek polonya'nın doğu bölgelerini işgal ettikten sonra beyaz rusya ve ukrayna cephelerine girmesi ve bu cepheleri açmasıyla bu planlar neredeyse bir gecede geçerliliğini yitirmiş hale geldi",
+    "raw_text": "Ancak Sovyetler Birliği Kızıl Ordusu'ndan 800.000'den fazla askerin Riga Barış Antlaşması, Sovyet-Polonya Saldırmazlık Paktı ve hem ikili hem de çok taraflı diğer uluslararası anlaşmaları ihlal ederek Polonya'nın doğu bölgelerini işgal ettikten sonra Beyaz Rusya ve Ukrayna cephelerine girmesi ve bu cepheleri açmasıyla bu planlar neredeyse bir gecede geçerliliğini yitirmiş hale geldi.",
+    "lang": "tr",
+    "id": "1937",
+    "seconds": 28.98,
+    "sha256": "f67ef7d039e9b59341d6a50bcdae71e24ce44b2fe3264370dfea3731f5395284"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00098.wav",
+    "text": "ms beyin omurilik ve optik sinirden oluşan merkezi sinir sistemini etkileyen bir hastalıktır",
+    "raw_text": "MS; beyin, omurilik ve optik sinirden oluşan merkezi sinir sistemini etkileyen bir hastalıktır.",
+    "lang": "tr",
+    "id": "1955",
+    "seconds": 11.16,
+    "sha256": "0657d4fdd9a607eac53790d6b85894bcb8e6b67920aa54291fe9b89a056f4960"
+  },
+  {
+    "path": "data/full_raw/tr/holdout/v3_00099.wav",
+    "text": "mevcut dönem senatörü ve aynı zamanda arjantin'in first lady'si olan cristina fernandez de kirchner dün akşam buenos aires'e 50 kilometre 31 mil uzaklıktaki bir şehir olan la plata'da başkanlığa aday olduğunu duyurdu",
+    "raw_text": "Mevcut dönem Senatörü ve aynı zamanda Arjantin'in First Lady'si olan Cristina Fernandez de Kirchner dün akşam Buenos Aires'e 50 kilometre (31 mil) uzaklıktaki bir şehir olan La Plata'da başkanlığa aday olduğunu duyurdu.",
+    "lang": "tr",
+    "id": "1877",
+    "seconds": 22.68,
+    "sha256": "75f55ed8da73944849cdd9a5cb072fdfd6956611deb98d53017b16ac43777b5d"
+  }
+]

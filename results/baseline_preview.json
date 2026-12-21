@@ -1,0 +1,117 @@
+{
+  "metrics": [
+    {
+      "lang": "tr",
+      "count": 5,
+      "wer": 0.09821428571428571,
+      "cer": 0.015873015873015872,
+      "rtf": 0.09072786304908406
+    },
+    {
+      "lang": "en",
+      "count": 5,
+      "wer": 0.031914893617021274,
+      "cer": 0.013257575757575758,
+      "rtf": 0.046070640785076195
+    },
+    {
+      "lang": "all",
+      "count": 10,
+      "wer": 0.06796116504854369,
+      "cer": 0.014893617021276596,
+      "rtf": 0.07483619507297741
+    }
+  ],
+  "predictions": [
+    {
+      "path": "data/prepared/tr/test/00000.wav",
+      "text": "mesela dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan 35 mm'dir",
+      "lang": "tr",
+      "id": "1685",
+      "seconds": 14.4,
+      "prediction": " Mesela dünyadaki en yaygın harekesiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan 35 mm'dir.",
+      "elapsed": 2.9336547999992035
+    },
+    {
+      "path": "data/prepared/tr/test/00001.wav",
+      "text": "üniversitedeki araştırmacılar iki bileşik böbrek işlevini engelleyebilecek kristaller meydana getirmek için birbiriyle reaksiyona giriyor dediler",
+      "lang": "tr",
+      "id": "1696",
+      "seconds": 12.96,
+      "prediction": " Üniversitedeki araştırmacılar iki bileşik böbrek işlevini engelleyebilecek kristallen meydana getirmek için birbiriyle reaksiyona giriyor dediler.",
+      "elapsed": 0.7844898999901488
+    },
+    {
+      "path": "data/prepared/tr/test/00002.wav",
+      "text": "birleşik devletler'deki princeton üniversitesi ve i̇sveç'teki uppsala üniversitesi'nden araştırmacılar türlerin yalnızca iki nesilde evrimleştiğini bildirdi. halbuki bu sürecin endemik bir darwin ispinozu geospiza fortes ve göçmen kaktüs ispinozu geospiza conirostris arasındaki üreme nedeniyle çok daha uzun sürdüğüne inanılıyordu",
+      "lang": "tr",
+      "id": "1735",
+      "seconds": 25.92,
+      "prediction": " Birleşik Devletler'deki Princeton Üniversitesi ve İsveç'teki Uppsala Üniversitesi'nden araştırmacılar türlülerin yalnızca iki nesilde evrimleştiğine bildirdi. Halbuki bu sürecin endemik bir Darwin ispinozu Geospiza Fortes ve Göçmen Kaktüs ispinozu Geospiza Conerostres arasındaki üreme nedeniyle çok daha uzun sürdüğüne inanılıyordu.",
+      "elapsed": 1.763694299996132
+    },
+    {
+      "path": "data/prepared/tr/test/00003.wav",
+      "text": "evrendeki her şey maddeden oluşur her madde atomlar denilen küçük parçacıklardan oluşur",
+      "lang": "tr",
+      "id": "1698",
+      "seconds": 7.44,
+      "prediction": " Evrendeki her şey maddenin oluşur. Her madde atomlar delinen küçük parçacıklardan oluşur.",
+      "elapsed": 0.4524952000065241
+    },
+    {
+      "path": "data/prepared/tr/test/00004.wav",
+      "text": "kilisenin merkezi otoritesi bin yılı aşkın süredir roma'da bulunuyordu güç ve paranın burada yoğunlaşması birçok kişinin bu ilkeye uygun davranılıp davranılmadığını sorgulamasına neden oldu",
+      "lang": "tr",
+      "id": "1878",
+      "seconds": 16.68,
+      "prediction": " Kilisen'in merkezi otoritesi bin yılı aşkın süredir Roma'da bulunuyordu. Güç ve paranın burada yoğunlaşması birçok kişinin bu ilkiye uygun davranılıp davranılmadığını sorgulamasına neden oldu.",
+      "elapsed": 1.088002400007099
+    },
+    {
+      "path": "data/prepared/en/test/00000.wav",
+      "text": "as a result two fish species have become extinct and two others have become endangered including the humpback chub",
+      "lang": "en",
+      "id": "1752",
+      "seconds": 11.44,
+      "prediction": " As a result, two fish species have become extinct and two others have become endangered, including the humpback chub.",
+      "elapsed": 0.4142544999776874
+    },
+    {
+      "path": "data/prepared/en/test/00001.wav",
+      "text": "children are placed in foster care for a wide variety of reasons that range from neglect to abuse and even to extortion",
+      "lang": "en",
+      "id": "1694",
+      "seconds": 7.98,
+      "prediction": " Children are placed in foster care for a wide variety of reasons that range from neglect to abuse and even to extortion.",
+      "elapsed": 0.41865690000122413
+    },
+    {
+      "path": "data/prepared/en/test/00002.wav",
+      "text": "scotturb bus 403 travels regularly to sintra stopping at cabo da roca",
+      "lang": "en",
+      "id": "1805",
+      "seconds": 5.64,
+      "prediction": " Scottport bus 403 travels regularly to Central stopping at Cabo de Roca.",
+      "elapsed": 0.3099326999799814
+    },
+    {
+      "path": "data/prepared/en/test/00003.wav",
+      "text": "with two years of the end of the war the former allies were now enemies and the cold war began",
+      "lang": "en",
+      "id": "1808",
+      "seconds": 7.68,
+      "prediction": " With two years of the end of the war, the former allies were now enemies and the Cold War began.",
+      "elapsed": 0.4131331999960821
+    },
+    {
+      "path": "data/prepared/en/test/00004.wav",
+      "text": "congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography",
+      "lang": "en",
+      "id": "1671",
+      "seconds": 10.02,
+      "prediction": " Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "elapsed": 0.4140033000148833
+    }
+  ]
+}

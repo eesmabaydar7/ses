@@ -1,0 +1,12 @@
+{
+  "run": "v3_full_r32_lr1e5",
+  "mode": "train",
+  "text": "raw",
+  "epochs": 15,
+  "patience": 4,
+  "lr": 1e-05,
+  "rank": 32,
+  "batch": 4,
+  "precision": "bf16",
+  "checkpointing": false
+}

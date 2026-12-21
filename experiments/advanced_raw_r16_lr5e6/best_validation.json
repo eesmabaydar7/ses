@@ -1,0 +1,422 @@
+{
+  "epoch": 3,
+  "metrics": {
+    "tr": {
+      "wer": 0.17820324005891017,
+      "cer": 0.04356636271529889,
+      "count": 40
+    },
+    "en": {
+      "wer": 0.05802047781569966,
+      "cer": 0.026841692789968653,
+      "count": 40
+    },
+    "all": {
+      "wer": 0.110397946084724,
+      "cer": 0.035063253312082876,
+      "count": 80
+    }
+  },
+  "predictions": [
+    {
+      "lang": "tr",
+      "reference": "bush'un sözcüsü gordon johndroe kuzey kore'nin bu vaadini kore yarımadasında kanıtlanabilir nükleer silahsızlandırmayı sağlama yolunda büyük bir adım olarak niteledi",
+      "prediction": "Buşun sözcüsü Gordon Jondro, Kuzey Kore'nin bu vadini Kore yarım adasında kanıtlanabilir nükleer silahsızlandırmayı sağlamay yolunda büyük bir adım olarak niteledi."
+    },
+    {
+      "lang": "tr",
+      "reference": "i̇talyanca diğer dillere nazaran daha kolaydır çünkü i̇talyanca'da çoğu kelime aynen yazıldığı gibi telaffuz edilir",
+      "prediction": " İtalyanca diğer dillere nazaran daha kolaydır, çünkü İtalyanca'da çoğu kelime aynen yazıldığı gibi telaffuz edilir."
+    },
+    {
+      "lang": "tr",
+      "reference": "bunun genç bir dinozorun kuyruğu olmasına rağmen araştırmacılar örneğin bir civciv tüyünü değil yetişkin tüylerini işaret ettiğini iddia etti",
+      "prediction": "Bunun genç bir dinozonun kuyruğu olmasına rağmen araştırmacılar, örneğin bir çevri çift düğünü değil, yetişkin düğününü işaret ettiğine iddia etti."
+    },
+    {
+      "lang": "tr",
+      "reference": "çevreye karşı daha duyarlı yaşamaya başlayabilir çevrecilik hareketlerine katılabilir hatta geleceğin sorunlarını biraz olsun azaltabilmek için aktivist bile olabiliriz",
+      "prediction": "Çevreye karşı daha duyarlı yaşamaya başlayabilir, çevrecilik hareketlerine katılabilir, hatta geleceğin sorunlarını biraz olsun azaltabilmek için aktivist bile olabiliriz."
+    },
+    {
+      "lang": "tr",
+      "reference": "anakaraya olan uzaklıktan dolayı memeliler yolculuğa çıkamadılar bu da dev kaplumbağayı galapagos'ta otlayan ana hayvan haline getirdi",
+      "prediction": "Anlak oraya olan uzaklan dolayı Mehmediler yolculara çıkılmadılar.Bu da Devkaplımbağ'ı Galakopakos'ta otlayan ana hayvan haline getirdi."
+    },
+    {
+      "lang": "tr",
+      "reference": "polonya erkekler görme engelli kayakçısı maciej krezel ve rehber anna ogarzynska super-g.'yi on üçüncü olarak bitirdi. güney koreli jong seork park super-g. erkekler oturan kategorisini yirmi dördüncü olarak bitirdi",
+      "prediction": "Polonya erkekler görme engellik ayakçısı Masiec, Kresel ve Rapper Anna Ogarzinska süperciyi 13. olarak bitirdi.Güneyl Koreli Jong Seoul Park süperciyi erkekler oturan kategorisini 24. olarak bitirdi."
+    },
+    {
+      "lang": "tr",
+      "reference": "herhangi bir değişiklik veya talep doğrudan otele değil önce seyahat acentesine iletilmelidir",
+      "prediction": "Herhangi bir değişiklik veya talep doğrudan otene değil, önce seyahat acantesine iletirmeldir."
+    },
+    {
+      "lang": "tr",
+      "reference": "doğa bilimciler ve filozoflar klasik metinlere ve özellikle latince kutsal kitap'a odaklandılar",
+      "prediction": "Doğa bilimciler ve plazoflar klasik metinlere ve özelliklilatince kutsal kitabı odaklandılar."
+    },
+    {
+      "lang": "tr",
+      "reference": "portekizliler onu yıktılar ve casa branca adıyla yeniden inşa ettiler ancak 1755'teki bir depremden sonra onu terk ettiler",
+      "prediction": "Portekizler onu yıktılar ve kasa Branca'da yeniden inşa ettiler.Ancak 1755'teki bir depremden sonra onu terk ettiler."
+    },
+    {
+      "lang": "tr",
+      "reference": "sonuç olarak ağaçtan yapılmış tekerleklerin yerini demir tekerlekler aldı 1767'de tamamen demirden yapılma ilk raylar kullanıma sokuldu",
+      "prediction": "Sonuç olarak ağaçtan yapılmış tekerleklerin yerinde demir tekerlekleri aldı.1767'de tamamen demirden yapılma ilk raylar kullanıma sokuldu."
+    },
+    {
+      "lang": "tr",
+      "reference": "bir alt kültürü ayrı olarak belirleyen nitelikler dilsel estetik dini politik cinsel coğrafi veya çeşitli faktörlerin bir kombinasyonu olabilir",
+      "prediction": "Bir alt kültürü ayrı olarak belirleyen nitelikler, dilsel, estetik, dini, politik, cinsel, coğrafi veya çeşitli faktörlerin bir kombinasyon olabilir."
+    },
+    {
+      "lang": "tr",
+      "reference": "yapay zeka araştırmaları akıllı davranış gerektiren görevlerin otomatikleştirilmesini sağlayacak robotlar geliştirmeyi içerir",
+      "prediction": "Yapay zeka araştırmaları, akıllı davranış gerektiren görevlerin otomatikleştirilmesini sağlayacak robotlar geliştirmeyi içilir."
+    },
+    {
+      "lang": "tr",
+      "reference": "i̇lgi çekici köyde dolaşmak için yarım saatinizi ayırmaya değer",
+      "prediction": "İlgi çekici köyde dolaşmak için yarım saatinizi ayırmaya değer."
+    },
+    {
+      "lang": "tr",
+      "reference": "i̇spanyollar üç asır süren kolonileşme dönemini başlattı",
+      "prediction": "İspanyollar üç asır süren kolonileşme dönemini başlattı."
+    },
+    {
+      "lang": "tr",
+      "reference": "yerinde etkinlik örnekleri avcılık balıkçılık fotoğrafçılık kuş seyri ile parkları ziyaret ve ekosistem hakkında bilgileri incelemekten oluşur",
+      "prediction": "Yerinde etkinlik örnekleri avcılık, balıkçılık, fotoğrafçılık, kuş seyri ile parkları ziyaret ve ekosistem hakkında bilgileri incelemekten oluşur."
+    },
+    {
+      "lang": "tr",
+      "reference": "son skor tek puan farklı bir galibiyetti 21-20 ile all blacks'in 15 maçlık galibiyet serisi sonlanmış oldu",
+      "prediction": "SongScore tek puan farklı bir galibiyette.21-20 ile All Blacks'in 15 maçlık galibiyet serisi sonlanmış oldu."
+    },
+    {
+      "lang": "tr",
+      "reference": "kruger ulusal parkı knp güney afrika'nın kuzey-doğusunda yer alır ve doğuda mozambik kuzeyde zimbabve sınırı boyunca uzanır ve güney sınırı timsah nehri'nden oluşur",
+      "prediction": "Kurugel,Ulusar Parkı,KNP,Güney Afrika'nın kuzey doğusunda yaralır ve doğuda Mozambik,Kuzeyde,Zimbab ve Sınırı boyunca uzanır ve güney sınırı timsah nelerinden oluşur."
+    },
+    {
+      "lang": "tr",
+      "reference": "günde sadece on sekiz tane madalya alınma imkanı olduğu için birkaç ülke madalya sahnesine çıkmayı başaramadı",
+      "prediction": "Günde sadece 18 tane madalyaya alınma imkanı olduğu için birkaç ülke madalyasahnesine çıkmayı başaramadı."
+    },
+    {
+      "lang": "tr",
+      "reference": "araplar aynı zamanda bu topraklara i̇slam'ı getirdi ve komorolarda ve mayotte'ta çok yaygınlaştı",
+      "prediction": "Araplar aynı zamanda bu topraklara İslam'ı getirdi ve Komorolarda ve Mayot'ta çok yaygınlaştı."
+    },
+    {
+      "lang": "tr",
+      "reference": "göreceli ulaşılmazlığıyla bir araya getirilince timbuktu egzotik uzak diyarlar için bir metafor olarak kullanılmaya başlandı",
+      "prediction": "Göreceğini ulaşılmazlığıyla bir araya getirilince Timbuktu,eksotik, uzak değerlidir için bir metafor olarak kullanılmaya başlandı."
+    },
+    {
+      "lang": "tr",
+      "reference": "daha önce ring'in ceo'su jamie siminoff şirketin garajındaki dükkanından kapı zilinin duyulmadığı zamanlarda başladığını belirtmişti",
+      "prediction": "Daha önce Ringen CEO'su Jamie Siminoff şirketin garajındaki dükkanından kapı zilinin duyulmadığı zamanlarda başladığını belirtmişti."
+    },
+    {
+      "lang": "tr",
+      "reference": "point marlon ve fairmont arasındaki arazi sık sık tenha geri kalmış bölgelerden geçen buffalo-pittsburgh otoyolu'nun en zorlu sürüş koşullarını sunuyor",
+      "prediction": "Point, Marlon ve Fairmont arasındaki arazi sık sık tenha geri kalmış bölgelerden geçen bufalı Pittsburgh otoyolunun en zorlu sürüş koşullarını sunuyor."
+    },
+    {
+      "lang": "tr",
+      "reference": "prensip anlamında tibet budizmi çok basittir kundalini yoga meditasyon ve her şeyi kucaklayan bir sevgi patikasından oluşur",
+      "prediction": "Prensip anlamında Tibet budizmi çok basittir.Kundalini yoga,meditasyon ve her şeyi kucaklayan bir sevgi patikasından oluşur."
+    },
+    {
+      "lang": "tr",
+      "reference": "bu noktada irak'ta yapılacak eylemlerin mezhep savaşlarını artan şiddeti veya kaosa kayışı durduracağını kimsenin garanti edemeyeceği konusunda uyarıyor",
+      "prediction": "Bu noktada Irak'da yapılacak eylemlerin mezhep savaşlarını, artan şiddeti veya kaosa kayışıp durduracağını kimsenin garanti edemeyeceği konusunda uyarıyor."
+    },
+    {
+      "lang": "tr",
+      "reference": "akıntıdan çıkar çıkmaz geri yüzme zorluğunun normalden bir farkı yoktur",
+      "prediction": "Akıntıdan çıkart çıkmaz, geri yüzme, zorunluluğunun normalden bir farkı yoktur."
+    },
+    {
+      "lang": "tr",
+      "reference": "bu sezon hastalığın ilk vakaları temmuz'un sonlarında bildirildi",
+      "prediction": "Bu sezon, hastalığın ilk vakaları Temmuz'un sonlarında bildirildi."
+    },
+    {
+      "lang": "tr",
+      "reference": "her yeri saran gücü kraldan avam tabakaya kadar herkesi etkiledi",
+      "prediction": "Her yeri saran gücü,Kraldan,Avam tabakaya kadar herkese etkiledi."
+    },
+    {
+      "lang": "tr",
+      "reference": "wifi ile çalışan bir kapı zili yaptığını söyledi",
+      "prediction": "WiFi ile çalışan bir kapı zili yaptığını söyledi."
+    },
+    {
+      "lang": "tr",
+      "reference": "amazon altı mile varan genişliğiyle aynı zamanda dünya üzerindeki en geniş nehirdir",
+      "prediction": "Amazon, altım ile varan genişliği ile aynı zamanda dünya üzerindeki en geniş nihirdir."
+    },
+    {
+      "lang": "tr",
+      "reference": "farkında mısın bilmiyorum ama orta amerika'dan gelen ürünlerin çoğu bu ülkeye gümrüksüz geldi",
+      "prediction": "Farkında mısın bilmiyorum ama, orta Amerikadan gelen ürünlerin çoğu bu ülkeye gümlüksüz geldi."
+    },
+    {
+      "lang": "tr",
+      "reference": "kenan diyarında büyük ormanlar yoktu bu sebeple odun aşırı derecede pahalıydı",
+      "prediction": "Kenan diyarında büyük ormanlar yoktu.Bu sebeple odun aşıra derecede pahalıydı."
+    },
+    {
+      "lang": "tr",
+      "reference": "zamanla yeni nüfus yeni çevresine uyum sağlamaya başladıkça diğer popülasyondan gittikçe daha farklı görünmeye başlarlar",
+      "prediction": "Zamanla, yeni nüfus, yeni çevresine uyum sağlamaya başladıkça diğer popülasyondan gittikçe daha farklı görünmeye başlarlar."
+    },
+    {
+      "lang": "tr",
+      "reference": "bilimin temel amacı bilimsel yöntemle dünyanın nasıl işlemekte olduğunu ortaya çıkarmaktır bu yöntem aslında çoğu bilimsel araştırmaya yön gösterir",
+      "prediction": "Bilimin temel amacı, bilimsel yöntemle dünyanın nasıl işlemekte olduğunu ortaya çıkarmaktadır.Bu yöntem aslında çoğu bilimsel araştırmaya yön gösterir."
+    },
+    {
+      "lang": "tr",
+      "reference": "bir alt kültürün mensupları o kültürün bir parçası olduklarını çoğu zaman moda tavır ve argoyu içeren farklı ve sembolik bir tarz kullanarak ifade eder",
+      "prediction": "Bir alt kültürün mensupları, o kültürün bir parçası olduklarını çoğu zaman moda, tavır ve arguyu içeren farklı ve sembolit bir tarz kullanarak ifade eder."
+    },
+    {
+      "lang": "tr",
+      "reference": "hava trafik kontrolcülerinin uçakları daha hassas bir şekilde saptamasına ve pilotlara daha doğru bilgi vermesine olanak tanımak için eski yer radarı tabanlı teknolojinin aksine uydu tabanlı teknolojiyi kullanır",
+      "prediction": "Hava trafik kontrolcülerinin uçakları daha hassas bir şekilde saplamasına ve pilotlara daha doğru bilgi vermesine olanak tanımak için eski yerradırı tabanlı teknolojinin aksine uydu tabanlı teknolojiyi kullanır."
+    },
+    {
+      "lang": "tr",
+      "reference": "i̇lk başta yurtdışına gittiğinizde insanlar muhtemelen sabırlı ve anlayışlı olurlar yeni bir ülkedeki yolcuların uyum sağlaması gerektiğini bilirler",
+      "prediction": "İlk başta yurt dışına gittiğinizde, insanlar muhtemelen sabırlı ve anlayışlı olurlar.Yeni bir ülkedeki yolcuların uyum sağlaması gerektiğini bilirler."
+    },
+    {
+      "lang": "tr",
+      "reference": "i̇srail anlaşmanın imzalanmasının ardından on yıl boyunca vadide askerlerin bulunmasını talep ederken filistin bu koşulun yalnızca beş yılla sınırlandırılmasını kabul ediyor",
+      "prediction": " İsrail, anlaşmamın imzalanmasının ardından 10 yıl boyunca vadide askerlerin bulunmasını talep ederken, Filistin bu koşunun yalnızca 5 yıllar sınırlandırılmasını kabul ediyor."
+    },
+    {
+      "lang": "tr",
+      "reference": "1000. pulu 2000 yılında david klöcker ehrenstrahl tarafından guinness rekorlar kitabı'na girmiş olan muazzam i̇sveç krallarının büyük i̇şleri idi",
+      "prediction": "Binincipulu 2000 yılında David,Klöker,Ehrenshtang tarafından Guinness Rekorlar kitabına girmiş olan muazzam İsveç krallarının büyük işleri idi."
+    },
+    {
+      "lang": "tr",
+      "reference": "2010 federal seçimlerinden önce 1.400 kişiyle yapılan ankete göre avustralya'nın cumhuriyet olmasına karşı çıkanların sayısı 2008'den bu yana yüzde 8 oranında arttı",
+      "prediction": " 2010 federay seçimlerinden önce 1400 kişiyle yapılan ankete göre, Avustralya'nın cumhuriyet olmasına karşı çıkanların sayısı, 2018'dan bu yana %8 oranında arttı."
+    },
+    {
+      "lang": "tr",
+      "reference": "kısa süre sonra çevik kuvvet ekipmanları giyen görevliler avluya girdi ve hükümlüleri biber gazıyla etkisiz hale getirdi",
+      "prediction": "Kısa süre sonra, çevik kuvvet ekipmanları giyen göreviler avlaya girdi ve hükümlüleri biber gazıyla etkisiz hale getirdi."
+    },
+    {
+      "lang": "en",
+      "reference": "thousands of years ago a man called aristarchus said that the solar system moved around the sun",
+      "prediction": " Thousands of years ago, a man called Arish Churus said the solar system moved around the sun."
+    },
+    {
+      "lang": "en",
+      "reference": "women should realize that cultural differences may result in what they would consider harassment and it is not uncommon to be followed grabbed by the arm etc",
+      "prediction": "Women should realize that cultural differences may result in what they would consider harassment and it is not uncommon to be followed, grabbed by the arm, etc."
+    },
+    {
+      "lang": "en",
+      "reference": "the original population hasn't changed at all they still need the same adaptations as before",
+      "prediction": "The original population hasn't changed at all, they still need the same adaptations as before."
+    },
+    {
+      "lang": "en",
+      "reference": "the park covers 19,500 km² and is divided in 14 different ecozones each supporting different wildlife",
+      "prediction": " The park covers 19,500 kilometers and is divided in 14 different eco zones, each supporting different wildlife."
+    },
+    {
+      "lang": "en",
+      "reference": "in principle the tibetan buddhism is very simple it consists of kundalini yoga meditation and the path of all-embracing love",
+      "prediction": "In principle, the Tibetan Buddhism is very simple. It consists of kundalini yoga, meditation, and the path of all-embracing love."
+    },
+    {
+      "lang": "en",
+      "reference": "over time as the new population begins to adapt to their new environment they start to look less and less like the other population",
+      "prediction": " Over time, as the new population begins to adapt to their new environment, they start to look less and less like the other population."
+    },
+    {
+      "lang": "en",
+      "reference": "previously ring's ceo jamie siminoff remarked the company started when his doorbell wasn't audible from his shop in his garage",
+      "prediction": " Previously, ring CEO Jamie Stiminow remarked that company's sergeant when his torpa was in Audible from his shop in his garage."
+    },
+    {
+      "lang": "en",
+      "reference": "the satellite in space gets the call and then reflects it back down almost instantly",
+      "prediction": "The satellite in space gets the call and then reflects it back down almost instantly."
+    },
+    {
+      "lang": "en",
+      "reference": "if you visit the arctic or antarctic areas in the winter you will experience the polar night which means that the sun doesn't rise above the horizon",
+      "prediction": " If you visit the arctic or Antarctic areas in the winter, you will experience the polar night, which means that the sun doesn't rise above the horizon."
+    },
+    {
+      "lang": "en",
+      "reference": "money can be exchanged at the only bank in the islands which is located in stanley across from the fic west store",
+      "prediction": "Money can be exchanged at the only bank in the islands, which is located in Stanley, across from the FIC West store."
+    },
+    {
+      "lang": "en",
+      "reference": "the winter can be deceptively chilly temperatures rarely go below freezing but the wind and humidity combine to make it feel colder than what the thermometer says",
+      "prediction": "The winter can be deceptively chilly. Temperatures rarely go below freezing, but the wind and humidity combine to make it feel colder than what the thermometer says."
+    },
+    {
+      "lang": "en",
+      "reference": "he built a wifi door bell he said",
+      "prediction": " He built a Wi-Fi doorbell, he said."
+    },
+    {
+      "lang": "en",
+      "reference": "air accidents are common in iran which has an aging fleet that is poorly maintained both for civil and military operations",
+      "prediction": "Air accidents are common in Iran, which has an aging fleet that is poorly maintained both for civil and military operations."
+    },
+    {
+      "lang": "en",
+      "reference": "technology offers the solution with virtual field trips students can look at museum artifacts visit an aquarium or admire beautiful art while sitting with their class",
+      "prediction": "Technology offers the solution with virtual field trips. Students can look at museum artifacts, visit an aquarium, or admire beautiful art while sitting with their class."
+    },
+    {
+      "lang": "en",
+      "reference": "the first cases of the disease this season were reported in late july",
+      "prediction": "The first cases of the disease this season were reported in late July."
+    },
+    {
+      "lang": "en",
+      "reference": "the views presented are often cursory general and oversimplified compared to the more detailed information available elsewhere",
+      "prediction": "The views presented are often cursory, general, and oversimplified compared to the more detailed information available elsewhere."
+    },
+    {
+      "lang": "en",
+      "reference": "inland waterways can be a good theme to base a holiday around",
+      "prediction": " Inland waterways can be a good theme to base a holiday around."
+    },
+    {
+      "lang": "en",
+      "reference": "when the fighting ceased after the wounded were transported to the hospital about 40 of the other remaining inmates stayed in the yard and refused to return to their cells",
+      "prediction": "When the fighting ceased, after the wounded were transported to the hospital, about forty of the other remaining inmates stayed in the yard and refused to return to their cells."
+    },
+    {
+      "lang": "en",
+      "reference": "we can start living more friendly to the environment we can join to the environmental movement and we can even be activists in order to reduce the future suffering in some degree",
+      "prediction": " When we can start living more friendly to the environment, we can join to the environmental movement, or we can even be activists in order to reduce the future's suffering and some degree."
+    },
+    {
+      "lang": "en",
+      "reference": "it uses satellite-based technology as opposed to older ground-radar-based technology to allow air traffic controllers to pinpoint aircraft with greater precision and give pilots more accurate information",
+      "prediction": " It uses satellite-based technology as opposed to older ground radar, based technology to allow air traffic controllers to pinpoint aircraft with greater precision and give pilots more accurate information."
+    },
+    {
+      "lang": "en",
+      "reference": "saltwater crocodiles do not actively live in the ocean their primary habitat is in river estuaries north from rockhampton",
+      "prediction": "Saltwater crocodiles do not actively live in the ocean. Their primary habitat is in river Estatuary, north from Rockhampton."
+    },
+    {
+      "lang": "en",
+      "reference": "handicraft products might be defined as antiques though they are younger than similar mass-produced goods",
+      "prediction": "Handcraft products might be defined as antiques, though they are younger than similar mass-produced goods."
+    },
+    {
+      "lang": "en",
+      "reference": "the stretch between point marion and fairmont presents the most challenging driving conditions on the buffalo-pittsburgh highway passing frequently through isolated backwoods terrain",
+      "prediction": "The stretch between Point Marion and Fairmont presents the most challenging driving conditions on the Buffalo-Pittsburgh Highway, passing frequently through isolated backwoods terrain."
+    },
+    {
+      "lang": "en",
+      "reference": "you can see the pyramids in the dark and you can see them in silence before the show begins",
+      "prediction": " You can see the pyramids in the dark and you can see them in silence before the show begins."
+    },
+    {
+      "lang": "en",
+      "reference": "israel demands an ongoing military presence in the valley for ten years once an agreement is signed while the pa agrees to leave such presence only for five years",
+      "prediction": "Israel demands an ongoing military presence in the valley for 10 years, once an agreement is signed while the PA agrees to leave such presence only for five years."
+    },
+    {
+      "lang": "en",
+      "reference": "the kruger national park knp lies in the north-east of south africa and runs along the border of mozambique in the east zimbabwe in the north and the southern border is the crocodile river",
+      "prediction": "The Kruger National Park lies in the northeast of South Africa and runs along the border of Ozenbeek in the east, Zimbabwe in the north, and the southern border is the Krakadal River."
+    },
+    {
+      "lang": "en",
+      "reference": "members of a subculture often signal their membership through a distinctive and symbolic use of style which includes fashions mannerisms and argot",
+      "prediction": "Members of a subculture often signal their membership through a distinctive and symbolic use of style, which includes fashions, mannerism, and argot."
+    },
+    {
+      "lang": "en",
+      "reference": "a curry can be either dry or wet depending on the amount of liquid",
+      "prediction": "A curry can be either dry or wet depending on the amount of liquid."
+    },
+    {
+      "lang": "en",
+      "reference": "though it is widely used especially among non-romani the word gypsy is often considered offensive because of its associations with negative stereotypes and inaccurate perceptions of romani people",
+      "prediction": "Though it is widely used, especially among non-Romani, the word gypsy is often considered offensive because of its association with negative stereotypes and inaccurate perceptions of Romani people."
+    },
+    {
+      "lang": "en",
+      "reference": "as soon as you get out of the current swimming back is no more difficult than normally",
+      "prediction": "As soon as you get out of the current, swimming back is no more difficult than normally."
+    },
+    {
+      "lang": "en",
+      "reference": "the olympic gold medalist was due to swim in the 100m and 200m freestyle and in three relays at the commonwealth games but due to his complaints his fitness has been in doubt",
+      "prediction": "The Olympic gold medalist was due to swim in the 100-meter and 200-meter freestyle and in three relays at the Commonwealth Games, but due to his complaints, his fitness had been in doubt."
+    },
+    {
+      "lang": "en",
+      "reference": "bush spokesman gordon johndroe called north korea's pledge a major step towards the goal of achieving the verifiable denuclearization of the korean peninsula",
+      "prediction": "Bush spokesman Gordon Jondro called North Korea's pledge a major step towards the goal of achieving the verifiable denuclearization of the Korean Peninsula."
+    },
+    {
+      "lang": "en",
+      "reference": "due to the long distance from the continent mammals were unable to make the journey making the giant tortoise the primary grazing animal in the galapagos",
+      "prediction": "Due to the long distance from the continent, mammals were unable to make the journey, making the giant tortoise the primary grazing animal in the Gapolos."
+    },
+    {
+      "lang": "en",
+      "reference": ". scientists say this animal's plumage was chestnut-brown on top with a pale or carotenoid-colored underside",
+      "prediction": "Scientists say this animal's plumage was chestnut brown on top with a pale or keratinoid colored underside."
+    },
+    {
+      "lang": "en",
+      "reference": "insects were the first animals to take to the air their ability to fly helped them evade enemies more easily and find food and mates more efficiently",
+      "prediction": " Insects were the first animals to take to the air. Their ability to fly helped them evade enemies more easily and find food and mates more efficiently."
+    },
+    {
+      "lang": "en",
+      "reference": "argentina is well known for having one of the best polo teams and players in the world",
+      "prediction": "Argentina is well known for having one of the best polo teams and players in the world."
+    },
+    {
+      "lang": "en",
+      "reference": "out of 1,400 people polled prior to the 2010 federal election those who oppose australia becoming a republic grew by 8 per cent since 2008",
+      "prediction": " Out of 1,400 people polled prior to the 2010 federal election, those who opposed Australia becoming a Republican group by 8% since 2008."
+    },
+    {
+      "lang": "en",
+      "reference": "108 plates of chhappan bhog in hinduism 56 different edible items like sweets fruits nuts dishes etc. which are offered to deity were served to baba shyam",
+      "prediction": " 108 plates of chapan bag and Hinduism, 56 different edible items like sweets, fruits, nuts, dishes, etc., which are offered to deity were served to Babashyam."
+    },
+    {
+      "lang": "en",
+      "reference": "the patient had been to nigeria where some cases of the ebola virus have occurred",
+      "prediction": "The patient had been to Nigeria, where some cases of the Ebola virus have occurred."
+    },
+    {
+      "lang": "en",
+      "reference": "eventually wooden wheels were replaced by iron wheels in 1767 the first full-iron rails were introduced",
+      "prediction": " Eventually, wooden wheels were replaced by iron wheels, and in 1767 the first full iron rails were introduced."
+    }
+  ]
+}

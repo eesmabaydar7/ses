@@ -1,0 +1,4 @@
+model,wer_tr,wer_en,wer_all,cer_tr,cer_en,cer_all
+Whisper Small (hazir),15.20,7.62,10.92,3.53,3.18,3.35
+Whisper Small + LoRA r32,14.48,7.15,10.35,3.27,3.08,3.17
+Vosk (small),32.60,26.21,29.00,11.10,13.95,12.55

@@ -1,0 +1,747 @@
+{
+  "metrics": [
+    {
+      "lang": "tr",
+      "count": 40,
+      "wer": 0.19293078055964655,
+      "cer": 0.04308252427184466,
+      "rtf": 0.04842239728061818
+    },
+    {
+      "lang": "en",
+      "count": 40,
+      "wer": 0.05915813424345848,
+      "cer": 0.026841692789968653,
+      "rtf": 0.039750080837119874
+    },
+    {
+      "lang": "all",
+      "count": 80,
+      "wer": 0.11745827984595636,
+      "cer": 0.0348328025477707,
+      "rtf": 0.044583657523547496
+    }
+  ],
+  "predictions": [
+    {
+      "path": "data/prepared/tr/validation/00000.wav",
+      "text": "bush'un sözcüsü gordon johndroe kuzey kore'nin bu vaadini kore yarımadasında kanıtlanabilir nükleer silahsızlandırmayı sağlama yolunda büyük bir adım olarak niteledi",
+      "lang": "tr",
+      "id": "1542",
+      "seconds": 13.62,
+      "prediction": " Bu şun sözcüsü Gordon Jondro, Kuzey Kore'nin bu vadini Kore yarım adasında kanıtlanabilir nükleer silahsızlandırmayı sağlamay yolunda büyük bir adım olarak niteledi.",
+      "elapsed": 1.7371261999942362
+    },
+    {
+      "path": "data/prepared/tr/validation/00001.wav",
+      "text": "i̇talyanca diğer dillere nazaran daha kolaydır çünkü i̇talyanca'da çoğu kelime aynen yazıldığı gibi telaffuz edilir",
+      "lang": "tr",
+      "id": "1559",
+      "seconds": 11.88,
+      "prediction": " İtalyanca diğer dillere nazaran daha kolaydır. Çünkü İtalyanca'da çoğu kelime aynen yazıldığı gibi telaffuz edilir.",
+      "elapsed": 0.40825540001969784
+    },
+    {
+      "path": "data/prepared/tr/validation/00002.wav",
+      "text": "bunun genç bir dinozorun kuyruğu olmasına rağmen araştırmacılar örneğin bir civciv tüyünü değil yetişkin tüylerini işaret ettiğini iddia etti",
+      "lang": "tr",
+      "id": "1563",
+      "seconds": 10.5,
+      "prediction": " Bunun genç bir denozonun kuyruğu olmasına rağmen araştırmacılar örneğin bir çevri cif tüyün değil yetişkin tüylerine işaret ettiğini iddia etti.",
+      "elapsed": 0.415435000002617
+    },
+    {
+      "path": "data/prepared/tr/validation/00003.wav",
+      "text": "çevreye karşı daha duyarlı yaşamaya başlayabilir çevrecilik hareketlerine katılabilir hatta geleceğin sorunlarını biraz olsun azaltabilmek için aktivist bile olabiliriz",
+      "lang": "tr",
+      "id": "1635",
+      "seconds": 14.88,
+      "prediction": " Çevreye karşı daha duyarlı yaşamaya başlayabilir. Çevrecilik hareketlerine katılabilir. Hatta geleceğin sorunlarını biraz olsun azaltabilmek için aktiviz bile olabiliriz.",
+      "elapsed": 0.4662285999802407
+    },
+    {
+      "path": "data/prepared/tr/validation/00004.wav",
+      "text": "anakaraya olan uzaklıktan dolayı memeliler yolculuğa çıkamadılar bu da dev kaplumbağayı galapagos'ta otlayan ana hayvan haline getirdi",
+      "lang": "tr",
+      "id": "1605",
+      "seconds": 11.64,
+      "prediction": " Annak oraya olan uzaklan dolayı Mehmediler yolculuğa çıkılmadılar. Bu da Devkaplımbağıyı Galakopakos'ta otlayan ana hayvan haline getirdi.",
+      "elapsed": 0.4411134999827482
+    },
+    {
+      "path": "data/prepared/tr/validation/00005.wav",
+      "text": "polonya erkekler görme engelli kayakçısı maciej krezel ve rehber anna ogarzynska super-g.'yi on üçüncü olarak bitirdi. güney koreli jong seork park super-g. erkekler oturan kategorisini yirmi dördüncü olarak bitirdi",
+      "lang": "tr",
+      "id": "1527",
+      "seconds": 19.62,
+      "prediction": " Polonya erkekler görme engellik ayakçısı Masiec, Kresel ve Rapper Anna Ogarsinska süperciyi 13. olarak bitirdi. Günek Koreli Jong Seoul Park süperciyi erkekler oturan kategorisini 24. olarak bitirdi.",
+      "elapsed": 0.5781831000058446
+    },
+    {
+      "path": "data/prepared/tr/validation/00006.wav",
+      "text": "herhangi bir değişiklik veya talep doğrudan otele değil önce seyahat acentesine iletilmelidir",
+      "lang": "tr",
+      "id": "1657",
+      "seconds": 7.5,
+      "prediction": " Herhangi bir değişiklik veya talep doğrudan otene değil önce seyahat acantesine iletirmelidir.",
+      "elapsed": 0.2759719000023324
+    },
+    {
+      "path": "data/prepared/tr/validation/00007.wav",
+      "text": "doğa bilimciler ve filozoflar klasik metinlere ve özellikle latince kutsal kitap'a odaklandılar",
+      "lang": "tr",
+      "id": "1596",
+      "seconds": 6.6,
+      "prediction": " Doğa bilimciler ve plazoflar klasik metinlere ve özelliklilatince kutsal kitabı odaklandılar.",
+      "elapsed": 0.3215472000010777
+    },
+    {
+      "path": "data/prepared/tr/validation/00008.wav",
+      "text": "portekizliler onu yıktılar ve casa branca adıyla yeniden inşa ettiler ancak 1755'teki bir depremden sonra onu terk ettiler",
+      "lang": "tr",
+      "id": "1606",
+      "seconds": 9.6,
+      "prediction": " Portekizler onu yıktılar ve kasa brand kadıyla yeniden inşa ettiler. Ancak 1755'teki bir depremden sonra onu terk ettiler.",
+      "elapsed": 0.33328620000975206
+    },
+    {
+      "path": "data/prepared/tr/validation/00009.wav",
+      "text": "sonuç olarak ağaçtan yapılmış tekerleklerin yerini demir tekerlekler aldı 1767'de tamamen demirden yapılma ilk raylar kullanıma sokuldu",
+      "lang": "tr",
+      "id": "1593",
+      "seconds": 11.22,
+      "prediction": " Sonuç olarak ağaçtan yapılmış tekerleklerin yerine demir tekerlekleri aldı. 1767'de tamamen demirden yapılma ilk raylar kullanıma sokuldu.",
+      "elapsed": 0.39598950001527555
+    },
+    {
+      "path": "data/prepared/tr/validation/00010.wav",
+      "text": "bir alt kültürü ayrı olarak belirleyen nitelikler dilsel estetik dini politik cinsel coğrafi veya çeşitli faktörlerin bir kombinasyonu olabilir",
+      "lang": "tr",
+      "id": "1589",
+      "seconds": 15.9,
+      "prediction": " Bir alt kültürü ayrı olarak belirleyen nitelikler, dilsel, estetik, dini, politik, cinsel, coğrafi veya çeşitli faktörlerin bir kombinasyon olabilir.",
+      "elapsed": 0.48085120000177994
+    },
+    {
+      "path": "data/prepared/tr/validation/00011.wav",
+      "text": "yapay zeka araştırmaları akıllı davranış gerektiren görevlerin otomatikleştirilmesini sağlayacak robotlar geliştirmeyi içerir",
+      "lang": "tr",
+      "id": "1517",
+      "seconds": 14.64,
+      "prediction": " Yapay zeka araştırmaları akıllı davranış gerektiren görevlerin otomatikleştirilmesini sağlayacak robotlar geliştirmeyi içilir.",
+      "elapsed": 0.37594100000569597
+    },
+    {
+      "path": "data/prepared/tr/validation/00012.wav",
+      "text": "i̇lgi çekici köyde dolaşmak için yarım saatinizi ayırmaya değer",
+      "lang": "tr",
+      "id": "1607",
+      "seconds": 9.0,
+      "prediction": " İlgi çekici köyde dolaşmak için yarım saatinizi ayırmaya değer.",
+      "elapsed": 0.19269379999605007
+    },
+    {
+      "path": "data/prepared/tr/validation/00013.wav",
+      "text": "i̇spanyollar üç asır süren kolonileşme dönemini başlattı",
+      "lang": "tr",
+      "id": "1636",
+      "seconds": 9.36,
+      "prediction": " İspanyollar 3 asır süren kolonileşme dönemini başlattı.",
+      "elapsed": 0.22979510002187453
+    },
+    {
+      "path": "data/prepared/tr/validation/00014.wav",
+      "text": "yerinde etkinlik örnekleri avcılık balıkçılık fotoğrafçılık kuş seyri ile parkları ziyaret ve ekosistem hakkında bilgileri incelemekten oluşur",
+      "lang": "tr",
+      "id": "1600",
+      "seconds": 12.84,
+      "prediction": " Yerinde etkinlik örnekleri avcılık, balıkçılık, fotoğrafçılık, kuş seyri ile parkları ziyaret ve ekosistem hakkında bilgileri incelemekten oluşur.",
+      "elapsed": 0.5329797000158578
+    },
+    {
+      "path": "data/prepared/tr/validation/00015.wav",
+      "text": "son skor tek puan farklı bir galibiyetti 21-20 ile all blacks'in 15 maçlık galibiyet serisi sonlanmış oldu",
+      "lang": "tr",
+      "id": "1523",
+      "seconds": 12.96,
+      "prediction": " SonScore tek puan farklı bir galibiyette. 21-20 ile All Blacks'in 15 maçlık galibiyet serisi sonlanmış oldu.",
+      "elapsed": 0.2982460000202991
+    },
+    {
+      "path": "data/prepared/tr/validation/00016.wav",
+      "text": "kruger ulusal parkı knp güney afrika'nın kuzey-doğusunda yer alır ve doğuda mozambik kuzeyde zimbabve sınırı boyunca uzanır ve güney sınırı timsah nehri'nden oluşur",
+      "lang": "tr",
+      "id": "1617",
+      "seconds": 15.24,
+      "prediction": " Kurugel Ulusar Parkı, KNP, Güney Afrika'nın kuzey doğusunda yer alır ve doğuda Mozambik kuzeyde zimba ve sınırı boyunca uzanır ve güney sınırı timsah nelerinden oluşur.",
+      "elapsed": 0.669029499986209
+    },
+    {
+      "path": "data/prepared/tr/validation/00017.wav",
+      "text": "günde sadece on sekiz tane madalya alınma imkanı olduğu için birkaç ülke madalya sahnesine çıkmayı başaramadı",
+      "lang": "tr",
+      "id": "1658",
+      "seconds": 7.5,
+      "prediction": " Günde sadece 18 tane madalyaya alınma imkanı olduğu için birkaç ülke madalyasahnesine çıkmayı başaramadı.",
+      "elapsed": 0.5747910999925807
+    },
+    {
+      "path": "data/prepared/tr/validation/00018.wav",
+      "text": "araplar aynı zamanda bu topraklara i̇slam'ı getirdi ve komorolarda ve mayotte'ta çok yaygınlaştı",
+      "lang": "tr",
+      "id": "1571",
+      "seconds": 13.62,
+      "prediction": " Araplar aynı zamanda bu toprakları İslam'ı getirdi ve Komorolarda ve Mayot'ta çok yaygınlaştı.",
+      "elapsed": 0.5502054000098724
+    },
+    {
+      "path": "data/prepared/tr/validation/00019.wav",
+      "text": "göreceli ulaşılmazlığıyla bir araya getirilince timbuktu egzotik uzak diyarlar için bir metafor olarak kullanılmaya başlandı",
+      "lang": "tr",
+      "id": "1534",
+      "seconds": 13.8,
+      "prediction": " Göreceğini ulaşılmazlığıyla bir araya getirilince Timbuktu Exotik uzak değerlidir için bir metafor olarak kullanılmaya başlandı.",
+      "elapsed": 0.7091441999946255
+    },
+    {
+      "path": "data/prepared/tr/validation/00020.wav",
+      "text": "daha önce ring'in ceo'su jamie siminoff şirketin garajındaki dükkanından kapı zilinin duyulmadığı zamanlarda başladığını belirtmişti",
+      "lang": "tr",
+      "id": "1529",
+      "seconds": 12.36,
+      "prediction": " Daha önce Ringin CEO'su Jamie Siminoff şirketin garajındaki dükkanından kapı zilinin duyulmadığı zamanlarda başladığını belirtmişti.",
+      "elapsed": 0.6548199999961071
+    },
+    {
+      "path": "data/prepared/tr/validation/00021.wav",
+      "text": "point marlon ve fairmont arasındaki arazi sık sık tenha geri kalmış bölgelerden geçen buffalo-pittsburgh otoyolu'nun en zorlu sürüş koşullarını sunuyor",
+      "lang": "tr",
+      "id": "1538",
+      "seconds": 15.18,
+      "prediction": " Point Marlon ve Fairmont arasındaki arazi sık sık tenha geri kalmış bölgelerden geçen bufalı Pittsburgh Otoyolu'nun en zorlu sürüş koşullarını sunuyor.",
+      "elapsed": 0.7107761999941431
+    },
+    {
+      "path": "data/prepared/tr/validation/00022.wav",
+      "text": "prensip anlamında tibet budizmi çok basittir kundalini yoga meditasyon ve her şeyi kucaklayan bir sevgi patikasından oluşur",
+      "lang": "tr",
+      "id": "1540",
+      "seconds": 14.94,
+      "prediction": " Prensip anlamında Tibet Budizmi çok basittir. Kundalini yoga, meditasyon ve her şeyi kucaklayan bir sevgi patikasından oluşuyor.",
+      "elapsed": 0.6559284999966621
+    },
+    {
+      "path": "data/prepared/tr/validation/00023.wav",
+      "text": "bu noktada irak'ta yapılacak eylemlerin mezhep savaşlarını artan şiddeti veya kaosa kayışı durduracağını kimsenin garanti edemeyeceği konusunda uyarıyor",
+      "lang": "tr",
+      "id": "1579",
+      "seconds": 10.38,
+      "prediction": " Bu noktada Irak'ta yapılacak eylemlerin mezhep savaşlarını, artan şiddeti veya kaosa kayışıp durduracağını kimsenin garanti edemeyeceği konusunda uyarıyor.",
+      "elapsed": 0.8525533999782056
+    },
+    {
+      "path": "data/prepared/tr/validation/00024.wav",
+      "text": "akıntıdan çıkar çıkmaz geri yüzme zorluğunun normalden bir farkı yoktur",
+      "lang": "tr",
+      "id": "1560",
+      "seconds": 10.44,
+      "prediction": " Akıntıdan çıkart çıkmaz, geri yüzme zorunluluğunun normalden bir farkı yoktur.",
+      "elapsed": 0.44861849999870174
+    },
+    {
+      "path": "data/prepared/tr/validation/00025.wav",
+      "text": "bu sezon hastalığın ilk vakaları temmuz'un sonlarında bildirildi",
+      "lang": "tr",
+      "id": "1587",
+      "seconds": 5.34,
+      "prediction": " Bu sezon hastalığın ilk fakaları temmuzun sonlarında bildirildi.",
+      "elapsed": 0.371116600028472
+    },
+    {
+      "path": "data/prepared/tr/validation/00026.wav",
+      "text": "her yeri saran gücü kraldan avam tabakaya kadar herkesi etkiledi",
+      "lang": "tr",
+      "id": "1645",
+      "seconds": 8.88,
+      "prediction": " Her yeri saran gücü, kraldan, avam, tabakaya kadar herkese etkiledi.",
+      "elapsed": 0.45220669999253005
+    },
+    {
+      "path": "data/prepared/tr/validation/00027.wav",
+      "text": "wifi ile çalışan bir kapı zili yaptığını söyledi",
+      "lang": "tr",
+      "id": "1554",
+      "seconds": 10.62,
+      "prediction": " Wi-Fi ile çalışan bir kapı zili yaptığını söyledi.",
+      "elapsed": 0.3018584999954328
+    },
+    {
+      "path": "data/prepared/tr/validation/00028.wav",
+      "text": "amazon altı mile varan genişliğiyle aynı zamanda dünya üzerindeki en geniş nehirdir",
+      "lang": "tr",
+      "id": "1581",
+      "seconds": 8.1,
+      "prediction": " Amazon, altın ile varan genişliği ile aynı zamanda dünya üzerindeki en genişliği hırdır.",
+      "elapsed": 0.47941010000067763
+    },
+    {
+      "path": "data/prepared/tr/validation/00029.wav",
+      "text": "farkında mısın bilmiyorum ama orta amerika'dan gelen ürünlerin çoğu bu ülkeye gümrüksüz geldi",
+      "lang": "tr",
+      "id": "1654",
+      "seconds": 6.6,
+      "prediction": " Farkında mısın bilmiyorum ama orta amerikadan gelen ürünlerin çoğu bu ülkeye gümlüksüz geldi.",
+      "elapsed": 0.5176511000026949
+    },
+    {
+      "path": "data/prepared/tr/validation/00030.wav",
+      "text": "kenan diyarında büyük ormanlar yoktu bu sebeple odun aşırı derecede pahalıydı",
+      "lang": "tr",
+      "id": "1648",
+      "seconds": 9.72,
+      "prediction": " Kenan diyarında büyük ormanlar yoktu. Bu sebeple odun aşıra derecede pahalıydı.",
+      "elapsed": 0.4799670999927912
+    },
+    {
+      "path": "data/prepared/tr/validation/00031.wav",
+      "text": "zamanla yeni nüfus yeni çevresine uyum sağlamaya başladıkça diğer popülasyondan gittikçe daha farklı görünmeye başlarlar",
+      "lang": "tr",
+      "id": "1585",
+      "seconds": 11.04,
+      "prediction": " Zamanla yeni nüfus yeni çevresine uyum sağlamaya başladıkça diğer popülasyondan gittikçe daha farklı görünmeye başlarlar.",
+      "elapsed": 0.6091187999991234
+    },
+    {
+      "path": "data/prepared/tr/validation/00032.wav",
+      "text": "bilimin temel amacı bilimsel yöntemle dünyanın nasıl işlemekte olduğunu ortaya çıkarmaktır bu yöntem aslında çoğu bilimsel araştırmaya yön gösterir",
+      "lang": "tr",
+      "id": "1565",
+      "seconds": 11.52,
+      "prediction": " Bilimin temel amacı bilimsel yöntemle dünyanın nasıl işlemekte olduğunu ortaya çıkarmaktadır. Bu yöntem aslında çoğu bilimsel araştırmaya yön gösterir.",
+      "elapsed": 0.7909739000024274
+    },
+    {
+      "path": "data/prepared/tr/validation/00033.wav",
+      "text": "bir alt kültürün mensupları o kültürün bir parçası olduklarını çoğu zaman moda tavır ve argoyu içeren farklı ve sembolik bir tarz kullanarak ifade eder",
+      "lang": "tr",
+      "id": "1539",
+      "seconds": 14.52,
+      "prediction": " Bir alt kültürün mensupları o kültürün bir parçası olduklarını çoğu zaman moda, tavır ve arguyu içeren farklı ve sembolit bir tarz kullanarak ifade eder.",
+      "elapsed": 0.6273533999919891
+    },
+    {
+      "path": "data/prepared/tr/validation/00034.wav",
+      "text": "hava trafik kontrolcülerinin uçakları daha hassas bir şekilde saptamasına ve pilotlara daha doğru bilgi vermesine olanak tanımak için eski yer radarı tabanlı teknolojinin aksine uydu tabanlı teknolojiyi kullanır",
+      "lang": "tr",
+      "id": "1535",
+      "seconds": 18.12,
+      "prediction": " Hava trafik kontrolcülerinin uçakları daha hassas bir şekilde saplamasına ve pilotlara daha doğru bilgi vermesine olanak tanımak için eski yer radarı tabanlı teknoloji'nin aksine uydu tabanlı teknolojiyi kullanır.",
+      "elapsed": 1.031901900016237
+    },
+    {
+      "path": "data/prepared/tr/validation/00035.wav",
+      "text": "i̇lk başta yurtdışına gittiğinizde insanlar muhtemelen sabırlı ve anlayışlı olurlar yeni bir ülkedeki yolcuların uyum sağlaması gerektiğini bilirler",
+      "lang": "tr",
+      "id": "1592",
+      "seconds": 11.58,
+      "prediction": " İlk başta yurt dışına gittiğinizde insanlar muhtemelen sabırlı ve anlayışlı olurlar. Yeni bir ülkedeki yolcuların uyum sağlaması gerektiğini bilirler.",
+      "elapsed": 0.7959314000036102
+    },
+    {
+      "path": "data/prepared/tr/validation/00036.wav",
+      "text": "i̇srail anlaşmanın imzalanmasının ardından on yıl boyunca vadide askerlerin bulunmasını talep ederken filistin bu koşulun yalnızca beş yılla sınırlandırılmasını kabul ediyor",
+      "lang": "tr",
+      "id": "1575",
+      "seconds": 15.0,
+      "prediction": " İsrail anlaşmamın imzalanmasının ardından 10 yıl boyunca vadide askerlerin bulunmasını talep ederken Filistin bu koşunun yalnızca 5 yıllar sınırlandırılmasını kabul ediyor.",
+      "elapsed": 0.8644096000061836
+    },
+    {
+      "path": "data/prepared/tr/validation/00037.wav",
+      "text": "1000. pulu 2000 yılında david klöcker ehrenstrahl tarafından guinness rekorlar kitabı'na girmiş olan muazzam i̇sveç krallarının büyük i̇şleri idi",
+      "lang": "tr",
+      "id": "1556",
+      "seconds": 15.66,
+      "prediction": " 1000. pulu 2000 yılında David, Kloeker, Ehrenstein tarafından Guinness Rekorlar kitabına girmiş olan muazzam İsveç Krallarının büyük işleri idi.",
+      "elapsed": 0.7115684000018518
+    },
+    {
+      "path": "data/prepared/tr/validation/00038.wav",
+      "text": "2010 federal seçimlerinden önce 1.400 kişiyle yapılan ankete göre avustralya'nın cumhuriyet olmasına karşı çıkanların sayısı 2008'den bu yana yüzde 8 oranında arttı",
+      "lang": "tr",
+      "id": "1520",
+      "seconds": 12.06,
+      "prediction": " 2010 federay seçimlerinden önce 1400 kişiyle yapılan ankete göre, Avustralya'nın cumhuriyet olmasına karşı çıkanların sayısı, 2018'den bu yana %8 oranında arttı.",
+      "elapsed": 0.8876010999956634
+    },
+    {
+      "path": "data/prepared/tr/validation/00039.wav",
+      "text": "kısa süre sonra çevik kuvvet ekipmanları giyen görevliler avluya girdi ve hükümlüleri biber gazıyla etkisiz hale getirdi",
+      "lang": "tr",
+      "id": "1511",
+      "seconds": 11.1,
+      "prediction": " Kısa süre sonra çevik kuvvet ekipmanları giyen göreviler avlaya girdi ve hükümlüleri biber gazıyla etkisiz hale getirdi.",
+      "elapsed": 0.7739337000239175
+    },
+    {
+      "path": "data/prepared/en/validation/00000.wav",
+      "text": "thousands of years ago a man called aristarchus said that the solar system moved around the sun",
+      "lang": "en",
+      "id": "1615",
+      "seconds": 6.78,
+      "prediction": " Thousands of years ago, a man called Arish Churus said the solar system moved around the sun.",
+      "elapsed": 0.39743350000935607
+    },
+    {
+      "path": "data/prepared/en/validation/00001.wav",
+      "text": "women should realize that cultural differences may result in what they would consider harassment and it is not uncommon to be followed grabbed by the arm etc",
+      "lang": "en",
+      "id": "1632",
+      "seconds": 9.3,
+      "prediction": " Women should realize that cultural differences may result in what they would consider harassment and it is not uncommon to be followed, grabbed by the arm, etc.",
+      "elapsed": 0.5111088999838103
+    },
+    {
+      "path": "data/prepared/en/validation/00002.wav",
+      "text": "the original population hasn't changed at all they still need the same adaptations as before",
+      "lang": "en",
+      "id": "1599",
+      "seconds": 7.02,
+      "prediction": " The original population hasn't changed at all. They still need the same adaptations as before.",
+      "elapsed": 0.20106140000279993
+    },
+    {
+      "path": "data/prepared/en/validation/00003.wav",
+      "text": "the park covers 19,500 km² and is divided in 14 different ecozones each supporting different wildlife",
+      "lang": "en",
+      "id": "1643",
+      "seconds": 7.92,
+      "prediction": " The park covers 19,500 kilometers and is divided in 14 different eco zones, each supporting different wildlife.",
+      "elapsed": 0.38046919999760576
+    },
+    {
+      "path": "data/prepared/en/validation/00004.wav",
+      "text": "in principle the tibetan buddhism is very simple it consists of kundalini yoga meditation and the path of all-embracing love",
+      "lang": "en",
+      "id": "1540",
+      "seconds": 13.08,
+      "prediction": " In principle, the Tibetan Buddhism is very simple. It consists of Kundalini yoga, meditation, and the path of all-embracing love.",
+      "elapsed": 0.47812539999722503
+    },
+    {
+      "path": "data/prepared/en/validation/00005.wav",
+      "text": "over time as the new population begins to adapt to their new environment they start to look less and less like the other population",
+      "lang": "en",
+      "id": "1585",
+      "seconds": 11.22,
+      "prediction": " Over time, as the new population begins to adapt to their new environment, they start to look less and less like the other population.",
+      "elapsed": 0.4616704999934882
+    },
+    {
+      "path": "data/prepared/en/validation/00006.wav",
+      "text": "previously ring's ceo jamie siminoff remarked the company started when his doorbell wasn't audible from his shop in his garage",
+      "lang": "en",
+      "id": "1529",
+      "seconds": 7.56,
+      "prediction": " Previously, ring CEO Jamie Stiminow remarked that company's sergeant when his torpa was in Audible from his shop in his garage.",
+      "elapsed": 0.4995506999839563
+    },
+    {
+      "path": "data/prepared/en/validation/00007.wav",
+      "text": "the satellite in space gets the call and then reflects it back down almost instantly",
+      "lang": "en",
+      "id": "1521",
+      "seconds": 5.52,
+      "prediction": " The satellite in space gets the call and then reflects it back down almost instantly.",
+      "elapsed": 0.3461247000086587
+    },
+    {
+      "path": "data/prepared/en/validation/00008.wav",
+      "text": "if you visit the arctic or antarctic areas in the winter you will experience the polar night which means that the sun doesn't rise above the horizon",
+      "lang": "en",
+      "id": "1526",
+      "seconds": 13.74,
+      "prediction": " If you visit the arctic or Antarctic areas in the winter, you will experience the polar night, which means that the sun doesn't rise above the horizon.",
+      "elapsed": 0.6074449000007007
+    },
+    {
+      "path": "data/prepared/en/validation/00009.wav",
+      "text": "money can be exchanged at the only bank in the islands which is located in stanley across from the fic west store",
+      "lang": "en",
+      "id": "1597",
+      "seconds": 7.8,
+      "prediction": " Money can be exchanged at the only bank in the islands which is located in Stanley across from the FIC West store.",
+      "elapsed": 0.4099885000032373
+    },
+    {
+      "path": "data/prepared/en/validation/00010.wav",
+      "text": "the winter can be deceptively chilly temperatures rarely go below freezing but the wind and humidity combine to make it feel colder than what the thermometer says",
+      "lang": "en",
+      "id": "1574",
+      "seconds": 12.48,
+      "prediction": " The winter can be deceptively chilly. Temperatures rarely go below freezing, but the wind and humidity combine to make it feel colder than what the thermometer says.",
+      "elapsed": 0.5488454999867827
+    },
+    {
+      "path": "data/prepared/en/validation/00011.wav",
+      "text": "he built a wifi door bell he said",
+      "lang": "en",
+      "id": "1554",
+      "seconds": 3.3,
+      "prediction": " He built a Wi-Fi doorbell, he said.",
+      "elapsed": 0.24104970000917092
+    },
+    {
+      "path": "data/prepared/en/validation/00012.wav",
+      "text": "air accidents are common in iran which has an aging fleet that is poorly maintained both for civil and military operations",
+      "lang": "en",
+      "id": "1603",
+      "seconds": 10.32,
+      "prediction": " Air accidents are common in Iran which has an aging fleet that is poorly maintained both for civil and military operations.",
+      "elapsed": 0.3857592999993358
+    },
+    {
+      "path": "data/prepared/en/validation/00013.wav",
+      "text": "technology offers the solution with virtual field trips students can look at museum artifacts visit an aquarium or admire beautiful art while sitting with their class",
+      "lang": "en",
+      "id": "1522",
+      "seconds": 14.52,
+      "prediction": " Technology offers the solution with virtual field trips. Students can look at museum artifacts, visit an aquarium, or admire beautiful art while sitting with their class.",
+      "elapsed": 0.5187825000029989
+    },
+    {
+      "path": "data/prepared/en/validation/00014.wav",
+      "text": "the first cases of the disease this season were reported in late july",
+      "lang": "en",
+      "id": "1587",
+      "seconds": 5.52,
+      "prediction": " The first cases of the disease this season were reported in late July.",
+      "elapsed": 0.2696954999992158
+    },
+    {
+      "path": "data/prepared/en/validation/00015.wav",
+      "text": "the views presented are often cursory general and oversimplified compared to the more detailed information available elsewhere",
+      "lang": "en",
+      "id": "1647",
+      "seconds": 8.94,
+      "prediction": " The views presented are often cursory, general, and oversimplified compared to the more detailed information available elsewhere.",
+      "elapsed": 0.3402291999955196
+    },
+    {
+      "path": "data/prepared/en/validation/00016.wav",
+      "text": "inland waterways can be a good theme to base a holiday around",
+      "lang": "en",
+      "id": "1624",
+      "seconds": 5.1,
+      "prediction": " Inland waterways can be a good theme to base a holiday around.",
+      "elapsed": 0.28774889998021536
+    },
+    {
+      "path": "data/prepared/en/validation/00017.wav",
+      "text": "when the fighting ceased after the wounded were transported to the hospital about 40 of the other remaining inmates stayed in the yard and refused to return to their cells",
+      "lang": "en",
+      "id": "1514",
+      "seconds": 15.3,
+      "prediction": " When the fighting ceased after the wounded were transported to the hospital, about 40 of the other remaining inmates stayed in the yard and refused to return to their cells.",
+      "elapsed": 0.5271934999909718
+    },
+    {
+      "path": "data/prepared/en/validation/00018.wav",
+      "text": "we can start living more friendly to the environment we can join to the environmental movement and we can even be activists in order to reduce the future suffering in some degree",
+      "lang": "en",
+      "id": "1635",
+      "seconds": 9.54,
+      "prediction": " When you start living more friendly to the environment, we can join to the environmental movement, but we can even be activists in order to reduce the future suffering and some degree.",
+      "elapsed": 0.5974578999739606
+    },
+    {
+      "path": "data/prepared/en/validation/00019.wav",
+      "text": "it uses satellite-based technology as opposed to older ground-radar-based technology to allow air traffic controllers to pinpoint aircraft with greater precision and give pilots more accurate information",
+      "lang": "en",
+      "id": "1535",
+      "seconds": 12.18,
+      "prediction": " It uses satellite-based technology as opposed to older ground radar, based technology to allow air traffic controllers to pinpoint aircraft with greater precision and give pilots more accurate information.",
+      "elapsed": 0.5795194999955129
+    },
+    {
+      "path": "data/prepared/en/validation/00020.wav",
+      "text": "saltwater crocodiles do not actively live in the ocean their primary habitat is in river estuaries north from rockhampton",
+      "lang": "en",
+      "id": "1650",
+      "seconds": 8.34,
+      "prediction": " Saltwater crocodiles do not actively live in the ocean. Their primary habitat is in river Estatuary, North from Rockhampton.",
+      "elapsed": 0.39571779998368584
+    },
+    {
+      "path": "data/prepared/en/validation/00021.wav",
+      "text": "handicraft products might be defined as antiques though they are younger than similar mass-produced goods",
+      "lang": "en",
+      "id": "1628",
+      "seconds": 8.52,
+      "prediction": " Handcraft products might be defined as antiques, though they are younger than similar mass produced goods.",
+      "elapsed": 0.1867435000021942
+    },
+    {
+      "path": "data/prepared/en/validation/00022.wav",
+      "text": "the stretch between point marion and fairmont presents the most challenging driving conditions on the buffalo-pittsburgh highway passing frequently through isolated backwoods terrain",
+      "lang": "en",
+      "id": "1538",
+      "seconds": 15.36,
+      "prediction": " The stretch between Point Marion and Fairmont presents the most challenging driving conditions on the Buffalo-Pittsburgh Highway, passing frequently through isolated backwoods terrain.",
+      "elapsed": 0.28934399998979643
+    },
+    {
+      "path": "data/prepared/en/validation/00023.wav",
+      "text": "you can see the pyramids in the dark and you can see them in silence before the show begins",
+      "lang": "en",
+      "id": "1537",
+      "seconds": 7.64,
+      "prediction": " You can see the pyramids in the dark and you can see them in silence before the show begins.",
+      "elapsed": 0.25291029998334125
+    },
+    {
+      "path": "data/prepared/en/validation/00024.wav",
+      "text": "israel demands an ongoing military presence in the valley for ten years once an agreement is signed while the pa agrees to leave such presence only for five years",
+      "lang": "en",
+      "id": "1575",
+      "seconds": 9.84,
+      "prediction": " Israel demands an ongoing military presence in the valley for 10 years, once an agreement is signed while the PA agrees to leave such presence only for 5 years.",
+      "elapsed": 0.27490150000085123
+    },
+    {
+      "path": "data/prepared/en/validation/00025.wav",
+      "text": "the kruger national park knp lies in the north-east of south africa and runs along the border of mozambique in the east zimbabwe in the north and the southern border is the crocodile river",
+      "lang": "en",
+      "id": "1617",
+      "seconds": 13.42,
+      "prediction": " The Kruger National Park lies in the northeast of South Africa and runs along the border of Ozan Beach in the east, Zimbabwe in the north, and the southern border is the Krakadal River.",
+      "elapsed": 0.39341430002241395
+    },
+    {
+      "path": "data/prepared/en/validation/00026.wav",
+      "text": "members of a subculture often signal their membership through a distinctive and symbolic use of style which includes fashions mannerisms and argot",
+      "lang": "en",
+      "id": "1539",
+      "seconds": 8.4,
+      "prediction": " Members of a subculture often signal their membership through a distinctive and symbolic use of style, which includes fashions, mannerism, and argot.",
+      "elapsed": 0.35084669999196194
+    },
+    {
+      "path": "data/prepared/en/validation/00027.wav",
+      "text": "a curry can be either dry or wet depending on the amount of liquid",
+      "lang": "en",
+      "id": "1545",
+      "seconds": 7.4,
+      "prediction": " A curry can be either dry or wet depending on the amount of liquid.",
+      "elapsed": 0.17008189999614842
+    },
+    {
+      "path": "data/prepared/en/validation/00028.wav",
+      "text": "though it is widely used especially among non-romani the word gypsy is often considered offensive because of its associations with negative stereotypes and inaccurate perceptions of romani people",
+      "lang": "en",
+      "id": "1568",
+      "seconds": 13.26,
+      "prediction": " Though it is widely used, especially among non-Romani, the word gypsy is often considered offensive because of its association with negative stereotypes and inaccurate perceptions of Romani people.",
+      "elapsed": 0.31559650000417605
+    },
+    {
+      "path": "data/prepared/en/validation/00029.wav",
+      "text": "as soon as you get out of the current swimming back is no more difficult than normally",
+      "lang": "en",
+      "id": "1560",
+      "seconds": 5.52,
+      "prediction": " As soon as you get out of the current, swimming back is no more difficult than normally.",
+      "elapsed": 0.22934749998967163
+    },
+    {
+      "path": "data/prepared/en/validation/00030.wav",
+      "text": "the olympic gold medalist was due to swim in the 100m and 200m freestyle and in three relays at the commonwealth games but due to his complaints his fitness has been in doubt",
+      "lang": "en",
+      "id": "1626",
+      "seconds": 10.14,
+      "prediction": " The Olympic gold medalist was due to swim in the 100 meter and 200 meter freestyle and in three relays at the Commonwealth Games, but due to his complaints, his fitness had been in doubt.",
+      "elapsed": 0.3484900999756064
+    },
+    {
+      "path": "data/prepared/en/validation/00031.wav",
+      "text": "bush spokesman gordon johndroe called north korea's pledge a major step towards the goal of achieving the verifiable denuclearization of the korean peninsula",
+      "lang": "en",
+      "id": "1542",
+      "seconds": 9.24,
+      "prediction": " Bush Spokeman Gordon Jondro called North Korea's pledge a major step towards the goal of achieving the verifiable denuclearization of the Korean Peninsula.",
+      "elapsed": 0.2914394999970682
+    },
+    {
+      "path": "data/prepared/en/validation/00032.wav",
+      "text": "due to the long distance from the continent mammals were unable to make the journey making the giant tortoise the primary grazing animal in the galapagos",
+      "lang": "en",
+      "id": "1605",
+      "seconds": 12.58,
+      "prediction": " Due to the long distance from the continent, animals were unable to make the journey making the giant tortoise the primary grazing animal in the Gapolos.",
+      "elapsed": 0.32185879998723976
+    },
+    {
+      "path": "data/prepared/en/validation/00033.wav",
+      "text": ". scientists say this animal's plumage was chestnut-brown on top with a pale or carotenoid-colored underside",
+      "lang": "en",
+      "id": "1611",
+      "seconds": 9.0,
+      "prediction": " Scientists say this animal's plumage was chestnut brown on top with a pale or keratinoid colored underside.",
+      "elapsed": 0.2275701000180561
+    },
+    {
+      "path": "data/prepared/en/validation/00034.wav",
+      "text": "insects were the first animals to take to the air their ability to fly helped them evade enemies more easily and find food and mates more efficiently",
+      "lang": "en",
+      "id": "1544",
+      "seconds": 9.12,
+      "prediction": " Insects were the first animals to take to the air. Their ability to fly helped them evade enemies more easily and find food and mates more efficiently.",
+      "elapsed": 0.3733219999994617
+    },
+    {
+      "path": "data/prepared/en/validation/00035.wav",
+      "text": "argentina is well known for having one of the best polo teams and players in the world",
+      "lang": "en",
+      "id": "1513",
+      "seconds": 5.82,
+      "prediction": " Argentina is well known for having one of the best polo teams and players in the world.",
+      "elapsed": 0.33902289997786283
+    },
+    {
+      "path": "data/prepared/en/validation/00036.wav",
+      "text": "out of 1,400 people polled prior to the 2010 federal election those who oppose australia becoming a republic grew by 8 per cent since 2008",
+      "lang": "en",
+      "id": "1520",
+      "seconds": 9.36,
+      "prediction": " Out of 1,400 people polled prior to the 2010 federal election, those who oppose Australia becoming a Republic group by 8% since 2008.",
+      "elapsed": 0.4426509999902919
+    },
+    {
+      "path": "data/prepared/en/validation/00037.wav",
+      "text": "108 plates of chhappan bhog in hinduism 56 different edible items like sweets fruits nuts dishes etc. which are offered to deity were served to baba shyam",
+      "lang": "en",
+      "id": "1532",
+      "seconds": 10.98,
+      "prediction": " 108 plates of chapeann bag and Hinduism, 56 different edible items like sweets, fruits, nuts, dishes, etc. which are offered to deity were served to Babashiyam.",
+      "elapsed": 0.6537106000178028
+    },
+    {
+      "path": "data/prepared/en/validation/00038.wav",
+      "text": "the patient had been to nigeria where some cases of the ebola virus have occurred",
+      "lang": "en",
+      "id": "1543",
+      "seconds": 7.7,
+      "prediction": " The patient had been to Nigeria, where some cases of the Ebola virus have occurred.",
+      "elapsed": 0.30156809999607503
+    },
+    {
+      "path": "data/prepared/en/validation/00039.wav",
+      "text": "eventually wooden wheels were replaced by iron wheels in 1767 the first full-iron rails were introduced",
+      "lang": "en",
+      "id": "1593",
+      "seconds": 8.52,
+      "prediction": " Eventually, wooden wheels were replaced by iron wheels, and in 1767, the first full iron rails were introduced.",
+      "elapsed": 0.24990920000709593
+    }
+  ]
+}

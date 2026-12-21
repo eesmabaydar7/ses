@@ -1,0 +1,84 @@
+{
+  "stats": [
+    {
+      "split": "train",
+      "lang": "tr",
+      "count": 1000,
+      "seconds": 11838.899999999998,
+      "mean_seconds": 11.838899999999997
+    },
+    {
+      "split": "train",
+      "lang": "en",
+      "count": 1000,
+      "seconds": 10248.739999999994,
+      "mean_seconds": 10.248740000000002
+    },
+    {
+      "split": "validation",
+      "lang": "tr",
+      "count": 40,
+      "seconds": 475.0800000000001,
+      "mean_seconds": 11.877
+    },
+    {
+      "split": "validation",
+      "lang": "en",
+      "count": 40,
+      "seconds": 377.2999999999999,
+      "mean_seconds": 9.4325
+    },
+    {
+      "split": "test",
+      "lang": "tr",
+      "count": 100,
+      "seconds": 1293.7199999999998,
+      "mean_seconds": 12.9372
+    },
+    {
+      "split": "test",
+      "lang": "en",
+      "count": 100,
+      "seconds": 962.0200000000001,
+      "mean_seconds": 9.6202
+    }
+  ],
+  "overlaps": [
+    {
+      "lang": "tr",
+      "a": "train",
+      "b": "validation",
+      "count": 0
+    },
+    {
+      "lang": "tr",
+      "a": "train",
+      "b": "test",
+      "count": 0
+    },
+    {
+      "lang": "tr",
+      "a": "validation",
+      "b": "test",
+      "count": 0
+    },
+    {
+      "lang": "en",
+      "a": "train",
+      "b": "validation",
+      "count": 0
+    },
+    {
+      "lang": "en",
+      "a": "train",
+      "b": "test",
+      "count": 0
+    },
+    {
+      "lang": "en",
+      "a": "validation",
+      "b": "test",
+      "count": 0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "run": "advanced_baseline",
+  "mode": "baseline",
+  "text": "raw",
+  "epochs": 15,
+  "patience": 4,
+  "lr": 1e-05,
+  "rank": 16,
+  "batch": 4,
+  "precision": "bf16",
+  "checkpointing": false
+}

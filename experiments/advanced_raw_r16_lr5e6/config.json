@@ -1,0 +1,12 @@
+{
+  "run": "advanced_raw_r16_lr5e6",
+  "mode": "train",
+  "text": "raw",
+  "epochs": 15,
+  "patience": 4,
+  "lr": 5e-06,
+  "rank": 16,
+  "batch": 4,
+  "precision": "bf16",
+  "checkpointing": false
+}
