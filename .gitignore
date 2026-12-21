@@ -8,7 +8,10 @@ __pycache__/
 *.wav
 *.flac
 *.mp3
-models/
+models/*
+# Vosk small modelleri (Apache 2.0, ~124 MB) depoda tutulur
+!models/vosk-model-small-tr-0.3/
+!models/vosk-model-small-en-us-0.15/
 
 # yerel kayitlar (kendi sesinizden metin icerebilir)
 logs/
